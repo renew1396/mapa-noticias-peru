@@ -2,6 +2,157 @@
  "fecha": "2026-11-28",
  "noticias": [
   {
+   "id": "02f5ee6d7049",
+   "titulo": "IGP reportó sismo de magnitud 4.1 en el distrito de Coracora, Ayacucho, este 28 de noviembre",
+   "resumen": "Un sismo de magnitud 4.1 se registró en Coracora, Ayacucho, a las 23:16 horas de este sábado 28 de noviembre, con una profundidad de 105 kilómetros e intensidad II-III, según reportó el IGP.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/ayacucho/igp-reporto-sismo-de-magnitud-41-en-distrito-de-coracora-ayacucho-este-28-de-noviembre-ultimas-noticia/",
+   "fecha": "2026-11-29T04:58:09Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Coracora",
+     "ubigeo": "050701",
+     "precision": "distrito",
+     "provincia": "Parinacochas",
+     "departamento": "Ayacucho",
+     "lon": -73.78129,
+     "lat": -15.01701,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "6e063b13bd2c",
+   "titulo": "Operativo en el Alto Nanay destruye 22 dragas y causa pérdidas de S/4 millones a minería ilegal",
+   "resumen": "Un operativo conjunto de la Marina, la Fiscalía Ambiental de Loreto y el Sernanp destruyó 22 dragas y cuatro campamentos de minería ilegal en la cuenca alta del río Nanay. Las autoridades estimaron pérdidas de S/4.129.270 para las redes dedicadas a la extracción ilícita.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/alto-nanay-destruyen-22-dragas-mineria-ilegal",
+   "fecha": "2026-11-29T04:50:05Z",
+   "temas": [
+    "mineria",
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ea5cccc4af23",
+   "titulo": "Ocho militares mueren al caer helicóptero FAP en el VRAEM: entre ellos el capitán Bruno Rivas",
+   "resumen": "Un helicóptero Mi-17 de la FAP se siniestró en el VRAEM durante una misión de extracción de una patrulla militar. Ocho militares murieron y el comandante FAP Enzo Espinoza Roque sobrevivió. Entre las víctimas está el capitán Bruno Rivas Zegarra, tripulante del 'papacóptero'.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/ocho-militares-mueren-helicoptero-fap-vraem-bruno-rivas",
+   "fecha": "2026-11-29T04:30:09Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f21f6330cfde",
+   "titulo": "Comando Unificado golpea logística de minería ilegal por más de S/ 5.6 millones",
+   "resumen": "Un golpe valorizado en más de S/ 5.6 millones contra la logística de la minería ilegal asestó la Policía Nacional del Perú (PNP) mediante dos megaoperativos ejecutados en los departamentos de Cajamarca y Madre de Dios, como parte de las acciones del Comando Unificado para combatir las economías…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-comando-unificado-golpea-logistica-mineria-ilegal-mas-s-56-millones-1101853.aspx",
+   "fecha": "2026-11-29T04:02:01Z",
+   "temas": [
+    "mineria",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cajamarca",
+     "ubigeo": "060101",
+     "precision": "distrito",
+     "provincia": "Cajamarca",
+     "departamento": "Cajamarca",
+     "lon": -78.5107,
+     "lat": -7.1546,
+     "confianza": 0.49,
+     "principal": true
+    },
+    {
+     "nombre": "Madre de Dios",
+     "ubigeo": "170203",
+     "precision": "distrito",
+     "provincia": "Manu",
+     "departamento": "Madre de Dios",
+     "lon": -70.39422,
+     "lat": -12.61849,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "1ac4c692a519",
+   "titulo": "Más de 400 personas fueron rescatadas y evacuadas tras lluvias en Piura, señaló Comando FEN",
+   "resumen": "El grupo de trabajo que lidera el ministro de Desarrollo Agrario y Riego, Marco Vinelli, informó sobre la respuesta del Gobierno tras las inundaciones registradas en Piura.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/mas-de-400-personas-fueron-rescatadas-y-evacuadas-tras-lluvias-en-piura-senalo-comando-fen-noticia-1720357",
+   "fecha": "2026-11-29T03:57:03Z",
+   "temas": [
+    "agua",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "5bddb1539788",
    "titulo": "Piura: restablecen al 100 % la producción de agua potable en Sullana",
    "resumen": "La EPS Grau restableció al 100 % la capacidad operativa de la Planta de Tratamiento de Agua Potable (PTAP) Sullana desde las 7:00 a. m. de hoy, luego de que disminuyeran los niveles de turbidez del agua cruda proveniente del canal Daniel Escobar, afectado por las intensas lluvias registradas en la…",
