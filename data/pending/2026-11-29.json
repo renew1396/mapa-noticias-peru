@@ -2,6 +2,1238 @@
  "fecha": "2026-11-29",
  "noticias": [
   {
+   "id": "4c495f9855b8",
+   "titulo": "Segunda vuelta regional: estas son las regiones donde habrá comicios el 6 de diciembre",
+   "resumen": "La Oficina Nacional de Procesos Electorales (ONPE) informó que el cómputo oficial de las Elecciones Regionales y Municipales 2026 del pasado 4 de octubre llegó a su fin. Como resultado, se eligieron gobernadores regionales y vicegobernadores en 10 regiones, mientras que en otras 15 se realizará…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-segunda-vuelta-regional-estas-son-las-regiones-donde-habra-comicios-6-diciembre-1101144.aspx",
+   "fecha": "2026-11-29T21:49:04Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "32e67296c4b6",
+   "titulo": "MTPE: crea sistema para detectar riesgos para el empleo y orientar medidas de apoyo ante El Niño",
+   "resumen": "El Ministerio de Trabajo y Promoción del Empleo (MTPE) creó el Sistema de Información del Mercado Laboral durante el Fenómeno El Niño (SIMELFEN) para anticipar los posibles efectos de la emergencia sobre los puestos de trabajo.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/economia/mtpe-crea-sistema-para-detectar-riesgos-para-el-empleo-y-orientar-medidas-de-apoyo-ante-el-nino-noticia/",
+   "fecha": "2026-11-29T21:47:53Z",
+   "temas": [
+    "economia",
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "56c285eae6a9",
+   "titulo": "Viargoca cayó 3-1 ante ADA Cajabamba en la final de la Copa Perú 2026",
+   "resumen": "Viargoca FC no pudo conquistar la Copa Perú 2026. El representante de Atico, provincia de Caravelí, perdió por 3-1 ante ADA Cajabamba en la final disputada este domingo 29 de noviembre en el estadio Hugo Sotil Yerén, en Villa El Salvador, Lima. Con este resultado, el conjunto cajamarquino se…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/11/29/viargoca-perdio-3-1-ada-cajabamba-copa-peru-2026/",
+   "fecha": "2026-11-29T21:32:58Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cajabamba",
+     "ubigeo": "060201",
+     "precision": "distrito",
+     "provincia": "Cajabamba",
+     "departamento": "Cajamarca",
+     "lon": -78.04598,
+     "lat": -7.6231,
+     "confianza": 0.21,
+     "principal": true
+    },
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Caravelí",
+     "ubigeo": "040300",
+     "precision": "provincia",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.36575,
+     "lat": -15.77255,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Villa",
+     "ubigeo": "210105",
+     "ccpp": "2101050061",
+     "precision": "centro_poblado",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -69.8168,
+     "lat": -15.70619,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "66b067c92dde",
+   "titulo": "Así estará el clima en Lima, Piura y Tumbes hasta el 2 de dicembre: Senamhi anuncia lluvias, granizadas y posibles activaciones de quebradas",
+   "resumen": "Los avisos meteorológicos abarcan desde la costa norte hasta diversos sectores de la sierra y la selva, donde se prevén precipitaciones hasta mediados de esta semana",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/asi-estara-el-clima-en-lima-piura-y-tumbes-hasta-el-2-de-dicembre-senamhi-anuncia-lluvias-granizadas-y-posibles-activaciones-de-quebradas/",
+   "fecha": "2026-11-29T21:26:07Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.21,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "f839c8cc6c7e",
+   "titulo": "John Stamos se despide de Mike Love, de The Beach Boys: \"Esta noche lloraré hasta quedarme dormido\"",
+   "resumen": "El actor de Full House compartió un retrato que pintó del músico, fallecido a los 85 años, y recordó la amistad que los unió durante más de cuatro décadas. Dave Coulier también le dedicó unas palabras.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/famosos/celebridades/john-stamos-se-despide-de-mike-love-de-the-beach-boys-esta-noche-llorare-hasta-quedarme-dormido-noticia-1720417",
+   "fecha": "2026-11-29T21:24:03Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "f704db9c389f",
+   "titulo": "¡Estudia una maestría en China! Universidad de Macao ofrece becas a peruanos",
+   "resumen": "Los peruanos que cuenten con grado de bachiller universitario y tengan interés en estudiar una maestría presencial en China podrán acceder a las becas ofrecidas por la Universidad de Macao, informó el Programa Nacional de Becas y Crédito Educativo (Pronabec) del Ministerio de Educación.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-estudia-una-maestria-china-universidad-macao-ofrece-becas-a-peruanos-1101912.aspx",
+   "fecha": "2026-11-29T21:23:41Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "d60c5f50f49c",
+   "titulo": "El Niño 2023 redujo desembarques de pota de 621 mil a 188 mil toneladas: ¿calentamiento del mar afectará la pesca en 2027?",
+   "resumen": "El viceministro Jesús Eloy Barrientos explicó que el Gobierno aplica un manejo adaptativo que ajusta las medidas de pesca según la evidencia científica disponible",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/el-nino-2023-redujo-desembarques-de-pota-de-621-mil-a-188-mil-toneladas-calentamiento-del-mar-afectara-la-pesca-en-2027/",
+   "fecha": "2026-11-29T21:11:09Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a589c164630c",
+   "titulo": "Rafael Rey es designado embajador del Perú en España por el Gobierno de Keiko Fujimori",
+   "resumen": "El Gobierno de Keiko Fujimori designó a Rafael Rey como embajador extraordinario y plenipotenciario del Perú en España. El nombramiento fue oficializado el sábado 28 de noviembre mediante una Resolución Suprema publicada en el diario oficial El Peruano. La disposición establece que se le otorguen…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/11/29/rafael-rey-es-designado-embajador-del-peru-en-espana-por-el-gobierno-de-keiko-fujimori/",
+   "fecha": "2026-11-29T20:58:52Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "b13c8995499a",
+   "titulo": "Precios de los alimentos: Estos fueron los productos que más subieron durante la semana",
+   "resumen": "En el último mes, 121 de los casi 200 productos que conforman la canasta básica registraron un incremento en sus precios.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/precios-de-los-alimentos-estos-fueron-los-productos-que-mas-subieron-durante-la-semana-noticia/",
+   "fecha": "2026-11-29T20:48:28Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "71a0add1c6cb",
+   "titulo": "Carmen Mc Evoy: “El fenómeno de El Niño, parecido en eso al COVID, va a terminar de desenmascararnos”",
+   "resumen": "La historiadora Carmen McEvoy presenta \"Un héroe civil en tiempos inciertos\", un libro que rescata el legado de José Faustino Sánchez Carrión y su relevancia en la actualidad.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/11/29/carmen-mc-evoy-el-fenomeno-de-el-nino-parecido-en-eso-al-covid-va-a-terminar-de-desenmascararnos-1201760",
+   "fecha": "2026-11-29T20:47:17Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "be3c34faa70e",
+   "titulo": "Stephanie Cayo habla de su romance con Alejandro Sanz en su regreso a Perú: \"Uno no espera el amor, el amor llega y te sorprende\"",
+   "resumen": "La actriz peruana habló por primera vez en público sobre su relación con el cantante español durante una entrevista con el programa 'Amor y Fuego'. También confirmó que pasará las fiestas navideñas en Perú junto a su familia.",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/stephanie-cayo-habla-de-su-romance-con-alejandro-sanz-en-su-regreso-a-peru-uno-no-espera-el-amor-el-amor-llega-y-te-sorprende/",
+   "fecha": "2026-11-29T20:44:48Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "bca8377a36e3",
+   "titulo": "Lluvias en Perú por El Niño: EN VIVO: pronósticos y reportes meteorológicos del Senamhi",
+   "resumen": "Lluvias en Piura y regiones por El Niño EN VIVO HOY.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/lluvia-en-peru-en-vivo-hoy-fenomeno-de-el-nino-oleajes-anomalos-inundaciones-y-pronosticos-del-senamhi-piura-tumbes-crecida-de-rios-quebradas-activadas-danos-en-viviendas-coen-lbposting-noticia/",
+   "fecha": "2026-11-29T20:27:56Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "d37f8c4e33b2",
+   "titulo": "Temblor hoy, domingo 29 de noviembre: Epicentro y magnitud según reportes del IGP",
+   "resumen": "Revisa aquí los últimos reportes del IGP (Instituto Geofísico del Perú) sobre los sismos ocurridos en el país.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/consulta-temblor-de-hoy-en-peru-en-vivo-reportes-del-igp-lugar-hora-y-magnitud-tdpe-noticia/",
+   "fecha": "2026-11-29T20:24:43Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "8ff194cd10c4",
+   "titulo": "Comisión de Energía y Minas modificó Ley MAPE del Ejecutivo y presentará uno nuevo para su debate este 1 de diciembre",
+   "resumen": "Todo apunta a que los congresistas aliados de los mineros informales han decidido encarpetar el proyecto de Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE) del Poder Ejecutivo y priorizar la ampliación del Registro Integral de Formalización Minera (Reinfo) hasta diciembre de 2030. El…",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/11/comision-de-energia-y-minas-modifico-ley-mape-del-ejecutivo-y-presentara-uno-nuevo-para-su-debate-este-1-de-diciembre/",
+   "fecha": "2026-11-29T20:06:10Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a3a632b14c07",
+   "titulo": "Escritor Víctor Chávez Romero participó en el programa Pensar Puno para hablar de literatura, memoria andina y el impulso de nunca dejar de volar",
+   "resumen": "El autor presentó sus dos publicaciones recientes y reflexionó sobre la importancia de preservar la memoria histórica y reconocer a las víctimas del conflicto armado interno El escritor Víctor Chávez Romero fue invitado al programa cultural “Pensar Puno” de Radio Onda Azul, donde compartió pasajes…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/escritor-victor-chavez-romero-participo-en-el-programa-pensar-puno-para-hablar-de-literatura-memoria-andina-y-el-impulso-de-nunca-dejar-de-volar/",
+   "fecha": "2026-11-29T20:01:56Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "16d315325220",
+   "titulo": "Parque de las Leyendas: EsSalud enseñó a niños a prevenir el dengue y el golpe de calor",
+   "resumen": "Con juegos, títeres y actividades demostrativas, EsSalud desarrolló una jornada de prevención dirigida a niños y padres de familia en el Parque de las Leyendas, donde aprendieron de manera didáctica cómo protegerse del golpe de calor y prevenir el dengue, informó la institución.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-parque-las-leyendas-essalud-enseno-a-ninos-a-prevenir-dengue-y-golpe-calor-1101903.aspx",
+   "fecha": "2026-11-29T20:00:00Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "d4de53c5c060",
+   "titulo": "ODPE Chucuito-Juli prioriza la atención de más de dos mil personas con discapacidad para la próxima jornada electoral",
+   "resumen": "La entidad prevé brindar facilidades para el ingreso a los locales de votación y garantizar el derecho al sufragio de las personas con discapacidad En el marco de las actividades para la próxima jornada electoral, la Oficina Descentralizada de Procesos Electorales (ODPE) Chucuito-Juli ha…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/odpe-chucuito-juli-prioriza-la-atencion-de-mas-de-dos-mil-personas-con-discapacidad-para-la-proxima-jornada-electoral/",
+   "fecha": "2026-11-29T19:59:11Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "203f675f9b99",
+   "titulo": "La Bella Luz anunció el estreno de “LBL: La Serie” para 2027 tras la suspensión de su anterior proyecto",
+   "resumen": "La agrupación de cumbia norteña reveló que lanzará la serie que cuenta su historia, pese a que anteriormente fue cancelado",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/la-bella-luz-anuncio-el-estreno-de-lbl-la-serie-para-2027-tras-la-suspension-de-su-anterior-proyecto/",
+   "fecha": "2026-11-29T19:55:55Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "1940e91be472",
+   "titulo": "Becario de Ángeles de la Caridad y la Música invita a jóvenes a participar en el concurso de becas y desarrollar proyectos sociales",
+   "resumen": "Cristhian Renzo Gálvez Ortega, ganador de la XIV edición, ejecutó un proyecto de capacitación dirigido a comerciantes minoristas y destacó la oportunidad de contribuir al desarrollo de la sociedad Cristhian Renzo Gálvez Ortega, ganador de la XIV edición del Concurso de Becas de Radio Onda Azul y…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/becario-de-angeles-de-la-caridad-y-la-musica-invita-a-jovenes-a-participar-en-el-concurso-de-becas-y-desarrollar-proyectos-sociales/",
+   "fecha": "2026-11-29T19:55:40Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "3b7316bd1375",
+   "titulo": "“Los Infiltrados” promueve la defensa de los derechos de la niñez y alerta sobre los riesgos de la violencia y el uso de internet",
+   "resumen": "Durante el programa, estudiantes y una representante de la Defensoría del Pueblo reflexionaron sobre la protección infantil, la violencia escolar y el uso responsable de la tecnología En una edición más del programa “Los Infiltrados”, los estudiantes de la Institución Educativa Secundaria Carlos…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/los-infiltrados-promueve-la-defensa-de-los-derechos-de-la-ninez-y-alerta-sobre-los-riesgos-de-la-violencia-y-el-uso-de-internet/",
+   "fecha": "2026-11-29T19:54:36Z",
+   "temas": [
+    "educacion",
+    "conflicto_social"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "274212e4f75b",
+   "titulo": "Ceplan organiza congreso internacional gratuito para afrontar los desafíos del Perú",
+   "resumen": "¿Cómo lograr que las decisiones del Estado se traduzcan en mejores servicios, mayores oportunidades y bienestar para las familias peruanas? Esta será una de las principales interrogantes que abordarán expertos de siete países y representantes de organismos internacionales durante el V Congreso…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ceplan-organiza-congreso-internacional-gratuito-para-afrontar-los-desafios-del-peru-1101915.aspx",
+   "fecha": "2026-11-29T19:51:10Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "681c971ca72e",
+   "titulo": "Importante especie del mar peruano entra en alerta por el Fenómeno El Niño y el calentamiento del mar: ¿cuál es y por qué sostiene miles de empleos?",
+   "resumen": "Las proyecciones indican que el calentamiento del océano peruano podría extenderse hasta 2027, alterando la distribución y disponibilidad del calamar gigante y afectando la economía de miles de familias.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/11/29/importante-especie-del-mar-peruano-entra-en-alerta-por-el-fenomeno-el-nino-y-el-calentamiento-del-mar-cual-es-y-por-que-sostiene-miles-de-empleos-2852875",
+   "fecha": "2026-11-29T19:46:40Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "cabd1a526348",
+   "titulo": "Beto Ortiz se graduó en comunicaciones a los 58 años: “No importa cuándo ni en qué orden hagas las cosas”",
+   "resumen": "El periodista culminó sus estudios universitarios y participó de la ceremonia de graduación acompañado de su gran amiga, Carla García",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/beto-ortiz-se-graduo-en-comunicaciones-a-los-58-anos-no-importa-cuando-ni-en-que-orden-hagas-las-cosas/",
+   "fecha": "2026-11-29T19:42:53Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "69df840d0e2b",
+   "titulo": "Empleo en Perú: las 5 habilidades que serán más valoradas por las empresas en 2027 ante el avance de la IA",
+   "resumen": "Solo una de cada seis empresas ofrece capacitación continua en habilidades como liderazgo y adaptabilidad, pese a que estas competencias serán más demandadas en Perú hacia 2027, según un estudio internacional",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/empleo-en-peru-las-5-habilidades-que-seran-mas-valoradas-por-las-empresas-en-2027-ante-el-avance-de-la-ia/",
+   "fecha": "2026-11-29T19:40:56Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "eefd1d603324",
+   "titulo": "Segunda vuelta regional: JNE fiscaliza capacitación de ONPE a miembros de mesa",
+   "resumen": "El Jurado Nacional de Elecciones (JNE) fiscalizó la jornada de capacitación que la Oficina Nacional de Procesos Electorales (ONPE), a través de sus oficinas descentralizadas, impartió hoy a los ciudadanos que ejercerán como miembros de mesa de sufragio en la Segunda Elección Regional 2026 (SER…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-segunda-vuelta-regional-jne-fiscaliza-capacitacion-onpe-a-miembros-mesa-1101911.aspx",
+   "fecha": "2026-11-29T19:37:21Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "44136380151c",
+   "titulo": "Perú y Finlandia fortalecen cooperación tecnológica para impulsar una minería sostenible",
+   "resumen": "Perú y Finlandia buscan fortalecer sus relaciones de cooperación tecnológica y promover nuevas oportunidades de inversión para impulsar una minería responsable y sostenible. El tema fue abordado durante una reunión entre la viceministra de Minas, Mayra Figueroa, y el viceministro de Economía y…",
+   "medio": "Diario Jornada",
+   "medio_id": "jornada",
+   "url": "https://jornada.com.pe/peru-y-finlandia-fortalecen-cooperacion-tecnologica-para-impulsar-una-mineria-sostenible/",
+   "fecha": "2026-11-29T19:35:45Z",
+   "temas": [
+    "mineria",
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "e0ed74b1a8e9",
+   "titulo": "¡Hoy hasta las 6:00 p. m.! Más de 150 perros y gatos rescatados buscan un hogar en el Parque de la Exposición: también habrá campaña veterinaria gratuita",
+   "resumen": "Los asistentes podrán adoptar mascotas saludables y disfrutar de servicios veterinarios gratuitos, adquisición de regalos y ferias para mascotas durante el evento.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/11/29/hoy-hasta-las-600-p-m-mas-de-150-perros-y-gatos-rescatados-buscan-un-hogar-en-el-parque-de-la-exposicion-tambien-habra-campana-veterinaria-gratuita-380944",
+   "fecha": "2026-11-29T19:18:42Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a5bc53b56c9f",
+   "titulo": "Senamhi prevé temperaturas de hasta 37 °C en la costa norte hasta el 2 de diciembre",
+   "resumen": "Las temperaturas diurnas podrían alcanzar los 37 °C en localidades de la costa norte del Perú entre este domingo 29 de noviembre y el miércoles 2 de diciembre, según el aviso meteorológico emitido por el Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi).",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/senamhi-preve-temperaturas-de-hasta-37-c-en-la-costa-norte-hasta-el-2-de-diciembre-noticia/",
+   "fecha": "2026-11-29T19:17:08Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a94f6a3f08da",
+   "titulo": "Juan Carlos Rey de Castro y Sebastián Stimman hablan de ‘Av. Larco’, una reposición que une a nuevas generaciones con la memoria del Perú",
+   "resumen": "Los intérpretes de Andrés y Javier destacaron la respuesta de los asistentes y el valor de una historia que reúne canciones, amistad, diversidad y memoria peruana",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/juan-carlos-rey-de-castro-y-sebastian-stimman-hablan-de-av-larco-una-reposicion-que-une-a-nuevas-generaciones-con-la-memoria-del-peru/",
+   "fecha": "2026-11-29T19:00:05Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "216094ca709d",
+   "titulo": "Día del Influencer: ¿cómo están influyendo las redes sociales la formación de escolares?",
+   "resumen": "Los referentes de niños y adolescentes ya no están únicamente en casa, el colegio o su entorno cercano. También están detrás de una pantalla. Influencers y creadores de contenido forman parte de las conversaciones diarias de los escolares, influyen en sus gustos, despiertan nuevos intereses y, en…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-dia-del-influencer-como-estan-influyendo-las-redes-sociales-formacion-escolares-1101899.aspx",
+   "fecha": "2026-11-29T19:00:00Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "3e60c5325a51",
+   "titulo": "Más de 680 distritos de la costa norte y la sierra del Perú enfrentan riesgo de huaicos en los próximos días",
+   "resumen": "Las autoridades meteorológicas y de defensa civil advirtieron sobre precipitaciones extremas que golpearán la sierra y el litoral norte durante tres jornadas continuas, amenazando la estabilidad de diversos terrenos comunales",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/mas-de-680-distritos-de-la-costa-norte-y-la-sierra-del-peru-enfrentan-riesgo-de-huaicos-para-los-proximos-dias/",
+   "fecha": "2026-11-29T18:57:02Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "78556a219cf4",
+   "titulo": "Imparables: bancos en Perú ganan S/13.720 millones hasta octubre con una morosidad que toca mínimos de una década",
+   "resumen": "No obstante, el sistema bancario mantiene una cobertura de provisiones de 185% sobre la cartera atrasada, ante el riesgo de un deterioro de la calidad crediticia vinculado con El Niño",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/imparables-bancos-en-peru-ganan-s13720-millones-hasta-octubre-con-una-morosidad-que-toca-minimos-de-una-decada/",
+   "fecha": "2026-11-29T18:53:35Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "9587e9c4fb19",
+   "titulo": "Crean Sistema de Información del Mercado Laboral durante el Fenómeno El Niño",
+   "resumen": "El Ministerio de Trabajo y Promoción del Empleo (MTPE), aprobó la creación del “Sistema de Información del Mercado Laboral durante el Fenómeno El Niño (SIMELFEN)”, a fin de contar con datos estadísticos para promover la reactivación laboral de las zonas afectadas.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-crean-sistema-informacion-del-mercado-laboral-durante-fenomeno-nino-1101908.aspx",
+   "fecha": "2026-11-29T18:46:00Z",
+   "temas": [
+    "desastres",
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "dd303d4a1878",
+   "titulo": "Este es el top 10 de las canciones de K-pop más populares del momento en iTunes Perú",
+   "resumen": "La industria del K-pop representa ingresos multimillonarios para Corea del Sur y ha impulsado de manera significativa las exportaciones tanto musicales como televisivas del país",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/este-es-el-top-10-de-las-canciones-de-k-pop-mas-populares-del-momento-en-itunes-peru/",
+   "fecha": "2026-11-29T18:32:07Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "122d13f009bd",
+   "titulo": "Jonatan Rojas responde a Luciana Roy luego de asegurar que su ‘mamitis’ afectó su relación: “Es algo personal”",
+   "resumen": "El cantante de cumbia se refirió a las palabras de su expareja y resaltó que en su carrera ha preferido no hablar de su vida privada",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/jonatan-rojas-responde-a-luciana-roy-luego-de-asegurar-que-su-mamitis-afecto-su-relacion-es-algo-personal/",
+   "fecha": "2026-11-29T18:10:45Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "ed8f9952e68e",
+   "titulo": "Lluvias en Perú aún golpean y ponen en jaque a 686 distritos en costa norte y sierra",
+   "resumen": "Indeci exhortó a las autoridades de los gobiernos regionales y locales a verificar que las rutas de evacuación se encuentren despejadas y debidamente señalizadas. ¿Dónde están los distritos con más riesgo?",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/lluvias-en-peru-aun-golpean-y-ponen-en-jaque-a-686-distritos-en-costa-norte-y-sierra-noticia/",
+   "fecha": "2026-11-29T18:04:20Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "94b4bde265d8",
+   "titulo": "Terror en Huarua: detienen a hermanos que liderían una organización criminal vinculados a 12 asesinatos",
+   "resumen": "Los investigados fueron intervenidos dentro de un hotel de la Panamericana Norte, donde los agentes hallaron armas, municiones, celulares y dinero en efectivo",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/terror-en-huarua-detienen-a-hermanos-que-liderian-una-organizacion-criminal-vinculados-a-12-asesinatos/",
+   "fecha": "2026-11-29T18:02:36Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "dfc499c40ed0",
+   "titulo": "Café peruano: envíos caen, mientras necesita fortalecer su competitividad para sostenerse",
+   "resumen": "De acuerdo con cifras de la Sunat, a septiembre, las exportaciones de café (en grano verde) sumaron US$ 969 millones, una caída de 2.9%. En el mismo periodo, el volumen exportado se redujo un 2%, hasta las 138,224 toneladas.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/economia/cafe-peruano-envios-caen-mientras-necesita-fortalecer-su-competitividad-para-sostenerse-noticia/",
+   "fecha": "2026-11-29T17:59:53Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "40f385352fe0",
+   "titulo": "Lluvia de “extrema intensidad” al norte del Perú: se prevén 3 días de tormenta",
+   "resumen": "Senamhi pronostica lluvias de moderada a extrema intensidad en la costa norte y sierra del Perú del 30 de noviembre al 2 de diciembre.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/economia/lluvia-de-extrema-intensidad-al-norte-del-peru-fen-se-preven-3-dias-de-tormenta-noticia/",
+   "fecha": "2026-11-29T17:55:48Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "2fbe346b7b68",
+   "titulo": "Gobierno designa a Rafael Rey como embajador del Perú en España y nombra nuevos representantes diplomáticos",
+   "resumen": "El Poder Ejecutivo nombró a Rafael Rey como embajador extraordinario y plenipotenciario del Perú en el Reino de España, mediante la Resolución Suprema N.º 198-2026-RE, publicada el 28 de noviembre en el diario oficial El Peruano. La disposición lleva las firmas de la presidenta Keiko Fujimori y…",
+   "medio": "Diario Jornada",
+   "medio_id": "jornada",
+   "url": "https://jornada.com.pe/gobierno-designa-a-rafael-rey-como-embajador-del-peru-en-espana-y-nombra-nuevos-representantes-diplomaticos/",
+   "fecha": "2026-11-29T17:28:43Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "c84bf5197d7a",
+   "titulo": "FEN: Frente a las lluvias, cinco puntos de tu casa que debes revisar para prevenir accidentes",
+   "resumen": "Una filtración cerca de un tomacorriente, un desagüe obstruido o una cobertura mal asegurada pueden convertirse en un peligro frente a las lluvias. En Perú, un estudio actualizado del Centro Nacional de Estimación, Prevención y Reducción del Riesgo de Desastres – CENEPRED, identificó 209 distritos…",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/11/fen-frente-a-las-lluvias-cinco-puntos-de-tu-casa-que-debes-revisar-para-prevenir-accidentes/",
+   "fecha": "2026-11-29T17:18:19Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a48f7c478f12",
+   "titulo": "Fenómeno El Niño: MTC declara en emergencia seis aeropuertos por riesgo de intensas lluvias",
+   "resumen": "La medida comprende los terminales de Tumbes, Piura, Chiclayo, Trujillo, Cajamarca y Pucallpa. Se destinarán hasta US$ 4.63 millones a obras preventivas",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/peru/fenomeno-el-nino-mtc-declara-en-emergencia-seis-aeropuertos-por-riesgo-de-intensas-lluvias-noticia/",
+   "fecha": "2026-11-29T17:10:54Z",
+   "temas": [
+    "desastres",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.18,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130100",
+     "precision": "provincia",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Cajamarca",
+     "ubigeo": "060101",
+     "precision": "distrito",
+     "provincia": "Cajamarca",
+     "departamento": "Cajamarca",
+     "lon": -78.5107,
+     "lat": -7.1546,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Callería",
+     "ubigeo": "250101",
+     "precision": "distrito",
+     "provincia": "Coronel Portillo",
+     "departamento": "Ucayali",
+     "lon": -74.5434,
+     "lat": -8.36795,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "24c062bcfde0",
+   "titulo": "Cuatro top 100 y dos figuras del dobles: así es Gran Bretaña, rival de Perú en Copa Davis",
+   "resumen": "El equipo peruano capitaneado por Luis Horna y liderado por Ignacio Buse, jugará como visitante entre el 5 y 8 de febrero del próximo año.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/tenis/copa-davis/cuatro-top-100-y-dos-figuras-del-dobles-asi-es-gran-bretana-rival-de-peru-con-ignacio-buse-juan-pablo-varillas-noticia-1720394",
+   "fecha": "2026-11-29T17:09:16Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "19eb0e448462",
+   "titulo": "Entrenador de Alianza Lima calienta el clásico ante Universitario por la Liga Peruana de Vóley",
+   "resumen": "Alejandro Schneider destacó el momento que atraviesa Alianza Lima de cara al clásico ante Universitario.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/voley/mas-voley/alianza-lima-alejandro-schneider-hablo-de-duelo-ante-universitario-en-la-liga-peruana-de-voley-noticia-1720393",
+   "fecha": "2026-11-29T17:00:13Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "4b2a1b0ef848",
+   "titulo": "Jessica Newton aclara su vínculo con la madre de Deyvis Orosco y le agradece haber criado ‘un chico de bien’",
+   "resumen": "La madre de Cassandra Sánchez Dela Madrid señaló que no existiría motivo para llevarse mal con su consuegra y tuvo halagos para ella como madre",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/jessica-newton-aclara-su-vinculo-con-la-madre-de-deyvis-orosco-y-le-agradece-haber-criado-un-chico-de-bien/",
+   "fecha": "2026-11-29T16:57:37Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "cd23daf84d89",
+   "titulo": "ONPE realiza simulacro del sistema de cómputo para las elecciones regionales del 6 de diciembre",
+   "resumen": "La Oficina Nacional de Procesos Electorales (ONPE) realizó este domingo un simulacro del sistema de cómputo electoral que se utilizará en las elecciones del próximo 6 de diciembre, cuando aproximadamente 12 millones de peruanos acudirán a las urnas en 15 regiones del país para elegir a sus…",
+   "medio": "El Tiempo",
+   "medio_id": "eltiempo",
+   "url": "https://eltiempo.pe/nacional/onpe-realiza-simulacro-del-sistema-de-computo-para-las-elecciones-regionales-del-6-de-diciembre/",
+   "fecha": "2026-11-29T16:56:50Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "c9e246e20004",
+   "titulo": "Camas UCI bajo presión por dengue: clínicas piden mecanismo extraordinario para recibir pacientes",
+   "resumen": "Ocho de cada diez camas UCI están ocupadas en el país, mientras los beneficiarios de los intercambios prestacionales cayeron de 3,8 millones en 2022 a 265.804 en 2025, según ComexPerú",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/camas-uci-bajo-presion-por-dengue-clinicas-piden-mecanismo-extraordinario-para-recibir-pacientes/",
+   "fecha": "2026-11-29T16:53:40Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "45164312a15b",
+   "titulo": "Nuevas formas de cultivar alimentos, el polémico negocio de la arena silícea para el fracking en Argentina y alarma por carretera entre Perú y Brasil | Lo más leído",
+   "resumen": "Esta semana presentamos un especial sobre cómo comunidades de América Latina impulsan la producción de alimentos sin agotar la tierra, a través de prácticas que buscan recuperar los suelos, proteger la biodiversidad y fortalecer sus territorios. Además, les explicamos por qué el negocio de la…",
+   "medio": "Mongabay Latam",
+   "medio_id": "mongabay",
+   "url": "https://es.mongabay.com/2026/11/alimentos-polemico-arena-silicea-fracking-argentina-carretera-peru-brasil/",
+   "fecha": "2026-11-29T16:21:55Z",
+   "temas": [
+    "infraestructura",
+    "medio_ambiente"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "e41dac27c3f2",
+   "titulo": "Denis Villeneuve promete respetar el ADN de James Bond y llevarlo al mundo actual",
+   "resumen": "El director canadiense adelantó que su película del agente 007 conservará las tradiciones de la saga, pero tendrá una mirada contemporánea. Robert Pattinson protagonizará la nueva entrega, cuyo estreno está previsto para 2028.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/famosos/celebridades/denis-villeneuve-promete-respetar-el-adn-de-james-bond-y-llevarlo-al-mundo-actual-noticia-1720387",
+   "fecha": "2026-11-29T16:17:25Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "0c05a44495ac",
+   "titulo": "Diputado Edwin Espinoza dice que se requiere una reforma de la Policía Nacional: \"El crimen organizado ya no siente ninguna amenaza\"",
+   "resumen": "El diputado de Buen Gobierno, quien integra la Comisión de Defensa Nacional y Orden Interno, señaló que en la comisión se han conformado grupos de trabajo para evaluar diferentes aspectos de la PNP.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/politica/congreso/diputado-edwin-espinoza-dice-que-se-requiere-una-reforma-de-la-policia-nacional-el-crimen-organizado-ya-no-siente-ninguna-amenaza-noticia-1720380",
+   "fecha": "2026-11-29T15:54:58Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "61a258ece315",
+   "titulo": "JNE: restricciones por la segunda vuelta inician este lunes 30 en 15 regiones",
+   "resumen": "Desde el lunes 30 se prohíben las encuestas y en las fechas siguientes empiezan las restricciones para mítines, propaganda y venta de alcohol, con multas o cárcel según la falta.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/11/29/jne-restricciones-por-la-segunda-vuelta-inician-este-lunes-30-en-15-regiones-hnews-869855",
+   "fecha": "2026-11-29T15:48:01Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "fdb796d2d5a1",
+   "titulo": "Presidente de la Confiep: “Intervención de la Contraloría no frenó la corrupción”",
+   "resumen": "Empresario Jorge Zapata dijo que, lamentablemente, el órgano de control interno se equivocó en sus gestiones anteriores, impuso miedo entre funcionarios responsables y evitaron seguir con las obras",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/economia/jorge-zapata-presidente-confiep-intervencion-de-la-contraloria-no-freno-la-corrupcion-noticia/",
+   "fecha": "2026-11-29T15:47:02Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "e5223905fa3e",
+   "titulo": "Ministro de Vivienda pide a piuranos ''subir sus pertenencias de valor al segundo piso'' ante lluvias",
+   "resumen": "Mauricio Arnillas dijo que el actual Fenómeno El Niño ya supera registros de eventos anteriores y recomendó a la población de zonas inundables prepararse ante un escenario de mayores precipitaciones. Al menos 1.200 viviendas fueron identificadas como damnificadas en las urbanizaciones El Chilcal e…",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/11/29/ministro-de-vivienda-pide-a-piuranos-subir-sus-pertenencias-de-valor-al-segundo-piso-ante-lluvias-2816683",
+   "fecha": "2026-11-29T15:28:38Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "56d84daf4f4c",
+   "titulo": "El fantasma de Mr. Poh y Ernesto Facho",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/cultura/el-fantasma-de-mr-poh-y-ernesto-facho-trujillo-la-libertad-peru-noticia/",
+   "fecha": "2026-11-29T15:28:12Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "d917aa6f2715",
+   "titulo": "Joyeros peruanos exportan casi la mitad que hace un año: envíos se hunden 53,4% hasta septiembre de 2026",
+   "resumen": "Ya no es negocio. Las ventas externas del sector sumaron US$ 43,8 millones entre enero y septiembre, afectadas por una menor demanda desde Estados Unidos y la salida de 94 empresas del mercado internacional",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/joyeros-peruanos-exportan-casi-la-mitad-que-hace-un-ano-envios-se-hunden-534-hasta-septiembre-de-2026/",
+   "fecha": "2026-11-29T15:26:21Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "9786507be883",
+   "titulo": "José Antonio Chang plantea llevar universidades al top 100",
+   "resumen": "José Antonio Chang planteó que tres o cuatro universidades públicas del Perú alcancen el top 100 mundial y anunció que Beca 18 reorientará el 80% de sus recursos a carreras técnicas, ingeniería y tecnología.",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/jose-antonio-chang-plantea-llevar-universidades-al-top-100-n496549",
+   "fecha": "2026-11-29T15:10:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "ff193264f1e9",
+   "titulo": "Ser referente sin dejar de ser tú: el poder del propósito",
+   "resumen": "POR: NATALY ZAÁ Vivimos en una época donde muchas personas desean ser visibles. Tener más seguidores, más reconocimiento o mayor influencia parece haberse convertido en una meta para muchos. Sin embargo, existe una pregunta que vale la pena hacerse: ¿de qué sirve que muchas personas te conozcan…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/ser-referente-sin-dejar-de-ser-tu-el-poder-del-proposito/",
+   "fecha": "2026-11-29T15:00:04Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a7a77aec0130",
+   "titulo": "Mar peruano bajo alerta por oleajes: prevén episodios de fuerte intensidad hasta el 4 de diciembre",
+   "resumen": "El aviso especial de la DHN indica oleajes del suroeste, noroeste y oeste, afectando principalmente playas abiertas y semiabiertas del litoral. Eventos anómalos se prevén durante días específicos.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/11/29/mar-peruano-bajo-alerta-por-oleajes-preven-episodios-de-fuerte-intensidad-hasta-el-4-de-diciembre-1335885",
+   "fecha": "2026-11-29T14:58:32Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "1eeb49c3dbd4",
+   "titulo": "Viargoca FC va por el título de la Copa Perú y el ascenso a la Liga 2",
+   "resumen": "El fútbol arequipeño vuelve a paralizarse hoy domingo desde las 14:00 horas, cuando Viargoca FC salte al gramado del Estadio Hugo Sotil Yerén, en Villa El Salvador, en Lima, para enfrentar a ADA Cajabamba de Cajamarca en la gran final de la edición 53 de la Copa Perú. El duelo, que será…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/11/29/viargoca-fc-va-por-el-titulo-de-la-copa-peru-y-el-ascenso-a-la-liga-2/",
+   "fecha": "2026-11-29T14:53:37Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Villa",
+     "ubigeo": "210105",
+     "ccpp": "2101050061",
+     "precision": "centro_poblado",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -69.8168,
+     "lat": -15.70619,
+     "confianza": 0.27,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Cajabamba",
+     "ubigeo": "060200",
+     "precision": "provincia",
+     "provincia": "Cajabamba",
+     "departamento": "Cajamarca",
+     "lon": -78.04598,
+     "lat": -7.6231,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Cajamarca",
+     "ubigeo": "060000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cajamarca",
+     "lon": -78.5107,
+     "lat": -7.1546,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a2b96886feaa",
+   "titulo": "Nacho Di Marco aclaró la verdad sobre su ampay con Korina Rivadeneira: “Su mejor amiga vive en mi edificio”",
+   "resumen": "El actor explicó la razón por la que ingresó al mismo edificio con la modelo, después de celebrar su cumpleaños con amigos",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/nacho-di-marco-aclaro-la-verdad-sobre-su-ampay-con-korina-rivadeneira-su-mejor-amiga-vive-en-mi-edificio/",
+   "fecha": "2026-11-29T14:50:06Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "ee05cc3ec242",
+   "titulo": "Dengue: advierten que la enfermedad puede agravarse desde el cuarto día de fiebre y alertan sobre signos de alarma",
+   "resumen": "El dengue puede presentar complicaciones a partir del cuarto día de fiebre, incluso cuando la temperatura comienza a disminuir. Por ello, reconocer los signos de alarma y acudir oportunamente a un establecimiento de salud es fundamental para evitar que la enfermedad evolucione a un cuadro grave…",
+   "medio": "El Tiempo",
+   "medio_id": "eltiempo",
+   "url": "https://eltiempo.pe/nacional/dengue-advierten-que-la-enfermedad-puede-agravarse-desde-el-cuarto-dia-de-fiebre-y-alertan-sobre-signos-de-alarma/",
+   "fecha": "2026-11-29T14:40:32Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "0e07c3ac458b",
+   "titulo": "Día Internacional del Jaguar: cinco historias sobre la conservación del felino más grande de América | Lecturas ambientales",
+   "resumen": "Este 29 de noviembre es el Día Internacional del Jaguar, una fecha para recordar la importancia de proteger al felino más grande de América y los territorios que necesita para sobrevivir. En Colombia, México, Perú, Honduras y Bolivia se desarrollan iniciativas que buscan garantizar su…",
+   "medio": "Mongabay Latam",
+   "medio_id": "mongabay",
+   "url": "https://es.mongabay.com/2026/11/dia-internacional-jaguar-historias-conservacion-felino-lecturas-ambientales/",
+   "fecha": "2026-11-29T14:33:33Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "b922dc2c4d84",
+   "titulo": "¡Hasta casi 10 horas sin luz! Anuncian corte prolongado para este lunes 30 de noviembre en Perú: revisa AQUÍ las zonas y horarios",
+   "resumen": "Pluz Energía y las empresas del Grupo Distriluz programaron cortes de electricidad para este lunes 30 de noviembre en siete distritos del Perú. Revisa las zonas afectadas y los horarios de reposición del servicio.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/11/29/corte-de-luz-30-de-noviembre-pluz-energia-e-hidrandina-anuncian-interrupciones-en-lima-y-regiones-del-peru-1010534",
+   "fecha": "2026-11-29T14:31:18Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "7394d25ed032",
+   "titulo": "Goethe versus Hölderlin",
+   "resumen": "POR: EIFFEL RAMÍREZ AVILÉS La historia está hecha de vidas. De vidas asombrosas. Alguna vez un pensador dijo que, por ende, la historia es biografía. Si miramos al pasado, podemos hallar un conjunto de moles arquitectónicas, vetustas y polvorientas, sin ánima. Si miramos al pasado correctamente…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/goethe-versus-holderlin/",
+   "fecha": "2026-11-29T14:30:55Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "2b855f4cb0ab",
+   "titulo": "Inseguridad en Lima: crece la preocupación por ataques armados que ya dejaron dos muertos y una mujer herida",
+   "resumen": "Las autoridades investigan hechos registrados en Villa El Salvador, Ventanilla y San Juan de Miraflores, donde vecinos denunciaron asaltos, robos y atentados recurrentes en zonas transitadas por familias",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/inseguridad-en-lima-crece-la-preocupacion-por-ataques-armados-que-ya-dejaron-dos-muertos-y-una-mujer-herida/",
+   "fecha": "2026-11-29T14:14:01Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Juan de Miraflores",
+     "ubigeo": "150133",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.96371,
+     "lat": -12.16349,
+     "confianza": 0.26,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Villa",
+     "ubigeo": "210105",
+     "ccpp": "2101050061",
+     "precision": "centro_poblado",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -69.8168,
+     "lat": -15.70619,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Ventanilla",
+     "ubigeo": "070106",
+     "precision": "distrito",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.12782,
+     "lat": -11.87721,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "475a0fdf88c6",
+   "titulo": "Diez mil degustan papa a la huancaína más grande del mundo",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huancayo/diez-mil-degustan-papa-a-la-huancaina-mas-grande-del-mundo-noticia/",
+   "fecha": "2026-11-29T14:09:19Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "6b1a38885ce2",
+   "titulo": "Richard Gallango presentará su poemario ´Delato´ en la Feria del Libro Ricardo Palma",
+   "resumen": "El escritor y director publicitario Richard Gallango presentará su nuevo poemario, Delato, el próximo domingo 6 de diciembre, a las 3:00 p. m., en el auditorio Blanca Varela de la Feria del Libro Ricardo Palma. La publicación, editada por Yara Ediciones, reúne una propuesta poética que aborda el…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/richard-gallango-presentara-su-poemario-delato-en-la-feria-del-libro-ricardo-palma/",
+   "fecha": "2026-11-29T14:05:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "91b5ed68c3d5",
+   "titulo": "IIMP RINDIÓ HOMENAJE A ASOCIADOS DE DESTACADA TRAYECTORIA",
+   "resumen": "Fuente: IIMP En el marco de su 83.º aniversario, la institución reconoció a sus asociados por su contribución al desarrollo de la minería peruana, su compromiso y su aporte a la formación de nuevas generaciones de profesionales. Lima, 29 de noviembre de 2026.- Como es tradicional, en el marco de…",
+   "medio": "RCR",
+   "medio_id": "rcr",
+   "url": "https://www.rcrperu.com/iimp-rindio-homenaje-a-asociados-de-destacada-trayectoria/",
+   "fecha": "2026-11-29T14:03:46Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "1af29be83c35",
+   "titulo": "LA EXCELENCIA TÉCNICA EN LAS PRIMERAS ETAPAS ES CLAVE PARA EVITAR SOBRECOSTOS EN PROYECTOS MINEROS, AFIRMA ESPECIALISTA",
+   "resumen": "Fuente: IIMP Camila Yépez, directora del IIMP, destacó que aplicar metodologías como FEL e integrar criterios ESG desde el diseño permite reducir riesgos y optimizar inversiones. Lima, 29 de noviembre de 2026.- El desarrollo de un proyecto minero competitivo comienza mucho antes de su…",
+   "medio": "RCR",
+   "medio_id": "rcr",
+   "url": "https://www.rcrperu.com/la-excelencia-tecnica-en-las-primeras-etapas-es-clave-para-evitar-sobrecostos-en-proyectos-mineros-afirma-especialista/",
+   "fecha": "2026-11-29T13:56:28Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "7f4c67c789a0",
+   "titulo": "Puerto Escondido, la reserva mexicana que protege una de las olas de surf más poderosas del mundo, busca reconocimiento oficial",
+   "resumen": "Al sur del océano Pacífico, una tormenta sopla con fuerza. Parte de su energía escapa y viaja por miles de kilómetros a través del agua. Forma una ola que se organiza hasta alcanzar la costa de Oaxaca, México. Aquí encuentra un cañón submarino que concentra su energía y un fondo de arena que la…",
+   "medio": "Mongabay Latam",
+   "medio_id": "mongabay",
+   "url": "https://es.mongabay.com/2026/11/mexico-puerto-escondido-reserva-olas-surf-busca-reconocimiento-oficial/",
+   "fecha": "2026-11-29T13:55:12Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "20d2945a24f6",
+   "titulo": "Anely Dávila cuenta cómo le propusieron ser parte de Corazón Serrano: “Llegó en un momento inesperado”",
+   "resumen": "La cantante se sinceró sobre su ingreso a la nueva agrupación tras su salida de La Bella Luz",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/anely-davila-cuenta-como-le-propusieron-ser-parte-de-corazon-serrano-llego-en-un-momento-inesperado/",
+   "fecha": "2026-11-29T13:54:23Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "4d4a42f9dfd5",
+   "titulo": "¿Piensas comprar un auto antes de fin de año? Cuatro puntos para evaluar un seminuevo",
+   "resumen": "El mercado de vehículos usados creció 14% en el primer semestre de 2026 y abrió alternativas para quienes buscan cambiar de auto con un presupuesto más acotado",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/piensas-comprar-un-auto-antes-de-fin-de-ano-cuatro-puntos-para-evaluar-un-seminuevo/",
+   "fecha": "2026-11-29T13:50:13Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "ff0779cae111",
+   "titulo": "Chang plantea top 100 mundial y anuncia pago a universidades por becarios de Beca 18",
+   "resumen": "El ministro de Educación, José Antonio Chang, planteó que tres o cuatro universidades públicas figuren entre las 100 mejores del mundo y anunció un pago a las estatales por cada becario de Beca 18. También admitió que se crearon 55 universidades públicas en cinco años sin planificación adecuada.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/chang-top-100-universidades-beca-18",
+   "fecha": "2026-11-29T13:50:09Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "193740395ea7",
+   "titulo": "IIMP: EL REINFO DEBE CERRAR EL 31 DE DICIEMBRE SIN RENOVACIÓN Y LA NUEVA LEY MAPE DEBE INCLUIR REQUISITOS PARA LOS MINEROS CON INSCRIPCIÓN VIGENTE",
+   "resumen": "Fuente: IIMP El presidente del IIMP planteó que el registro termine definitivamente en diciembre y que el Congreso apruebe una ley que ofrezca una ruta de formalización a quienes cumplan condiciones concretas. Lima, 29 de noviembre de 2026.– El Instituto de Ingenieros de Minas del Perú (IIMP)…",
+   "medio": "RCR",
+   "medio_id": "rcr",
+   "url": "https://www.rcrperu.com/iimp-el-reinfo-debe-cerrar-el-31-de-diciembre-sin-renovacion-y-la-nueva-ley-mape-debe-incluir-requisitos-para-los-mineros-con-inscripcion-vigente/",
+   "fecha": "2026-11-29T13:46:55Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "c15f6f059afb",
+   "titulo": "Víctimas del ataque en la Costa Verde estarían vinculadas a empresa asaltada por robo de oro en 2021: un policía fue condenado",
+   "resumen": "La indagación sobre la emboscada contra dos ocupantes de un Jeep deberá esclarecer el contenido de los objetos sustraídos y una posible conexión con un atraco previo",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/29/victimas-del-ataque-en-la-costa-verde-estarian-vinculadas-a-empresa-asaltada-por-robo-de-oro-en-2021-un-policia-fue-condenado-por-ese-crimen/",
+   "fecha": "2026-11-29T13:34:06Z",
+   "temas": [
+    "seguridad",
+    "mineria"
+   ],
+   "lugares": []
+  },
+  {
    "id": "cdcf2cf846e9",
    "titulo": "Ministerio de la Producción aprueba “Plan de Promoción y Crecimiento Acuícola 2026-2031”",
    "resumen": "El Ministerio de la Producción (Produce), aprobó el “Plan de Promoción y Crecimiento Acuícola 2026-2031”, a fin de fomentar, desarrollar y regular la acuicultura en sus diversas fases productivas en ambientes marinos, estuarinos y continentales.",
@@ -202,6 +1434,19 @@
    "fecha": "2026-11-29T12:46:34Z",
    "temas": [
     "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "6ca112486a79",
+   "titulo": "Matarani: obra vial en avenida Arequipa alcanza el 45 % de avance",
+   "resumen": "Para la segunda semana de diciembre está prevista la entrega de la obra vial que se ejecuta en la avenida Arequipa, en el tramo correspondiente a la AVIS Porto Alegre, cuyo avance físico alcanza el 45 %. El ingeniero Juan Vargas, gerente de Desarrollo Urbano y Obras Públicas de la comuna distrital…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/matarani-obra-vial-en-avenida-arequipa-alcanza-el-45-de-avance/",
+   "fecha": "2026-11-29T12:46:33Z",
+   "temas": [
+    "infraestructura"
    ],
    "lugares": []
   },
