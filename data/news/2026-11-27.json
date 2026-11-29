@@ -644,6 +644,31 @@
    ]
   },
   {
+   "id": "f6e4667bac33",
+   "titulo": "Piura: sabían lo que venía, pero no hicieron nada | Pico a Pico con Mabel Cáceres (VIDEO)",
+   "resumen": "La inseguridad campea en el Perú - Cosas que solo pasan en el Perú: congresistas de Obras se rebelan a Belmont",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/11/piura-sabian-lo-que-venia-pero-no-hicieron-nada-pico-a-pico-con-mabel-caceres-video/",
+   "fecha": "2026-11-28T02:50:00Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "f01ff4719efd",
    "titulo": "Menor de 11 años se incrusta una aguja en el pie mientras jugaba en parque de Gregorio Albarracín",
    "resumen": "Una menor de 11 años resultó herida luego de pisar accidentalmente una aguja de aproximadamente tres centímetros que se encontraba abandonada en un parque del sector de Santa Rosa, en el distrito Gregorio Albarracín, en Tacna. El incidente motivó la intervención de agentes de Seguridad Ciudadana…",
@@ -10810,6 +10835,67 @@
      "lat": -12.04533,
      "confianza": 0.7,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "af86cfdca76f",
+   "titulo": "Evalúan infraestructuras de hospitales del Seguro Social tras lluvias en Piura",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/evaluan-infraestructuras-de-hospitales-tras-lluvias-en-piura-noticia/",
+   "fecha": "2026-11-27T14:15:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ed616bcd3abf",
+   "titulo": "Loreto: refuerzan atención contra el dengue en Yurimaguas",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/loreto-refuerzan-atencion-contra-el-dengue-en-yurimaguas-noticia/",
+   "fecha": "2026-11-27T14:14:00Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Yurimaguas",
+     "ubigeo": "160201",
+     "precision": "distrito",
+     "provincia": "Alto Amazonas",
+     "departamento": "Loreto",
+     "lon": -76.12805,
+     "lat": -5.88426,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.7,
+     "principal": false
     }
    ]
   },
