@@ -1083,6 +1083,67 @@
    ]
   },
   {
+   "id": "82a4747f747d",
+   "titulo": "Ocho militares, cinco de la FAP y tres del Ejército, murieron en caída de helicóptero en el VRAEM",
+   "resumen": "Ocho militares fallecieron en el accidente de un helicóptero MI-17 de la Fuerza Aérea del Perú (FAP), ocurrido en la zona de Sanabamba, en el Valle de los Ríos Apurímac, Ene y Mantaro (VRAEM), confirmó el Comando Especial VRAEM este viernes 27 de noviembre. Mediante el Comunicado Oficial N.°…",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/11/ocho-militares-cinco-de-la-fap-y-tres-del-ejercito-murieron-en-caida-de-helicoptero-en-el-vraem/",
+   "fecha": "2026-11-29T00:00:54Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sanabamba",
+     "ubigeo": "050509",
+     "ccpp": "0505090016",
+     "precision": "centro_poblado",
+     "provincia": "La Mar",
+     "departamento": "Ayacucho",
+     "lon": -73.64559,
+     "lat": -12.84247,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Apurimac",
+     "ubigeo": "050615",
+     "ccpp": "0506150005",
+     "precision": "centro_poblado",
+     "provincia": "Lucanas",
+     "departamento": "Ayacucho",
+     "lon": -74.23001,
+     "lat": -14.75554,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Mantaro",
+     "ubigeo": "080910",
+     "ccpp": "0809100017",
+     "precision": "centro_poblado",
+     "provincia": "La Convención",
+     "departamento": "Cusco",
+     "lon": -73.93998,
+     "lat": -12.32403,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "1cad26750e20",
    "titulo": "“Cuerpos atados”, la nueva novela de Christian Reynoso, fue presentada en la FIL Puno",
    "resumen": "La más reciente novela del escritor y columnista de nuestro diario, Christian Reynoso, titulada Cuerpos atados (Animal de Invierno, 2026), fue presentada el último viernes en la III Feria del Libro de Puno. Con esta publicación, el autor retorna a la ficción después de siete años, desde su tercera…",
@@ -5236,6 +5297,31 @@
     }
    ],
    "grupo": "b3e7979ad5b1"
+  },
+  {
+   "id": "7ccce0231918",
+   "titulo": "Carlos Infante: “La matanza de Uchuraccay es un golpe terrible a la memoria de los periodistas”",
+   "resumen": "El periodista Carlos Infante, entre la memoria personal y la memoria histórica, nos ofrece en \"Dame tu cámara carajo\" una nueva versión sobre lo que pudo haber sucedido en la matanza de Uchuraccay, en la que murieron 10 personas, entre ellas su padre, el periodista Octavio Infante.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/politica/2026/08/15/carlos-infante-la-matanza-de-uchuraccay-es-un-golpe-terrible-a-la-memoria-de-los-periodistas-hnews-1405080",
+   "fecha": "2026-11-28T16:12:18Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Uchuraccay",
+     "ubigeo": "050410",
+     "precision": "distrito",
+     "provincia": "Huanta",
+     "departamento": "Ayacucho",
+     "lon": -74.14548,
+     "lat": -12.76147,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
   },
   {
    "id": "370d3b451ade",
