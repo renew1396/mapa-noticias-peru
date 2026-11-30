@@ -2,6 +2,57 @@
  "fecha": "2026-11-29",
  "noticias": [
   {
+   "id": "d2eb76356fc3",
+   "titulo": "Ministro Vinelli afirma que el Gobierno atiende directamente a la población afectada por las lluvias en Piura",
+   "resumen": "El Ejecutivo asegura que trabaja en la evacuación del agua acumulada por las intensas lluvias y en la distribución de alimentos y agua para las familias afectadas.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/piura/ministro-vinelli-afirma-que-el-gobierno-atiende-directamente-a-la-poblacion-afectada-por-las-lluvias-en-piura-noticia/",
+   "fecha": "2026-11-30T04:06:32Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f868658147f7",
+   "titulo": "Ministro de Defensa se pronuncia sobre el avance de la inseguridad y las lluvias en el país",
+   "resumen": "Desde un puesto de comando móvil instalado en Piura, Rafael Belaúnde se refirió al asalto ocurrido en la Costa Verde y a las inundaciones que vienen afectando a las regiones del norte del país.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/politica/ministro-de-defensa-se-pronuncia-sobre-el-avance-de-la-inseguridad-y-las-lluvias-en-el-pais-noticia/",
+   "fecha": "2026-11-30T03:57:07Z",
+   "temas": [
+    "seguridad",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "1f063b436a0f",
    "titulo": "Gobiernos regionales exigen a Keiko Fujimori medidas contra el FEN: aseguran que no convocó a Consejo de Estado Regional",
    "resumen": "Los Gores también rechazaron las declaraciones de congresistas oficialistas de Piura, quienes cuestionaron las acciones de las autoridades locales y regionales. Los gobiernos regionales también alertaron que la coordinación del Gobierno de Fujimori \"no resulta suficiente\".",
@@ -18,6 +69,31 @@
      "ubigeo": "200000",
      "precision": "departamento",
      "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "198db5c345fd",
+   "titulo": "Ministro de Defensa estima que drenaje en zonas críticas de Piura concluirá para el mediodía de este lunes",
+   "resumen": "El ministro Rafael Belaunde sostuvo que el Ejército está abocado a las labores de secado de las zonas afectadas. Luego de ello, precisó, se tendrá que limpiar y fumigar estos espacios.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/piura/ministro-de-defensa-estima-que-drenaje-en-zonas-criticas-de-piura-concluira-para-el-mediodia-de-este-lunes-noticia-1720446",
+   "fecha": "2026-11-30T03:17:54Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
      "departamento": "Piura",
      "lon": -80.65779,
      "lat": -5.1524,
@@ -236,6 +312,31 @@
      "lon": -77.07702,
      "lat": -11.86669,
      "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "73c8c0cc385e",
+   "titulo": "ODPE Ilo capacita a miembros de mesa para la segunda vuelta regional",
+   "resumen": "Con ejercicios prácticos y materiales similares a los que se utilizarán durante los comicios, la Oficina Descentralizada de Procesos Electorales (ODPE) Ilo desarrolló este domingo 29 de noviembre una jornada de capacitación dirigida a los miembros de mesa de la Segunda Elección Regional 2026. La…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/odpe-ilo-capacita-a-miembros-de-mesa-para-la-segunda-vuelta-regional/",
+   "fecha": "2026-11-30T01:54:39Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.6,
      "principal": true
     }
    ]
@@ -6210,6 +6311,31 @@
    ]
   },
   {
+   "id": "d4028549b88a",
+   "titulo": "Ilo: Casa Zapata sigue en abandono pese a anuncios de restauración",
+   "resumen": "Vecinos denuncian acumulación de basura, deterioro de estructuras e ingreso de personas al inmueble histórico. En julio de 2025, la municipalidad y la Iglesia anunciaron la reactivación de su recuperación, pero la casona continúa sin ser restaurada. La histórica Casa Zapata, ubicada a pocos metros…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/289382/ilo-casa-zapata-sigue-en-abandono-pese-a-anuncios-de-restauracion/",
+   "fecha": "2026-11-29T11:56:20Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180301",
+     "precision": "distrito",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "dc567dab138e",
    "titulo": "Sedapal ejecutó el corte de agua del sábado 28 en Carabayllo y cerró el del Callao",
    "resumen": "Sedapal programó y ejecutó la interrupción del servicio de agua potable para el sábado 28 de noviembre en el sector 382 de Carabayllo y la culminación del corte iniciado el viernes en los sectores 108 y 109 del Callao. Las restricciones abarcaron zonas delimitadas, no distritos completos.",
@@ -6242,6 +6368,56 @@
      "lat": -12.06318,
      "confianza": 0.7,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a9de7c8bdbe8",
+   "titulo": "Ilo: Subastarán espacios comerciales en tres playas para temporada de verano 2027",
+   "resumen": "Municipalidad Provincial de Ilo realizará este lunes 30 de noviembre la subasta de espacios y servicios en las playas Pozo de Lisas, Puerto Inglés y Boca del Río. El proceso se desarrollará desde las 8:00 de la mañana en el auditorio del COE. Los espacios destinados a actividades comerciales y…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/289378/ilo-subastaran-espacios-comerciales-en-tres-playas-para-temporada-de-verano-2027/",
+   "fecha": "2026-11-29T11:48:53Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "2e008b68d6cc",
+   "titulo": "Ilo: Recolectan más de dos toneladas de residuos electrónicos durante campaña ambiental",
+   "resumen": "Vecinos entregaron 2 310 kilos de aparatos eléctricos y electrónicos en desuso. Con esta segunda jornada, la provincia acumula cerca de cinco toneladas de residuos recolectados durante 2026. Un total de 2 310 kilogramos de residuos eléctricos y electrónicos fueron recolectados durante la segunda…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/289375/ilo-recolectan-mas-de-dos-toneladas-de-residuos-electronicos-durante-campana-ambiental/",
+   "fecha": "2026-11-29T11:43:43Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180301",
+     "precision": "distrito",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.7,
+     "principal": true
     }
    ]
   },

@@ -2,6 +2,144 @@
  "fecha": "2026-11-29",
  "noticias": [
   {
+   "id": "47f2ebfd3046",
+   "titulo": "Cuatro trabajadores del despacho del senador Wilfredo Verano cuentan con denuncias",
+   "resumen": "El congresista de Juntos por el Perú indicó que desconocía estos hechos y que dialogaría con sus asesores para evaluar lo ocurrido.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/politica/cuatro-trabajadores-del-despacho-del-senador-wilfredo-verano-cuentan-con-denuncias-noticia/",
+   "fecha": "2026-11-30T04:41:37Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "079cc61e7e88",
+   "titulo": "Hospital Sabogal: Denuncian falta de medicinas para pacientes oncológicos",
+   "resumen": "Los pacientes oncológicos del Hospital Nacional Alberto Sabogal, de EsSalud, enfrentan una situación crítica debido a la falta de medicamentos esenciales y una serie de deficiencias que comprometen la continuidad de sus tratamientos.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/hospital-sabogal-denuncian-falta-de-medicinas-para-pacientes-oncologicos-noticia/",
+   "fecha": "2026-11-30T04:21:32Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "71e2159ba619",
+   "titulo": "Tres asesores de la Comisión de Ética de Diputados figuran con denuncias por presunta agresión",
+   "resumen": "Tres abogados del equipo de la Comisión de Ética de la Cámara de Diputados, presidida por el diputado Henry Albañil, figuran como denunciados, en registros policiales o fiscales, por presuntas agresiones contra mujeres.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/politica/tres-asesores-de-la-comision-de-etica-de-diputados-figuran-con-denuncias-por-presunta-agresion-noticia/",
+   "fecha": "2026-11-30T04:14:15Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "7292f0aa1fc7",
+   "titulo": "“Eres mi inspiración”: el emotivo mensaje de Magaly Medina tras la graduación de Beto Ortiz",
+   "resumen": "La conductora de ATV recordó que cursa periodismo a distancia, motivada por su colega, quien obtuvo el bachillerato en Comunicaciones a los 58 años tras retomar las aulas en la Universidad de Lima.",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/11/30/eres-mi-inspiracion-el-emotivo-mensaje-de-magaly-medina-tras-la-graduacion-de-beto-ortiz/",
+   "fecha": "2026-11-30T03:47:21Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a584770b73b4",
+   "titulo": "Indeci alerta que 686 distritos de la costa norte y sierra están en riesgo por deslizamientos y huaicos del 30 de noviembre al 2 de diciembre",
+   "resumen": "Cajamarca lidera la lista con 65 distritos en un nivel de riesgo muy alto, seguida de Áncash y Huancavelica. Indeci instó a la población y autoridades a adoptar medidas preventivas ante posibles emergencias por desastres naturales.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/11/29/indeci-alerta-que-686-distritos-de-la-costa-norte-y-sierra-estan-en-riesgo-por-deslizamientos-y-huaicos-del-30-de-noviembre-al-2-de-diciembre-1642473",
+   "fecha": "2026-11-30T03:46:40Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cajamarca",
+     "ubigeo": "060101",
+     "precision": "distrito",
+     "provincia": "Cajamarca",
+     "departamento": "Cajamarca",
+     "lon": -78.5107,
+     "lat": -7.1546,
+     "confianza": 0.21,
+     "principal": true
+    },
+    {
+     "nombre": "Áncash",
+     "ubigeo": "020000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "cad7fa7b94db",
+   "titulo": "Ministerio de Trabajo aprueba lista de microempresas que recibirán 100 soles por empleado formal",
+   "resumen": "Este apoyo económico del Ejecutivo, según indica la resolución, es para las microempresas de entre dos y 10 empleados, con el fin de mitigar el alza de combustibles y los impactos de El Niño Costero.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/economia/economia/ministerio-de-trabajo-aprueba-lista-de-microempresas-beneficiarias-de-subsidio-por-empleado-formal-noticia-1720445",
+   "fecha": "2026-11-30T03:45:34Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "646245eed3b1",
+   "titulo": "El nuevo MRTA del gobierno, desinteligencia o inteligencia interesada",
+   "resumen": "Convertir en política de estado el desconocimiento, confusión y uso indistinto de conceptos como terrorismo y crimen; y, la ignorancia de nuestra reciente historia y presente de violencia y criminalidad puede ser fatal en términos ciudadanos, gubernamentales y nacionales.",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/11/el-nuevo-mrta-del-gobierno-desinteligencia-o-inteligencia-interesada/",
+   "fecha": "2026-11-30T03:39:56Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "ab105b74eb96",
+   "titulo": "Parlamentarios viajaron a sus regiones para votar con presuntamente dinero del Congreso",
+   "resumen": "Alrededor de 58 parlamentarios del Congreso Bicameral pidieron pasajes aéreos para viajar a sus regiones para votar en las Elecciones Regionales y Municipales. Sin embargo, estos fueron financiados presuntamente con dinero del Legislativo.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/politica/parlamentarios-viajaron-a-sus-regiones-para-votar-con-presuntamente-dinero-del-congreso-noticia/",
+   "fecha": "2026-11-30T03:34:50Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": []
+  },
+  {
    "id": "82b4b57d2228",
    "titulo": "Camila Domínguez ganó el Miss Teen Supreme 2026 en Bogotá: la hija de Christian Domínguez y Melanie Martínez rompió en llanto",
    "resumen": "La joven peruana de 18 años llegó a la final junto a la representante de Canadá y ya había sido reconocida como Beautie Face en las eliminatorias. Sus padres la apoyaron con una condición que ella cumplió al pie de la letra.",
@@ -11,6 +149,19 @@
    "fecha": "2026-11-30T03:32:35Z",
    "temas": [
     "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "0b047953f61e",
+   "titulo": "Denuncian que 58 congresistas solicitaron pasajes financiados por el Estado para viajar por las elecciones regionales y municipales",
+   "resumen": "Según un reporte dominicial, las salidas y retornos a la capital fueron programados para viajar los días viernes, sábado o el mismo domingo de votación.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/politica/congreso/denuncian-que-58-congresistas-solicitaron-pasajes-financiados-por-el-estado-para-viajar-por-las-elecciones-regionales-y-municipales-noticia-1720444",
+   "fecha": "2026-11-30T03:29:53Z",
+   "temas": [
+    "politica_local"
    ],
    "lugares": []
   },
@@ -1640,6 +1791,19 @@
    "fecha": "2026-11-29T15:54:58Z",
    "temas": [
     "seguridad"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "b6c148600c06",
+   "titulo": "Produce aprobó un plan para impulsar la acuicultura en el Perú hasta el 2031",
+   "resumen": "Produce aprobó el Plan de Promoción y Crecimiento Acuícola 2026-2031 para impulsar el cultivo de especies en el mar, los estuarios y las aguas continentales del Perú.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/economia/produce-aprobo-un-plan-para-impulsar-la-acuicultura-en-el-peru-hasta-el-2031-noticia/",
+   "fecha": "2026-11-29T15:49:47Z",
+   "temas": [
+    "otros"
    ],
    "lugares": []
   },
