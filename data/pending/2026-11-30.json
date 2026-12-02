@@ -816,6 +816,87 @@
    "lugares": []
   },
   {
+   "id": "900f55405350",
+   "titulo": "EL NIÑO COSTERO NO DA TREGUA: SENAMHI ALERTA LLUVIAS EXTREMAS E INTENSAS EN TUMBES, PIURA, LAMBAYEQUE, CAJAMARCA Y LA LIBERTAD",
+   "resumen": "RCR, 30 de noviembre 2026.– En momentos en que Piura y Tumbes aún afrontan las consecuencias de las inundaciones provocadas por las recientes lluvias intensas, el Niño Costero 2026 vuelve a poner en alerta al norte del país. El Senamhi advierte sobre nuevas precipitaciones de moderada a extrema…",
+   "medio": "RCR",
+   "medio_id": "rcr",
+   "url": "https://www.rcrperu.com/el-nino-costero-no-da-tregua-senamhi-alerta-lluvias-extremas-e-intensas-en-tumbes-piura-lambayeque-cajamarca-y-la-libertad/",
+   "fecha": "2026-12-01T00:07:10Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.18,
+     "principal": true
+    },
+    {
+     "nombre": "Alerta",
+     "ubigeo": "170303",
+     "ccpp": "1703030004",
+     "precision": "centro_poblado",
+     "provincia": "Tahuamanu",
+     "departamento": "Madre de Dios",
+     "lon": -69.23503,
+     "lat": -11.65636,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Cajamarca",
+     "ubigeo": "060000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cajamarca",
+     "lon": -78.5107,
+     "lat": -7.1546,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.5,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "7be43b91d70f",
    "titulo": "Mike Love: revelan la causa de muerte del fundador de The Beach Boys a los 85 años",
    "resumen": "El representante del músico confirmó la causa de su muerte, ocurrida el 28 de noviembre. En los meses previos, el cantante había enfrentado problemas de salud, aunque continuó presentándose con la banda.",
