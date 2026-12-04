@@ -2,6 +2,4243 @@
  "fecha": "2026-12-04",
  "noticias": [
   {
+   "id": "d27fc01bb0d5",
+   "titulo": "San Martín de Porres: Policía es asesinado dentro de su vehículo",
+   "resumen": "El atacante disparó varias veces hacia el agente policial y se dio a la fuga",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/san-martin-de-porres-policia-es-asesinado-dentro-de-su-vehiculo-noticia/",
+   "fecha": "2026-12-04T15:04:59Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Martín de Porres",
+     "ubigeo": "150135",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.05763,
+     "lat": -12.03005,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "93e603fcf636",
+   "titulo": "Verduras suben en Puno: el flete pasó de 1500 a 2000 soles",
+   "resumen": "El flete de verduras desde Arequipa subió a S/ 2.000 y comerciantes de Puno reportan mayores precios al por mayor",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/verduras-suben-en-puno-el-flete-paso-de-1500-a-2000-soles/",
+   "fecha": "2026-12-04T15:02:30Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e8443bd15d7a",
+   "titulo": "Pan American Silver modernizará planta y construirá talleres en mina Huarón: ¿cuánto invertirá?",
+   "resumen": "La minera presentó ante el Senace un ITS que contempla mejoras tecnológicas en el procesamiento de minerales, nuevas instalaciones para mantenimiento de equipos y modificaciones en infraestructura eléctrica. La capacidad de procesamiento se mantendrá en 4.500 toneladas por día.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/economia/empresas/pan-american-silver-modernizara-planta-concentradora-y-construira-talleres-en-mina-huaron-noticia/",
+   "fecha": "2026-12-04T15:01:36Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huaron",
+     "ubigeo": "190104",
+     "ccpp": "1901040135",
+     "precision": "centro_poblado",
+     "provincia": "Pasco",
+     "departamento": "Pasco",
+     "lon": -76.41257,
+     "lat": -11.00643,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "3f820cc88fdf",
+   "titulo": "Asesinan a policía a tiros dentro de su vehículo cerca del patio de maniobras de El Rápido en SMP",
+   "resumen": "El suboficial de segunda, de 25 años, fue atacado cuando se encontraba dentro de su vehículo en la avenida Chuquitanta. Sus compañeros señalan que el crimen estaría relacionado con una presunta amenaza contra la compañía.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/04/asesinan-a-policia-a-tiros-dentro-de-su-vehiculo-cerca-del-patio-de-maniobras-de-el-rapido-en-smp-65420",
+   "fecha": "2026-12-04T14:57:32Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Martín de Porres",
+     "ubigeo": "150135",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.05763,
+     "lat": -12.03005,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1ce9101a4015",
+   "titulo": "Detienen a dos presuntos raqueteros tras persecución policial en Villa El Salvador",
+   "resumen": "Dos presuntos raqueteros fueron detenidos por la Policía Nacional tras una persecución registrada la noche del jueves 3 de diciembre en Villa El Salvador.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/detienen-a-dos-presuntos-raqueteros-tras-persecucion-policial-en-villa-el-salvador-noticia/",
+   "fecha": "2026-12-04T14:56:47Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Villa",
+     "ubigeo": "210105",
+     "ccpp": "2101050061",
+     "precision": "centro_poblado",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -69.8168,
+     "lat": -15.70619,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8876699ee59d",
+   "titulo": "Pucallpa: lluvias inundan calles del centro y ponen en riesgo comercios y vehículos",
+   "resumen": "Las intensas lluvias registradas desde las primeras horas de este viernes 4 de diciembre ocasionaron inundaciones en diversas calles del centro de Pucallpa, en la región Ucayali. Uno de los puntos más afectados es el jirón Libertad, donde la acumulación de agua dificulta el tránsito vehicular y…",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/pucallpa-lluvias-inundan-calles-del-centro-y-ponen-en-riesgo-comercios-y-vehiculos-noticia/",
+   "fecha": "2026-12-04T14:56:27Z",
+   "temas": [
+    "agua",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Callería",
+     "ubigeo": "250101",
+     "precision": "distrito",
+     "provincia": "Coronel Portillo",
+     "departamento": "Ucayali",
+     "lon": -74.5434,
+     "lat": -8.36795,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Ucayali",
+     "ubigeo": "250000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ucayali",
+     "lon": -74.5434,
+     "lat": -8.36795,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "7722c69b2db4",
+   "titulo": "Policía es asesinado por sicarios mientras resguardaba patio de empresa “El Rápido” en San Martín de Porres",
+   "resumen": "Un policía de 25 años fue asesinado a balazos durante la madrugada del 4 de diciembre en San Martín de Porres. La víctima fue identificada como Milser Aguilar Ruiz, suboficial de segunda de la Policía Nacional del Perú de 25 años, quien pertenecía a la División Policial Lima Norte 1 y se…",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/policiales/policia-es-asesinado-por-sicarios-mientras-resguardaba-patio-de-empresa-el-rapido-en-san-martin-de-porres-ultimas-noticia/",
+   "fecha": "2026-12-04T14:55:40Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Martín de Porres",
+     "ubigeo": "150135",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.05763,
+     "lat": -12.03005,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "5e2c1dd0adac",
+   "titulo": "Temblor hoy en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del viernes 4 de diciembre de 2026",
+   "resumen": "El registro técnico ubicó el epicentro a 46 kilómetros al este de Huaytará, mientras las autoridades recomiendan contar con una mochila y un plan familiar",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-viernes-4-de-diciembre-de-2026/",
+   "fecha": "2026-12-04T14:55:13Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huaytará",
+     "ubigeo": "090601",
+     "precision": "distrito",
+     "provincia": "Huaytará",
+     "departamento": "Huancavelica",
+     "lon": -75.35297,
+     "lat": -13.60464,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ab93245f42d1",
+   "titulo": "Clima en Cusco hoy, 4 de diciembre: pronóstico de lluvias y temperatura",
+   "resumen": "",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/clima-en-cusco-hoy-4-de-diciembre-pronostico-de-lluvias-y-temperatura/",
+   "fecha": "2026-12-04T14:54:09Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080101",
+     "precision": "distrito",
+     "provincia": "Cusco",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "55a418e86242",
+   "titulo": "\"Buenos días, wiraqocha\" a festivales de cine en Francia y Estados Unidos",
+   "resumen": "En 1971, el cineasta sueco Jan Lindqvist llegó a la comunidad de Churo, en la provincia de Paucartambo, Cusco, para documentar la lucha de sus habitantes y de ese trabajo nació Agripino, un documental que, más de cinco décadas después, daría origen a una nueva historia: \"Buenos días, wiraqocha\"…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-buenos-dias-wiraqocha-a-festivales-cine-francia-y-estados-unidos-1102568.aspx",
+   "fecha": "2026-12-04T14:53:02Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Churo",
+     "ubigeo": "081105",
+     "ccpp": "0811050014",
+     "precision": "centro_poblado",
+     "provincia": "Paucartambo",
+     "departamento": "Cusco",
+     "lon": -71.56869,
+     "lat": -13.51261,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Paucartambo",
+     "ubigeo": "081100",
+     "precision": "provincia",
+     "provincia": "Paucartambo",
+     "departamento": "Cusco",
+     "lon": -71.59662,
+     "lat": -13.31782,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b3bf164ac4a6",
+   "titulo": "Cuatro futbolistas de Arequipa e Ica mueren tras volcadura de camioneta en La Unión",
+   "resumen": "Luis Coronado de la Cruz y Leonardo Herrera entra las víctimas del accidente en Charcana",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/cuatro-futbolistas-de-arequipa-e-ica-mueren-tras-volcadura-de-camioneta-en-la-union-noticia/",
+   "fecha": "2026-12-04T14:49:11Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Charcana",
+     "ubigeo": "040803",
+     "precision": "distrito",
+     "provincia": "La Unión",
+     "departamento": "Arequipa",
+     "lon": -73.0706,
+     "lat": -15.24057,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Ica",
+     "ubigeo": "110101",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "La Unión",
+     "ubigeo": "040800",
+     "precision": "provincia",
+     "provincia": "La Unión",
+     "departamento": "Arequipa",
+     "lon": -72.88931,
+     "lat": -15.2127,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "63515c1e8548",
+   "titulo": "Clima en Huancayo hoy, 4 de diciembre: lluvias y temperatura máxima",
+   "resumen": "",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/clima-en-huancayo-hoy-4-de-diciembre-lluvias-y-temperatura-maxima/",
+   "fecha": "2026-12-04T14:45:17Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancayo",
+     "ubigeo": "120101",
+     "precision": "distrito",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "c55ca5de17b1",
+   "titulo": "Agenda cultural de Lima del 4 al 11 de diciembre: Cascanueces, Happy Music Live, Rústica Fest, coro del Británico y mucho más",
+   "resumen": "La semana reúne danza, conciertos masivos, teatro y cine en distintos escenarios de la capital, con precios y sedes para cada propuesta.",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/agenda-cultural-de-lima-del-4-al-11-de-diciembre-cascanueces-happy-music-live-rustica-fest-coro-del-britanico-y-mucho-mas/",
+   "fecha": "2026-12-04T14:40:33Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "4fc9bafa4acd",
+   "titulo": "Familia con niños queda atrapada en vivienda tras violento intento de desalojo en Huancayo",
+   "resumen": "Lanzamiento de desalojo se dio con presencia de la Policía Nacional del Perú y el Poder Judicial y la familia del interior del predio denunció la falta de garantías",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huancayo/familia-con-ninos-queda-atrapada-en-vivienda-tras-violento-intento-de-desalojo-noticia/",
+   "fecha": "2026-12-04T14:37:00Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancayo",
+     "ubigeo": "120101",
+     "precision": "distrito",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a110803df766",
+   "titulo": "Trombas marinas sorprenden frente al litoral de Tumbes: Senamhi advierte sobre posibles daños por estos fenómenos",
+   "resumen": "Senamhi alerta sobre posibles trombas marinas de mayor intensidad en Tumbes y Piura. Conoce por qué se forman y qué riesgos representan.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/tumbes/trombas-marinas-sorprenden-frente-al-litoral-de-tumbes-senamhi-advierte-sobre-posibles-danos-por-estos-fenomenos-fenomeno-el-nino-fen-ultimas-noticia/",
+   "fecha": "2026-12-04T14:35:37Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "628d531148e0",
+   "titulo": "Chan Chan: obras de prevención tienen un 80% de avance",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/chan-chan-obras-de-prevencion-tienen-un-80-de-avance-trujillo-la-libertad-peru-noticia/",
+   "fecha": "2026-12-04T14:30:00Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chan Chan",
+     "ubigeo": "081305",
+     "ccpp": "0813050030",
+     "precision": "centro_poblado",
+     "provincia": "Urubamba",
+     "departamento": "Cusco",
+     "lon": -72.14912,
+     "lat": -13.37579,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8d885e21c35d",
+   "titulo": "Detienen a Zósimo Cárdenas, gobernador regional de Junín, por presuntamente conducir en estado de ebriedad",
+   "resumen": "Cárdenas Muje no habría seguido las órdenes de los agentes, prolongando la intervención por más de 30 minutos. Fotos lo muestran detenido con las manos esposadas.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/04/detienen-a-zosimo-cardenas-gobernador-regional-de-junin-por-presuntamente-conducir-en-estado-de-ebriedad-hnews-123260",
+   "fecha": "2026-12-04T14:25:23Z",
+   "temas": [
+    "politica_local",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Junín",
+     "ubigeo": "120000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ],
+   "grupo": "d7a077e88b5a"
+  },
+  {
+   "id": "4a791c8109df",
+   "titulo": "Elecciones regionales en Lima 2026, segunda vuelta: quiénes son Andrés Tello y Javier Alvarado y qué proponen para la región",
+   "resumen": "Nueve provincias votarán para escoger gobernador y vicegobernador regional, en una contienda marcada por la fragmentación de octubre y los desafíos de infraestructura hídrica",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/elecciones-en-lima-2026-quienes-son-andres-tello-y-javier-alvarado-candidatos-en-segunda-vuelta-y-que-proponen-para-la-region/",
+   "fecha": "2026-12-04T14:24:06Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "271c2c1a47a2",
+   "titulo": "Loreto: avioneta comercial cae cerca de Contamana y deja siete personas hospitalizadas, incluida una recién nacida",
+   "resumen": "La emergencia ocurrió el jueves 3 de diciembre en Puerto Oriente, durante un vuelo entre Pucallpa y Contamana. El Ministerio de Transportes y Comunicaciones (MTC) confirma que se activaron los protocolos de respuesta.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/04/loreto-avioneta-comercial-cae-cerca-de-contamana-y-deja-siete-personas-hospitalizadas-incluida-una-recien-nacida-208720",
+   "fecha": "2026-12-04T14:20:39Z",
+   "temas": [
+    "transporte",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Contamana",
+     "ubigeo": "160601",
+     "precision": "distrito",
+     "provincia": "Ucayali",
+     "departamento": "Loreto",
+     "lon": -75.0096,
+     "lat": -7.35055,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Callería",
+     "ubigeo": "250101",
+     "precision": "distrito",
+     "provincia": "Coronel Portillo",
+     "departamento": "Ucayali",
+     "lon": -74.5434,
+     "lat": -8.36795,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b77133068d10",
+   "titulo": "Pucallpa: intensas lluvias inundan calles del centro y afectan a comerciantes y transportistas",
+   "resumen": "Durante la cobertura de Canal N, se observó cómo automóviles, mototaxis y otros vehículos intentaban avanzar por la vía inundada. Algunos terminaron apagándose en medio del agua, mientras que los conductores buscaban cruzar con precaución para evitar que el líquido ingresara por el tubo de escape…",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/pucallpa-intensas-lluvias-inundan-calles-centro-y-afectan-comerciantes-y-transportistas-n496673",
+   "fecha": "2026-12-04T14:16:34Z",
+   "temas": [
+    "transporte",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Callería",
+     "ubigeo": "250101",
+     "precision": "distrito",
+     "provincia": "Coronel Portillo",
+     "departamento": "Ucayali",
+     "lon": -74.5434,
+     "lat": -8.36795,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e26096482c26",
+   "titulo": "Rondas campesinas de Cajamarca declaran persona no grata a diputada Yenifer Paredes",
+   "resumen": "La Federación Provincial de Rondas Campesinas de San Ignacio y el Frente de Defensa Ambiental de Jaén y San Ignacio rechazaron la posición de la diputada Yenifer Paredes frente a la ampliación del Registro Integral de Formalización Minera (Reinfo). Ambas organizaciones la declararon persona no…",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/politica/rondas-campesinas-de-cajamarca-declaran-persona-no-grata-a-diputada-yenifer-paredes-noticia/",
+   "fecha": "2026-12-04T14:16:06Z",
+   "temas": [
+    "conflicto_social",
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Ignacio",
+     "ubigeo": "060900",
+     "precision": "provincia",
+     "provincia": "San Ignacio",
+     "departamento": "Cajamarca",
+     "lon": -79.00466,
+     "lat": -5.14607,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Cajamarca",
+     "ubigeo": "060000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cajamarca",
+     "lon": -78.5107,
+     "lat": -7.1546,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Jaén",
+     "ubigeo": "060801",
+     "precision": "distrito",
+     "provincia": "Jaén",
+     "departamento": "Cajamarca",
+     "lon": -78.8091,
+     "lat": -5.70892,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d13cefda5c15",
+   "titulo": "Callao inaugura parque de 29 mil metros cuadrados en homenaje a niño que murió tras salvar a su hermana",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/callao/callao-inaugura-parque-de-29-mil-metros-cuadrados-en-homenaje-a-nino-que-murio-tras-salvar-a-su-hermana-noticia/",
+   "fecha": "2026-12-04T14:15:58Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "fa710dcd7f18",
+   "titulo": "Hospital Edgardo Rebagliati: paciente con tumor de gran tamaño en la mandíbula pide ser operado",
+   "resumen": "Rotafono de RPP | William Zapata dijo que hace tres meses le realizaron una biopsia en el Hospital Edgardo Rebagliati, de EsSalud, en Lima, donde concluyeron que el tumor era benigno, pero este está afectando a su oído.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/rotafono/servicios-publicos/hospital-edgardo-rebagliati-paciente-con-tumor-de-gran-tamano-en-la-mandibula-pide-ser-operado-noticia-1721231",
+   "fecha": "2026-12-04T14:09:14Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "56dee31fabd1",
+   "titulo": "Museo Tumbas Reales de Sipán ocupa el puesto 23 entre los 100 mejores del mundo",
+   "resumen": "El emblemático Museo Tumbas Reales de Sipán, ubicado en la región Lambayeque, alcanzó el puesto 23 en la selección The World’s 100 Best Museums 2026, elaborada por la plataforma internacional Worth a Journey. Este resultado lo convierte en el segundo museo mejor ubicado de Sudamérica.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-museo-tumbas-reales-sipan-ocupa-puesto-23-entre-los-100-mejores-del-mundo-1102420.aspx",
+   "fecha": "2026-12-04T14:09:05Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sipan",
+     "ubigeo": "140115",
+     "ccpp": "1401150006",
+     "precision": "centro_poblado",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.60354,
+     "lat": -6.81048,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0017d913631f",
+   "titulo": "Pleno de Diputados aprueba admisión de la moción que propone interpelar a ministro de Energía y Minas",
+   "resumen": "La Cámara de Diputados admitió a debate la moción con 50 votos a favor. El ministro de Energía y Minas deberá responder 54 preguntas, entre ellas por la transferencia de S/ 6,6 millones a la ANIN para la remediación ambiental de la unidad minera Florencia-Tucari, en Moquegua. Con 50 votos a favor…",
+   "medio": "Rumbo Minero",
+   "medio_id": "rumbominero",
+   "url": "https://www.rumbominero.com/peru/noticias/mineria/pleno-de-diputados-interpelar-a-ministro-de-energia-y-minas/",
+   "fecha": "2026-12-04T14:05:23Z",
+   "temas": [
+    "medio_ambiente",
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f1100c4ec8a6",
+   "titulo": "Programa STEAM +H beneficia a más de 800 escolares de cinco distritos de Ica durante 2026",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/programa-steam-h-beneficia-a-mas-de-800-escolares-de-cinco-distritos-de-ica-durante-2026-noticia/",
+   "fecha": "2026-12-04T14:03:00Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110101",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7e9f106d07ef",
+   "titulo": "Panamericana Sur interrumpido en Atico, por derrumbe en Arequipa",
+   "resumen": "Provias aún realiza trabajos de limpieza tras derrumbe ocurrido en la madrugada de hoy",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/panamericana-sur-interrumpido-en-atico-por-derrumbe-en-arequipa-noticia/",
+   "fecha": "2026-12-04T14:02:58Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "2d0c2050ee81",
+   "titulo": "Ollanta. La ópera, historia de un drama lírico mestizo, se presenta en el Teatro Municipal",
+   "resumen": "Este martes 8 de diciembre, a las 6:00 p.m., la Municipalidad Metropolitana de Lima, a través de la Gerencia de Cultura, presenta el libro “Ollanta. La ópera, historia de un drama lírico mestizo”, del investigador David Rengifo Carpio, en el Teatro Municipal de Lima (Jr. Ica 377, Cercado). Los…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ollanta-opera-historia-un-drama-lirico-mestizo-se-presenta-el-teatro-municipal-1102563.aspx",
+   "fecha": "2026-12-04T14:00:36Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "2ccc7652ae9e",
+   "titulo": "Nuevos derrumbes bloquean la Panamericana Sur y restringen tránsito entre Atico y Ocoña en Arequipa",
+   "resumen": "Caída de rocas y tierra se registró en dos puntos de la vía. Provías Nacional desplegó maquinaria para retirar el material y recuperar la transitabilidad.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/04/nuevos-derrumbes-bloquean-la-panamericana-sur-y-restringen-transito-entre-atico-y-ocona-en-arequipa-366652",
+   "fecha": "2026-12-04T13:59:45Z",
+   "temas": [
+    "conflicto_social",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "83da0f8a1e35",
+   "titulo": "La Libertad: Detienen a cuatro presuntos integrantes de banda que extorsionaba a pobladores de Quiruvilca (VIDEO)",
+   "resumen": "Cuatro personas fueron detenidas por la Policía Nacional en el sector Pampa La Julia, distrito de Quiruvilca, en la región La Libertad, por su presunta participación en una banda criminal denominada “Los Secos de Pampa de La Julia”, investigada por extorsión y usurpación de funciones.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/la-libertad-detienen-a-cuatro-presuntos-integrantes-de-banda-que-extorsionaba-a-pobladores-de-quiruvilca-noticia/",
+   "fecha": "2026-12-04T13:57:28Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Quiruvilca",
+     "ubigeo": "131006",
+     "precision": "distrito",
+     "provincia": "Santiago de Chuco",
+     "departamento": "La Libertad",
+     "lon": -78.31008,
+     "lat": -8.00183,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ecb012773583",
+   "titulo": "Piura alcanza al menos 23 fallecidos por dengue tras muerte de joven embarazada en Sullana",
+   "resumen": "La víctima tenía 18 años, era natural de Talara y falleció en el Hospital de Sullana tras presentar síntomas compatibles con dengue hemorrágico. La región registra más de 23.000 casos confirmados y cuenta con solo 2 camas UCI disponibles para pacientes graves.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/piura/piura-alcanza-al-menos-23-fallecidos-por-dengue-tras-muerte-de-joven-embarazada-en-sullana-noticia/",
+   "fecha": "2026-12-04T13:51:40Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sullana",
+     "ubigeo": "200601",
+     "precision": "distrito",
+     "provincia": "Sullana",
+     "departamento": "Piura",
+     "lon": -80.68788,
+     "lat": -4.89044,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Pariñas",
+     "ubigeo": "200701",
+     "precision": "distrito",
+     "provincia": "Talara",
+     "departamento": "Piura",
+     "lon": -81.26936,
+     "lat": -4.5795,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "dd2d3948433d",
+   "titulo": "Poder Judicial ordenó prisión preventiva para investigado por robo de lingotes de oro en la Costa Verde",
+   "resumen": "La medida coercitiva de dos años y dos meses recae sobre Dannfer Centeno Lazarte, quien habría actuado como conductor en el asalto perpetrado el pasado 22 de marzo en San Miguel.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/judiciales/poder-judicial-ordeno-prision-preventiva-para-investigado-por-robo-de-lingotes-de-oro-en-la-costa-verde-noticia-1721226",
+   "fecha": "2026-12-04T13:45:40Z",
+   "temas": [
+    "seguridad",
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Miguel",
+     "ubigeo": "061101",
+     "precision": "distrito",
+     "provincia": "San Miguel",
+     "departamento": "Cajamarca",
+     "lon": -78.85009,
+     "lat": -6.99997,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "471bbf3023c1",
+   "titulo": "PERUMIN 38 INICIA SU PREVENTA DE INSCRIPCIONES CON TARIFAS ESPECIALES PARA DOCENTES Y ESTUDIANTES",
+   "resumen": "Las inscripciones para la Convención Minera, que se realizará del 20 al 24 de septiembre de 2027 en Arequipa, ya están disponibles. Los interesados podrán acceder a tarifas especiales hasta el 26 de mayo de 2027. Lima, 04 de diciembre de 2026.- El Instituto de Ingenieros de Minas del Perú (IIMP)…",
+   "medio": "RCR",
+   "medio_id": "rcr",
+   "url": "https://www.rcrperu.com/perumin-38-inicia-su-preventa-de-inscripciones-con-tarifas-especiales-para-docentes-y-estudiantes/",
+   "fecha": "2026-12-04T13:44:12Z",
+   "temas": [
+    "educacion",
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "af7650b20d99",
+   "titulo": "Elecciones regionales: Desde hoy están prohibidas las actividades proselitistas en Arequipa",
+   "resumen": "Están prohibidas las concentraciones masivas de carácter político y se deberá retirar la propaganda cercana a locales de votación",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/elecciones-regionales-desde-hoy-estan-prohibidas-las-actividades-proselitistas-en-arequipa-noticia/",
+   "fecha": "2026-12-04T13:39:17Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "327f826cf6ea",
+   "titulo": "Gobernador de Junín, Zósimo Cárdenas, fue intervenido por presuntamente conducir en estado de ebriedad",
+   "resumen": "La Policía sometió al titular del Gobierno Regional de Junín a un examen para determinar si había consumido alcohol antes de la intervención nocturna",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/gobernador-de-junin-zosimo-cardenas-fue-intervenido-por-presuntamente-conducir-en-estado-de-ebriedad/",
+   "fecha": "2026-12-04T13:38:15Z",
+   "temas": [
+    "seguridad",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Junín",
+     "ubigeo": "120000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ],
+   "grupo": "d7a077e88b5a"
+  },
+  {
+   "id": "5b051aac69a0",
+   "titulo": "JEE entregará esta tarde las credenciales a Jeanette Alonzo y regidores electos de Lima",
+   "resumen": "Los 21 representantes electos de la agrupación anunciaron que se ausentarán de la ceremonia en respaldo a Rafael López Aliaga, quien no podrá asumir nuevamente la alcaldía. El JEE de Lima Centro entregará las credenciales este viernes 4 de diciembre.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/politica/jee-entregara-credenciales-a-jeanette-alonzo-y-regidores-electos-de-lima-noticia/",
+   "fecha": "2026-12-04T13:33:23Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "921294960ff8",
+   "titulo": "Pedro Gamio defiende adenda de Cálidda para llevar gas natural a siete regiones",
+   "resumen": "Respecto al posible impacto en los recibos de los usuarios de Lima, recordó que el ministro de Energía y Minas estimó un incremento de entre S/0,50 y S/1 para financiar la expansión. El exviceministro defendió este aporte y sostuvo que los habitantes de distintas regiones también han contribuido…",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/pedro-gamio-defiende-adenda-calidda-llevar-gas-natural-siete-regiones-n496672",
+   "fecha": "2026-12-04T13:32:19Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "22910b012bfa",
+   "titulo": "La Libertad: Quiruvilca puede convertirse en un “nuevo Pataz”",
+   "resumen": "Miembros de la Asociación de Mineros Formales de Quiruvilca, provincia de Santiago de Chuco, han advertido ayer en conferencia de prensa que personas que operan al margen de la ley, dirigentes de ronderos sin legitimidad en su elección y falsas organizaciones sociales están tratando de promover la…",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/quiruvilca-puede-convertirse-en-un-nuevo-pataz-la-libertad-peru-noticia/",
+   "fecha": "2026-12-04T13:30:00Z",
+   "temas": [
+    "conflicto_social",
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Quiruvilca",
+     "ubigeo": "131006",
+     "precision": "distrito",
+     "provincia": "Santiago de Chuco",
+     "departamento": "La Libertad",
+     "lon": -78.31008,
+     "lat": -8.00183,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Pataz",
+     "ubigeo": "130800",
+     "precision": "provincia",
+     "provincia": "Pataz",
+     "departamento": "La Libertad",
+     "lon": -77.29604,
+     "lat": -8.275,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Santiago de Chuco",
+     "ubigeo": "131000",
+     "precision": "provincia",
+     "provincia": "Santiago de Chuco",
+     "departamento": "La Libertad",
+     "lon": -78.17351,
+     "lat": -8.14521,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "055a0934774a",
+   "titulo": "Lambayeque: obras de prevención en museos y sitios arqueológicos registran avance del 95 %",
+   "resumen": "Los trabajos de prevención para proteger los principales museos y sitios arqueológicos de Lambayeque frente a las lluvias del fenómeno El Niño registran importantes avances, llegando al 95 % de ejecución en las intervenciones realizadas en Huaca Rajada-Sipán y Huaca Las Balsas, informó la Unidad…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-lambayeque-obras-prevencion-museos-y-sitios-arqueologicos-registran-avance-del-95--1102438.aspx",
+   "fecha": "2026-12-04T13:30:00Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140301",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.89526,
+     "lat": -6.70698,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "6d7b451ac41d",
+   "titulo": "Muertos por dengue en Piura siguen subiendo: madre gestante de 18 años fallece en Sullana",
+   "resumen": "Una madre gestante de 18 años, natural de la provincia de Talara, falleció en el Hospital de Sullana en Piura tras presentar síntomas compatibles con dengue hemorrágico. El deceso de la joven se confirmó en horas de la tarde del jueves 3 de diciembre, luego de que su estado de salud sufriera un…",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/piura/muertos-por-dengue-en-piura-siguen-subiendo-madre-gestante-de-18-anos-fallece-en-sullana-ultimas-noticia/",
+   "fecha": "2026-12-04T13:29:40Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sullana",
+     "ubigeo": "200601",
+     "precision": "distrito",
+     "provincia": "Sullana",
+     "departamento": "Piura",
+     "lon": -80.68788,
+     "lat": -4.89044,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Talara",
+     "ubigeo": "200700",
+     "precision": "provincia",
+     "provincia": "Talara",
+     "departamento": "Piura",
+     "lon": -81.26936,
+     "lat": -4.5795,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "2a62e31575bb",
+   "titulo": "Trombas marinas sorprenden en Tumbes y alertan a pescadores de Contralmirante Villar",
+   "resumen": "Las trombas marinas registradas frente a la provincia de Contralmirante Villar, en Tumbes, causaron sorpresa y preocupación entre los habitantes de la zona.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/tumbes/trombas-marinas-sorprenden-en-tumbes-y-alertan-a-pescadores-de-contralmirante-villar-noticia/",
+   "fecha": "2026-12-04T13:27:51Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Contralmirante Villar",
+     "ubigeo": "240200",
+     "precision": "provincia",
+     "provincia": "Contralmirante Villar",
+     "departamento": "Tumbes",
+     "lon": -80.66814,
+     "lat": -3.67761,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "aa094f56380a",
+   "titulo": "Piura: Hallan responsabilidad en funcionarios de la Gerencia Subregional Luciano Castillo",
+   "resumen": "La Contraloría General de la República identificó que funcionarios y exfuncionarios de la Gerencia Subregional Luciano Castillo Colonna de la provincia de Sullana, unidad orgánica del Gobierno Regional de Piura, favorecieron a un contratista al suscribir un contrato por más de S/19,9 millones para…",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/piura/hallan-responsabilidad-en-funcionarios-de-la-gerencia-subregional-luciano-castillo-noticia/",
+   "fecha": "2026-12-04T13:24:54Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sullana",
+     "ubigeo": "200600",
+     "precision": "provincia",
+     "provincia": "Sullana",
+     "departamento": "Piura",
+     "lon": -80.68788,
+     "lat": -4.89044,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b30040e7000b",
+   "titulo": "El 74% de las obras relacionadas a la inseguridad está paralizada en Arequipa",
+   "resumen": "Según registros policiales, solo entre 2025 y 2026, actividades delictivas como extorsiones y préstamos “gota a gota” habrían generado perjuicios económicos superiores a los S/ 2 millones en la región, pero no todos denuncian",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/el-74-de-las-obras-relacionadas-a-la-inseguridad-esta-paralizada-en-arequipa-noticia/",
+   "fecha": "2026-12-04T13:23:41Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "9ed7575400bb",
+   "titulo": "San Antón: Dos personas resultaron heridas tras despiste de camioneta que terminó en el río",
+   "resumen": "Un accidente de tránsito registrado aproximadamente a las 2:00 de la madrugada de hoy, viernes 4 de diciembre, en la carretera Interoceánica, a la altura del puente Suchini, en el centro poblado de San Isidro, distrito de San Antón, dejó como saldo dos personas accidentadas. Según el informe de la…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/04/san-anton-dos-personas-resultaron-heridas-tras-despiste-de-camioneta-que-termino-en-el-rio/",
+   "fecha": "2026-12-04T13:22:56Z",
+   "temas": [
+    "transporte",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Isidro",
+     "ubigeo": "210211",
+     "ccpp": "2102110019",
+     "precision": "centro_poblado",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.2603,
+     "lat": -14.44675,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "San Antón",
+     "ubigeo": "210211",
+     "precision": "distrito",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.31708,
+     "lat": -14.58391,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "747eb4c9e905",
+   "titulo": "Asesinan a balazos a policía dentro de su auto cuando cumplía servicio de vigilancia en la empresa El Rápido en SMP",
+   "resumen": "El suboficial Milser Aguilar Ruiz, de 25 años, se dirigió a su vehículo para descansar tras cumplir labores de resguardo en los exteriores del patio de maniobras. Sicarios lo sorprendieron y le dispararon",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/asesinan-a-balazos-a-policia-dentro-de-su-auto-cuando-cumplia-servicio-de-vigilancia-en-la-empresa-el-rapido/",
+   "fecha": "2026-12-04T13:18:26Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Martín de Porres",
+     "ubigeo": "150135",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.05763,
+     "lat": -12.03005,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "51a7dac1b24a",
+   "titulo": "Arequipa: nuevo derrumbe interrumpe el tránsito vehicular en Panamericana Sur, en Caravelí",
+   "resumen": "Un nuevo derrumbe se registró en la madrugada de hoy viernes 4 de diciembre en el kilómetro 731+800 de la carretera Panamericana Sur, en el sector La Planchada, región Arequipa, que ha provocado la interrupcción del tránsito vehicular en la zona.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-arequipa-nuevo-derrumbe-interrumpe-transito-vehicular-panamericana-sur-caraveli-1102561.aspx",
+   "fecha": "2026-12-04T13:15:49Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Caravelí",
+     "ubigeo": "040300",
+     "precision": "provincia",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.36575,
+     "lat": -15.77255,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Panamericana",
+     "ubigeo": "210407",
+     "ccpp": "2104070095",
+     "precision": "centro_poblado",
+     "provincia": "Chucuito",
+     "departamento": "Puno",
+     "lon": -69.20813,
+     "lat": -16.47921,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "La Planchada",
+     "ubigeo": "040206",
+     "ccpp": "0402060012",
+     "precision": "centro_poblado",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.22325,
+     "lat": -16.40014,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "f8c49e843920",
+   "titulo": "Operativo migratorio en Lima: intervienen a más de 700 extranjeros y detectan a 157 en situación irregular",
+   "resumen": "Las intervenciones, parte de la iniciativa Comando Unificado, buscan reforzar la seguridad y el control migratorio, según el superintendente de Migraciones, Luis Fares Yunis Herrera.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/04/operativo-migratorio-en-lima-intervienen-a-mas-de-700-extranjeros-y-detectan-a-157-en-situacion-irregular-300756",
+   "fecha": "2026-12-04T13:10:30Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "9a785186f022",
+   "titulo": "Lluvias intensas y desborde de río afectan viviendas, colegio y puente en Áncash",
+   "resumen": "Las precipitaciones dañaron infraestructura en Marcará. Áncash acumula 1.203 emergencias por lluvias y peligros asociados durante 2026.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/04/lluvias-intensas-y-desborde-de-rio-afectan-viviendas-colegio-y-puente-en-ancash-122808",
+   "fecha": "2026-12-04T13:09:52Z",
+   "temas": [
+    "desastres",
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Marcará",
+     "ubigeo": "020606",
+     "precision": "distrito",
+     "provincia": "Carhuaz",
+     "departamento": "Áncash",
+     "lon": -77.60372,
+     "lat": -9.32272,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Áncash",
+     "ubigeo": "020000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "48851154ab75",
+   "titulo": "Cajamarca: Rondas campesinas declaran persona no grata a Yenifer Paredes por ampliación del Reinfo",
+   "resumen": "Las organizaciones calificaron la posición de la presidenta de la Comisión de Energía y Minas de la Cámara de Diputados como una traición a las demandas históricas de las rondas campesinas y de las comunidades que defienden el agua, la tierra y el medio ambiente",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/cajamarca-rondas-campesinas-declaran-persona-no-grata-yenifer-paredes-ampliacion-reinfo-n496671",
+   "fecha": "2026-12-04T13:04:08Z",
+   "temas": [
+    "conflicto_social",
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Minas",
+     "ubigeo": "060412",
+     "ccpp": "0604120010",
+     "precision": "centro_poblado",
+     "provincia": "Chota",
+     "departamento": "Cajamarca",
+     "lon": -79.32892,
+     "lat": -6.28417,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Cajamarca",
+     "ubigeo": "060000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cajamarca",
+     "lon": -78.5107,
+     "lat": -7.1546,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "grupo": "b3de0fabec7f"
+  },
+  {
+   "id": "33c834c01008",
+   "titulo": "Desarticulan presunta banda criminal “Los Elegantes de la Cachina” en Huánuco",
+   "resumen": "Policía logró la incautación de mercadería valorizada en más de S/ 641 mil",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/desarticulan-presunta-banda-criminal-los-elegantes-de-la-cachina-en-huanuco-noticia/",
+   "fecha": "2026-12-04T13:00:00Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100101",
+     "precision": "distrito",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "faeb19ac8e63",
+   "titulo": "Trujillo: Caen tres presuntos integrantes de “Los Injertos” con arma de fuego en El Milagro (VIDEO)",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/caen-tres-presuntos-integrantes-de-los-injertos-con-arma-de-fuego-en-el-milagro-trujillo-la-libertad-noticia/",
+   "fecha": "2026-12-04T13:00:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "El Milagro",
+     "ubigeo": "130104",
+     "ccpp": "1301040004",
+     "precision": "centro_poblado",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.06665,
+     "lat": -8.02344,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130100",
+     "precision": "provincia",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "22146ca4dcd8",
+   "titulo": "La \"U\" y Huancayo juegan hoy el pase a final de Liga 1: Hora y canales para ver el partido",
+   "resumen": "¡Noche decisiva! Universitario de Deportes recibirá hoy a Sport Huancayo en el Estadio Monumental de Ate por el partido de vuelta de las semifinales de los play-offs de la Liga 1 2026.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-la-u-y-huancayo-juegan-hoy-pase-a-final-liga-1-hora-y-canales-para-ver-partido-1102558.aspx",
+   "fecha": "2026-12-04T12:58:44Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancayo",
+     "ubigeo": "120101",
+     "precision": "distrito",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Ate",
+     "ubigeo": "150103",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.92126,
+     "lat": -12.02637,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "1b742c122cd8",
+   "titulo": "El Agustino: ocho detenidos tras rescate de hombre secuestrado por banda vinculada al Tren de Aragua",
+   "resumen": "La Policía intervino un inmueble en la asociación Santa Mercedes, donde encontró a la víctima maniatada, encapuchada y con lesiones en las costillas. Los presuntos secuestradores exigían S/50.000 por su liberación y ya habían recibido S/23.000.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/el-agustino-ocho-detenidos-tras-rescate-de-hombre-secuestrado-por-banda-vinculada-al-tren-de-aragua-noticia/",
+   "fecha": "2026-12-04T12:53:58Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "El Agustino",
+     "ubigeo": "150111",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.00056,
+     "lat": -12.04822,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "da8d4fbd6de3",
+   "titulo": "Piura: Vecinos denuncian colapso de desagues desde hace 15 días en Sullana",
+   "resumen": "Vecinos de la urbanización popular Nueva Sullana, en la provincia de Sullana, denunciaron que desde hace casi 15 días, vienen soportando el discurrir de aguas residuales provenientes de buzones de desagüe colapsados que pone en riesgo la salud de la población, especialmente de niños y adultos…",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/piura/vecinos-denuncian-colapso-de-desagues-desde-hace-15-dias-en-sullana-noticia/",
+   "fecha": "2026-12-04T12:52:05Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sullana",
+     "ubigeo": "200600",
+     "precision": "provincia",
+     "provincia": "Sullana",
+     "departamento": "Piura",
+     "lon": -80.68788,
+     "lat": -4.89044,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ed2d65f4829e",
+   "titulo": "Fiebre y sarpullido: conoce las diferencias entre el dengue y el sarampión",
+   "resumen": "En noviembre del 2026, el Centro Nacional de Epidemiología, Prevención y Control de Enfermedades (CDC) reportó 132,850 casos de dengue en el país, entre confirmados y probables. En ese mismo periodo, la Diresa del Callao informó de 3086 casos confirmados de sarampión a nivel nacional. Ante el…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-fiebre-y-sarpullido-conoce-las-diferencias-entre-dengue-y-sarampion-1102556.aspx",
+   "fecha": "2026-12-04T12:50:12Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "bb9028a23bc7",
+   "titulo": "JEE Lima Centro entrega hoy credenciales, pero Rafael López Aliaga ni Jeanette Alonzo asistirán",
+   "resumen": "Los regidores de Renovación Popular confirmaron su ausencia en señal de respaldo al exalcalde, aunque afirman que de todos modos asumirán sus cargos el 1 de enero",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/jee-lima-centro-entrega-hoy-credenciales-pero-rafael-lopez-aliaga-ni-jeanette-alonzo-asistiran/",
+   "fecha": "2026-12-04T12:49:49Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "119c6758c751",
+   "titulo": "Cultura priorizará protección de la campiña de Arequipa",
+   "resumen": "Fernando Vera anunció gestiones con alcaldes para restaurar monumentos y frenar el avance urbano sobre áreas agrícolas",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/cultura-priorizara-proteccion-de-la-campina-de-arequipa-noticia/",
+   "fecha": "2026-12-04T12:49:47Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "eb234f34cc6c",
+   "titulo": "Precio del GNV, GLP, diésel y gasolina en Perú para hoy, viernes 4 de diciembre de 2026",
+   "resumen": "Los precios declarados en Facilito varían según distrito, producto y estación de servicio, con el gasohol premium de Ancón como el valor más alto de la jornada",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/precio-del-gnv-glp-diesel-y-gasolina-en-peru-para-hoy-viernes-4-de-diciembre-de-2026/",
+   "fecha": "2026-12-04T12:42:42Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ancón",
+     "ubigeo": "150102",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.17625,
+     "lat": -11.77376,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "58d9b8c4e991",
+   "titulo": "Fenómeno El Niño en Áncash: lluvias intensas afectan casas, escuela y un puente en Carhuaz",
+   "resumen": "Las lluvias intensas ocasionaron daños en viviendas e infraestructura pública en el distrito de Marcará, provincia de Carhuaz, en la sierra de Áncash. En esta región del país ya se registran 1,203 emergencias por lluvias y peligros asociados en lo que va del presente año.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-fenomeno-nino-ancash-lluvias-intensas-afectan-casas-escuela-y-un-puente-carhuaz-1102557.aspx",
+   "fecha": "2026-12-04T12:42:08Z",
+   "temas": [
+    "desastres",
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Marcará",
+     "ubigeo": "020606",
+     "precision": "distrito",
+     "provincia": "Carhuaz",
+     "departamento": "Áncash",
+     "lon": -77.60372,
+     "lat": -9.32272,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Áncash",
+     "ubigeo": "020000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Carhuaz",
+     "ubigeo": "020600",
+     "precision": "provincia",
+     "provincia": "Carhuaz",
+     "departamento": "Áncash",
+     "lon": -77.64661,
+     "lat": -9.28134,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b991ebc16967",
+   "titulo": "El silencio del Mudo: los cuatro días en que Lima despidió a Julio Ramón Ribeyro en 1994",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/archivo-elcomercio/el-silencio-del-mudo-los-cuatro-dias-en-que-lima-despidio-a-julio-ramon-ribeyro-en-1994-nnsp-noticia/",
+   "fecha": "2026-12-04T12:39:43Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "bc6c2e76bf3f",
+   "titulo": "Trombas marinas se forman frente a la costa de Contralmirante Villar en Tumbes",
+   "resumen": "Según el reporte de Canal N, las trombas marinas se formaron frente a la costa tumbesina y generaron alarma entre los habitantes, debido a que se trata de un fenómeno que no se había observado anteriormente en esa parte del litoral",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/trombas-marinas-se-forman-frente-costa-contralmirante-villar-tumbes-n496669",
+   "fecha": "2026-12-04T12:38:11Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Contralmirante Villar",
+     "ubigeo": "240200",
+     "precision": "provincia",
+     "provincia": "Contralmirante Villar",
+     "departamento": "Tumbes",
+     "lon": -80.66814,
+     "lat": -3.67761,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "97fc1474f4dd",
+   "titulo": "Alcalde de Socabaya deja 204 personas como trabajadores en la municipalidad",
+   "resumen": "Electo alcalde, Alexi Rivera advirtió que la estabilidad laboral de los trabajadores generaría nuevos compromisos de pago a futuro",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/alcalde-de-socabaya-deja-204-personas-como-trabajadores-en-la-municipalidad-noticia/",
+   "fecha": "2026-12-04T12:37:39Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Socabaya",
+     "ubigeo": "040122",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52852,
+     "lat": -16.46754,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a68d699dc15f",
+   "titulo": "La provincia de Pisco equipa a trabajadores municipales con uniformes y herramientas",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/la-provincia-de-pisco-equipa-a-trabajadores-municipales-con-uniformes-y-herramientas-noticia/",
+   "fecha": "2026-12-04T12:34:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pisco",
+     "ubigeo": "110500",
+     "precision": "provincia",
+     "provincia": "Pisco",
+     "departamento": "Ica",
+     "lon": -76.20156,
+     "lat": -13.70987,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1969ee525a18",
+   "titulo": "Junín: “No los vamos a defraudar”, promete Fernando Orihuela en cierre de campaña",
+   "resumen": "El candidato de Podemos Perú encabezó multitudinario mitin en Satipo y ofreció convertir a Junín en una región agroexportadora, segura y con mayores oportunidades para los jóvenes.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huancayo/junin-no-los-vamos-a-defraudar-promete-orihuela-en-cierre-de-campana-noticia/",
+   "fecha": "2026-12-04T12:32:00Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Satipo",
+     "ubigeo": "120600",
+     "precision": "provincia",
+     "provincia": "Satipo",
+     "departamento": "Junín",
+     "lon": -74.63624,
+     "lat": -11.25388,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Junín",
+     "ubigeo": "120000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "fbf72133374b",
+   "titulo": "Dengue en Lima supera los 13 mil casos y San Juan de Lurigancho concentra más contagios",
+   "resumen": "El Perú vuelve a estar bajo la ineludible amenaza de un virus letal, en medio de carencias sanitarias que persisten durante décadas, y la tardía y poco eficaz reacción de las autoridades de turno, tal como ocurrió en los no tan lejanos tiempos del COVID-19.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/sjl-lidera-en-dengue-y-lima-suma-13-mil-casos-noticia/",
+   "fecha": "2026-12-04T12:30:34Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Juan de Lurigancho",
+     "ubigeo": "150132",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.01003,
+     "lat": -12.02963,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "eae076a5f8f8",
+   "titulo": "Madre pide esclarecer la muerte de su hijo de 17 años tras fugar de la comisaría en Chiguata",
+   "resumen": "Joven cayó al barranco luego de presuntamente fugar de la comisaría",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/madre-pide-esclarecer-la-muerte-de-su-hijo-de-17-anos-tras-fugar-de-la-comisaria-en-chiguata-noticia/",
+   "fecha": "2026-12-04T12:26:34Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiguata",
+     "ubigeo": "040106",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.39168,
+     "lat": -16.40352,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "190b15c99879",
+   "titulo": "Confusión en elecciones del Colegio de Abogados de Puno: listas no pudieron inscribirse por contradicción en horarios",
+   "resumen": "Mientras el cronograma establecía el cierre de inscripciones a las 6:00 p. m., el reglamento fijaba como hora límite las 5:00 p. m., situación que generó reclamos contra el Comité Electoral La contradicción en los horarios de inscripción de listas generó reclamos durante las elecciones del Colegio…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/confusion-en-elecciones-del-colegio-de-abogados-de-puno-listas-no-pudieron-inscribirse-por-contradiccion-en-horarios/",
+   "fecha": "2026-12-04T12:25:23Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f55acdccdfb8",
+   "titulo": "INIA anuncia mayor asistencia técnica y mejoramiento genético de alpacas para criadores de tres provincias de Puno",
+   "resumen": "La institución buscará ampliar el trabajo con productores de Carabaya, Melgar y Lampa durante el próximo año, mediante capacitaciones y orientación técnica Desde el Instituto Nacional de Innovación Agraria (INIA) se buscará fortalecer el trabajo conjunto con los criadores de camélidos de las…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/inia-anuncia-mayor-asistencia-tecnica-y-mejoramiento-genetico-de-alpacas-para-criadores-de-tres-provincias-de-puno/",
+   "fecha": "2026-12-04T12:25:12Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210100",
+     "precision": "provincia",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Carabaya",
+     "ubigeo": "210300",
+     "precision": "provincia",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Melgar",
+     "ubigeo": "210800",
+     "precision": "provincia",
+     "provincia": "Melgar",
+     "departamento": "Puno",
+     "lon": -70.58953,
+     "lat": -14.8817,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Lampa",
+     "ubigeo": "210700",
+     "precision": "provincia",
+     "provincia": "Lampa",
+     "departamento": "Puno",
+     "lon": -70.36782,
+     "lat": -15.36469,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a2b57748a745",
+   "titulo": "Federación de Folklore aún no rinde cuentas y crecen cuestionamientos rumbo a la Candelaria 2027",
+   "resumen": "El regidor Henry Flores cuestiona la ratificación de la actual directiva y señala que el Comité de Salvaguarda espera un informe detallado sobre su gestión El regidor de la Municipalidad Provincial de Puno, Henry Flores Villasante, cuestionó la ratificación del presidente de la Federación Regional…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/federacion-de-folklore-aun-no-rinde-cuentas-y-crecen-cuestionamientos-rumbo-a-la-candelaria-2027/",
+   "fecha": "2026-12-04T12:25:05Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210100",
+     "precision": "provincia",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "fad405bf2db9",
+   "titulo": "Ica: visitas inopinadas a centros de salud en distritos de La Tinguiña y Los Molinos",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/ica-visitas-inopinadas-a-centros-de-salud-en-distritos-de-la-tinguina-y-los-molinos-noticia/",
+   "fecha": "2026-12-04T12:24:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Tinguiña",
+     "ubigeo": "110102",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.7106,
+     "lat": -14.03334,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Ica",
+     "ubigeo": "110000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Molinos",
+     "ubigeo": "120418",
+     "precision": "distrito",
+     "provincia": "Jauja",
+     "departamento": "Junín",
+     "lon": -75.446,
+     "lat": -11.73774,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "bb713ee6c975",
+   "titulo": "Migraciones interviene a más de 700 extranjeros en Lima y detecta a 157 en situación irregular",
+   "resumen": "El operativo contó con la participación de la Policía Nacional en distintos puntos de Lima Metropolitana. Los ciudadanos identificados con irregularidades deberán afrontar el procedimiento correspondiente, según informó la entidad.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/migraciones-interviene-a-mas-de-700-extranjeros-en-lima-y-detecta-a-157-en-situacion-irregular-noticia/",
+   "fecha": "2026-12-04T12:22:03Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "38c1f9ab687a",
+   "titulo": "Tacna: Extraditan desde Chile a venezolano implicado en sicariato y vinculado al Tren de Aragua",
+   "resumen": "Un ciudadano venezolano investigado por el delito de sicariato y señalado por la Policía como vinculado a la organización criminal Tren de Aragua fue extraditado el jueves 3 desde Chile al Perú a través del complejo fronterizo de Santa Rosa, en Tacna. Se trata de Freddy Yeikol Pérez Jiménez, quien…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/289761/tacna-extraditan-desde-chile-a-venezolano-implicado-en-sicariato-y-vinculado-al-tren-de-aragua/",
+   "fecha": "2026-12-04T12:21:35Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "88847cc79cef",
+   "titulo": "¡Atención, electores! Cerca de 19 mil DNI esperan ser recogidos en Puno antes de la segunda vuelta regional",
+   "resumen": "El RENIEC atenderá este sábado 5 y domingo 6 de diciembre, de 8:00 a. m. a 4:00 p. m., para facilitar la entrega de documentos y los trámites de identificación El jefe de la Oficina Regional del Registro Nacional de Identificación y Estado Civil (RENIEC), Percy Tapia Vargas, informó que los 13…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/atencion-electores-cerca-de-19-mil-dni-esperan-ser-recogidos-en-puno-antes-de-la-segunda-vuelta-regional/",
+   "fecha": "2026-12-04T12:18:03Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e6ef0e8f5b62",
+   "titulo": "Preocupación en Azángaro por nuevos casos de VIH y más de 2 mil infecciones de transmisión sexual",
+   "resumen": "La Red de Salud advierte sobre la incidencia de estas enfermedades, especialmente entre la población joven. Durante el 2026 se identificaron tres nuevos casos de VIH La provincia de Azángaro registra cifras preocupantes de infecciones de transmisión sexual y nuevos casos de VIH. La obstetra Berta…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/preocupacion-en-azangaro-por-nuevos-casos-de-vih-y-mas-de-2-mil-infecciones-de-transmision-sexual/",
+   "fecha": "2026-12-04T12:18:00Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Azángaro",
+     "ubigeo": "210200",
+     "precision": "provincia",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.19543,
+     "lat": -14.90818,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "89501c192226",
+   "titulo": "Lima: este es el precio de la gasolina este viernes 4 de diciembre",
+   "resumen": "Así amanecieron los precios de los carburantes en la capital peruana",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/lima-este-es-el-precio-de-la-gasolina-este-viernes-4-de-diciembre/",
+   "fecha": "2026-12-04T12:16:27Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ],
+   "grupo": "80007264372e"
+  },
+  {
+   "id": "e5dbc5b48e5b",
+   "titulo": "El Agustino: PNP rescató a hombre secuestrado por facción de remanentes del ‘Tren de Aragua’",
+   "resumen": "La víctima -un ciudadano extranjero de aproximadamente 40 años- fue hallada maniatada, encapuchada y con graves lesiones en las costillas, tras un operativo en la asociación Santa Mercedes. Durante la intervención, se produjo un enfrentamiento a balazos que culminó con la captura de ocho presuntos…",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/seguridad/el-agustino-pnp-rescato-a-hombre-secuestrado-por-faccion-de-remanentes-del-tren-de-aragua-noticia-1721216",
+   "fecha": "2026-12-04T12:15:39Z",
+   "temas": [
+    "seguridad",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "El Agustino",
+     "ubigeo": "150111",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.00056,
+     "lat": -12.04822,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "6c50ca7a5bdd",
+   "titulo": "Ica: Hospital Santa María del Socorro realiza campaña oftalmológica y cirugías de catarata",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/ica-hospital-santa-maria-del-socorro-realiza-campana-oftalmologica-y-cirugias-de-catarata-noticia/",
+   "fecha": "2026-12-04T12:07:00Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110101",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "c62323906bb5",
+   "titulo": "Junín: Nuevo titular de CSJJ promete perseguir actos de corrupción",
+   "resumen": "Walter Chipana Guillén asumirá el periodo 2027-2028. Advirtió que no permitirá irregularidades, planteó reducir la demora de los procesos y gestionar una sede propia.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huancayo/junin-nuevo-titular-de-csjj-promete-perseguir-actos-de-corrupcion-noticia/",
+   "fecha": "2026-12-04T12:07:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Junín",
+     "ubigeo": "120501",
+     "precision": "distrito",
+     "provincia": "Junín",
+     "departamento": "Junín",
+     "lon": -75.99844,
+     "lat": -11.16152,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "b9dfc1403111",
+   "titulo": "Cajamarca: Minem impulsa formalización minera con entrega de 18 autorizaciones de explotación",
+   "resumen": "La iniciativa es resultado del trabajo articulado entre el Ministerio de Energía y Minas, la Asociación de Mineros Artesanales San Blas de Algamarca y la empresa canadiense Pan American Silver. El Ministerio de Energía y Minas (Minem) lideró una jornada de formalización minera en el distrito de…",
+   "medio": "Rumbo Minero",
+   "medio_id": "rumbominero",
+   "url": "https://www.rumbominero.com/peru/noticias/mineria/cajamarca-minem-formalizacion-18-autorizaciones-de-explotacion/",
+   "fecha": "2026-12-04T12:04:22Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Minas",
+     "ubigeo": "060412",
+     "ccpp": "0604120010",
+     "precision": "centro_poblado",
+     "provincia": "Chota",
+     "departamento": "Cajamarca",
+     "lon": -79.32892,
+     "lat": -6.28417,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Cajamarca",
+     "ubigeo": "060000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cajamarca",
+     "lon": -78.5107,
+     "lat": -7.1546,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Algamarca",
+     "ubigeo": "060202",
+     "ccpp": "0602020095",
+     "precision": "centro_poblado",
+     "provincia": "Cajabamba",
+     "departamento": "Cajamarca",
+     "lon": -78.24607,
+     "lat": -7.60926,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0aa4225ccfb9",
+   "titulo": "General Manuel Farías asume la jefatura de la Región Policial La Libertad y participa de operativo en El Porvenir",
+   "resumen": "No espera. A solo horas de asumir la jefatura de la Región Policial La Libertad, el general PNP Manuel Farías Zapata, dirigió la noche del último miércoles un primer operativo en el distrito de El Porvenir, Trujillo.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/general-manuel-farias-asume-la-jefatura-de-la-region-policial-la-libertad-y-participa-de-operativo-en-el-porvenir-peru-noticia/",
+   "fecha": "2026-12-04T12:01:00Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "El Porvenir",
+     "ubigeo": "130102",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -78.99786,
+     "lat": -8.08794,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130100",
+     "precision": "provincia",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "193a049fc32e",
+   "titulo": "Un suboficial PNP fue asesinado dentro de su automóvil en San Martín de Porres [VIDEO]",
+   "resumen": "El crimen ocurrió en el cruce de la avenida Chuquitanta y la calle Las Dunas, cerca del patio maniobras de la empresa de transportes El Rápido.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/policiales/smp-suboficial-pnp-fue-asesinado-dentro-de-su-automovil-noticia-1721217",
+   "fecha": "2026-12-04T12:00:07Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Martín de Porres",
+     "ubigeo": "150135",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.05763,
+     "lat": -12.03005,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "17662335090d",
+   "titulo": "Jorge Casana vs. Betto Barrionuevo, los candidatos al gobierno regional de Áncash en segunda vuelta y sus propuestas",
+   "resumen": "Los postulantes de Alianza para el Progreso y Podemos Perú llegan al balotaje del 6 de diciembre con propuestas sobre Chinecas, infraestructura sanitaria, agua y ejecución de recursos públicos",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/jorge-casana-vs-betto-barrionuevo-los-candidatos-que-buscan-gobernar-ancash-y-sus-propuestas/",
+   "fecha": "2026-12-04T11:52:06Z",
+   "temas": [
+    "politica_local",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Progreso",
+     "ubigeo": "020604",
+     "ccpp": "0206040019",
+     "precision": "centro_poblado",
+     "provincia": "Carhuaz",
+     "departamento": "Áncash",
+     "lon": -77.59769,
+     "lat": -9.35355,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Áncash",
+     "ubigeo": "020000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Alianza",
+     "ubigeo": "220504",
+     "ccpp": "2205040003",
+     "precision": "centro_poblado",
+     "provincia": "Lamas",
+     "departamento": "San Martín",
+     "lon": -76.27508,
+     "lat": -6.11706,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ac4fdc978289",
+   "titulo": "Elecciones en Lambayeque 2026: quiénes son César Martín Perales y Rolando Barboza y qué experiencia tienen en gestión pública",
+   "resumen": "Los candidatos de Somos Perú y Fuerza Popular llegan al balotaje del 6 de diciembre con trayectorias distintas y el reto de atender obras pendientes, agua, salud y vías",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/elecciones-en-lambayeque-2026-quienes-son-cesar-martin-perales-y-rolando-barboza-y-que-experiencia-tienen-en-gestion-publica/",
+   "fecha": "2026-12-04T11:46:45Z",
+   "temas": [
+    "agua",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140301",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.89526,
+     "lat": -6.70698,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "48cd34a92438",
+   "titulo": "Ate: hombre murió en el Hospital de Huaycán tras ser hallado en la calle con heridas de arma blanca",
+   "resumen": "Según versiones preliminares recabadas por RPP, la víctima -que estaba maniatada con una soga- fue llevada en una motocicleta hasta una calle de Huaycán, donde fue arrojada.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/policiales/ate-hombre-murio-en-el-hospital-de-huaycan-tras-ser-hallado-en-la-calle-con-heridas-de-arma-blanca-noticia-1721215",
+   "fecha": "2026-12-04T11:45:25Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ate",
+     "ubigeo": "150103",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.92126,
+     "lat": -12.02637,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1743304cc616",
+   "titulo": "Más de 700 extranjeros fueron intervenidos en Lima: 157 no cumplían con las normas migratorias",
+   "resumen": "Los ciudadanos que incumplieron las disposiciones migratorias deberán afrontar los procedimientos administrativos correspondientes",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/mas-de-700-extranjeros-fueron-intervenidos-en-lima-157-no-cumplian-con-las-normas-migratorias/",
+   "fecha": "2026-12-04T11:40:06Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "c71e2727ed64",
+   "titulo": "Investigan a policías de Carumas por no atender pedido de auxilio en caso de exalcalde asesinado",
+   "resumen": "El jefe de la Región Policial Moquegua, general PNP Jorge Luis Ramos Micalay, informó que se investiga disciplinariamente a los policías de la comisaría de Carumas que no atendieron el llamado de auxilio de los familiares del exalcalde de Cuchumbaya, Armando Romero Torres, asesinado en el sector…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/investigan-a-policias-de-carumas-por-no-atender-pedido-de-auxilio-en-caso-de-exalcalde-asesinado/",
+   "fecha": "2026-12-04T11:31:17Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Carumas",
+     "ubigeo": "180102",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.69464,
+     "lat": -16.80913,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Cuchumbaya",
+     "ubigeo": "180103",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.68612,
+     "lat": -16.75089,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "342f8e4f64d6",
+   "titulo": "Lima registra picos de hasta 37 °C de sensación térmica: estación de Jesús María tuvo la medición más alta seguida de Carabayllo y La Molina",
+   "resumen": "Sensación térmica en Lima llega hoy a 37 °C en Jesús María y 36 °C en Carabayllo y La Molina; revisa el reporte por distritos y zonas.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/lima-registra-picos-de-hasta-37-c-de-sensacion-termica-en-zonas-del-norte-centro-y-este-de-la-capital-ultimas-noticia/",
+   "fecha": "2026-12-04T11:30:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Jesús María",
+     "ubigeo": "150113",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.04327,
+     "lat": -12.07561,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Carabayllo",
+     "ubigeo": "150106",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02695,
+     "lat": -11.89017,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "La Molina",
+     "ubigeo": "150114",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.91659,
+     "lat": -12.07815,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "bf64d74b4fa9",
+   "titulo": "Trabajadores CAS de organismos descentralizados en Puno exigen con protestas la implementación de la Ley N.° 32538",
+   "resumen": "Los servidores demandan su incorporación progresiva al régimen laboral 728 y cuestionan las demoras del Ministerio de Economía y Finanzas para viabilizar la norma Trabajadores contratados bajo el régimen CAS realizaron un plantón en las oficinas del CONECTAMEF en Puno para exigir la implementación…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/trabajadores-cas-de-organismos-descentralizados-en-puno-exigen-con-protestas-la-implementacion-de-la-ley-n-32538/",
+   "fecha": "2026-12-04T11:29:07Z",
+   "temas": [
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "cb47821454f5",
+   "titulo": "En su aniversario 44, estudiantes y docentes de la institución educativa Politécnico Huáscar piden reposición de cerco perimétrico y nuevos laboratorios",
+   "resumen": "La institución educativa de Puno tiene 110 estudiantes y 27 trabajadores. Su director advierte que la falta de infraestructura y equipamiento limita la enseñanza y afecta la matrícula escolar Con diversas actividades y necesidades pendientes por atender, esta semana se conmemoraron los 44 años de…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/en-su-aniversario-44-estudiantes-y-docentes-de-la-institucion-educativa-politecnico-huascar-piden-reposicion-de-cerco-perimetrico-y-nuevos-laboratorios/",
+   "fecha": "2026-12-04T11:29:02Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "12a54655cbc0",
+   "titulo": "Nuevo decano del Colegio de Profesores de Puno anuncia auditoría económica tras recibir una transferencia de S/ 19.20",
+   "resumen": "Wilfredo Mamani Calderón cuestionó la situación económica y administrativa de la institución y anunció una auditoría para revisar el manejo de los recursos de los últimos tres años Wilfredo Mamani Calderón, nuevo decano del Colegio de Profesores de Puno, cuestionó la situación económica y…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/nuevo-decano-del-colegio-de-profesores-de-puno-anuncia-auditoria-economica-tras-recibir-una-transferencia-de-s-19-20/",
+   "fecha": "2026-12-04T11:28:55Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "b16f513c3c38",
+   "titulo": "Alrededor de 60 policías investigados fueron separados de la institución en Puno",
+   "resumen": "El jefe de la Región Policial informó que los efectivos afrontan investigaciones por presuntos delitos e infracciones disciplinarias. Además, reportó la desarticulación de 188 bandas criminales durante el presente año En el marco de las actividades por el 38 aniversario de creación de la Policía…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/alrededor-de-60-policias-investigados-fueron-separados-de-la-institucion-en-puno/",
+   "fecha": "2026-12-04T11:28:52Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ce9ed70f30cb",
+   "titulo": "Dengue: familias afrontan gastos de S/ 405 por paciente",
+   "resumen": "El decano del Colegio de Economistas de La Libertad, Francisco Huerta Benites, precisó ayer que cada persona que contrae dengue genera un gasto de al menos S/ 405 que involucra desembolsos por traslado (movilidad), medicina, exámenes médicos; además del costo de oportunidad productiva del paciente.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/dengue-familias-afrontan-gastos-de-s-405-por-paciente-trujillo-la-libertad-peru-noticia/",
+   "fecha": "2026-12-04T11:24:03Z",
+   "temas": [
+    "salud",
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8d326e39baf9",
+   "titulo": "Diresa Junín sugiere uso de mascarilla para acudir a sufragar en segunda vuelta",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huancayo/sugieren-uso-de-mascarilla-para-acudir-a-sufragar-noticia/",
+   "fecha": "2026-12-04T11:21:00Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Junín",
+     "ubigeo": "120000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "020442b57628",
+   "titulo": "Huánuco se queda sin vacunas contra el dengue pese a incremento de casos",
+   "resumen": "La región Huánuco registra 1688 casos hasta mediados de noviembre, un incremento del 274 % respecto al año anterior",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/huanuco-se-queda-sin-vacunas-contra-el-dengue-pese-a-incremento-de-casos-noticia/",
+   "fecha": "2026-12-04T11:02:00Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7266b8646669",
+   "titulo": "Emprendimientos juveniles recibieron equipos y materiales de Emprende Joven 2026",
+   "resumen": "Seis emprendimientos de la provincia Mariscal Nieto recibieron bienes, herramientas y materiales como parte de la segunda jornada de entrega de capital semilla del programa Emprende Joven 2026, impulsado por Southern Perú, en coordinación con la Municipalidad Provincial Mariscal Nieto (MPMN). Los…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/emprendimientos-juveniles-recibieron-equipos-y-materiales-de-emprende-joven-2026/",
+   "fecha": "2026-12-04T11:01:42Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mariscal Nieto",
+     "ubigeo": "180100",
+     "precision": "provincia",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "54d746a5213c",
+   "titulo": "Y aún no llega el verano: sensación térmica en Lima volvió a alcanzar picos de 37 grados centígrados",
+   "resumen": "El Senamhi detalló que estos picos de sensación térmica se alcanzaron en distritos del norte, centro y este de la capital.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/actualidad/senamhi-sensacion-termica-en-lima-volvio-a-alcanzar-picos-de-37-grados-centigrados-noticia-1721212",
+   "fecha": "2026-12-04T11:00:50Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "b755958f9495",
+   "titulo": "Nada ha cambiado",
+   "resumen": "Según el último comunicado del ENFEN, El Niño Costero mantendría una magnitud extraordinaria hasta febrero de 2027. Las lluvias podrían alcanzar nuevos récords y los caudales de los ríos Piura y Tumbes serían muy superiores a lo normal. Las inundaciones y afectaciones ya se registran.",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/03/nada-ha-cambiado/",
+   "fecha": "2026-12-04T11:00:01Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.49,
+     "principal": true
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "04098738036d",
+   "titulo": "Segunda vuelta: 417 electores con discapacidad en Islay tendrán facilidades",
+   "resumen": "Mesas de sufragio cerca de los accesos principales, módulos temporales y plantillas braille forman parte de las medidas que implementará la Oficina Descentralizada de Procesos Electorales (ODPE) Mollendo para facilitar la participación de 417 personas con discapacidad habilitadas para votar este…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/segunda-vuelta-417-electores-con-discapacidad-en-islay-tendran-facilidades/",
+   "fecha": "2026-12-04T10:46:33Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mollendo",
+     "ubigeo": "040701",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Islay",
+     "ubigeo": "040700",
+     "precision": "provincia",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "947a88a9615b",
+   "titulo": "Huancavelica: Madre de dos hijos es fulminada por rayo y sobrevive",
+   "resumen": "Descarga aturdió a cinco personas que se encontraban sembrando papa, pero fue la mujer de 38 años la que resultó más afectada",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huancayo/huancavelica-madre-de-dos-hijos-es-fulminada-por-rayo-y-sobrevive-noticia/",
+   "fecha": "2026-12-04T10:43:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090101",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "66781925eb3f",
+   "titulo": "Acciones más expuestas a El Niño en Bolsa de Lima aún podrían caer, ¿cuáles son?",
+   "resumen": "El mercado bursátil peruano todavía no estaría incorporando el impacto del fenómeno de El Niño en las acciones de las empresas más expuestas, pese a que la perturbación climática sería de “magnitud histórica”, ¿cuál es la explicación?",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/tu-dinero/bolsa-de-valores-de-lima-aun-no-descuenta-riesgo-del-fenomeno-el-nino-en-acciones-mas-expuestas-noticia/",
+   "fecha": "2026-12-04T10:35:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "52723dbb9822",
+   "titulo": "En megaoperativo en Lima y Callao, intervienen a más de 700 ciudadanos extranjeros, la mayoría venezolanos",
+   "resumen": "Del total de intervenidos, unos 160 se encontrarían en situación irregular y “son susceptibles de un procedimiento administrativo de expulsión”, dijo a RPP el superintendente de Migraciones, Luis Yunis.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/policiales/en-megaoperativo-en-lima-y-callao-intervienen-a-mas-de-700-ciudadanos-extranjeros-la-mayoria-venezolanos-noticia-1721206",
+   "fecha": "2026-12-04T10:15:32Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ad8037574bee",
+   "titulo": "Hoy venderán trucha a precio accesible en Mollendo",
+   "resumen": "Las familias de Mollendo podrán adquirir hoy trucha fresca a S/ 16,50 el kilo, en el marco de la feria “Mi Pescadería”, promovida por el Programa Nacional A Comer Pescado (PNACP) del Ministerio de la Producción (Produce). La jornada comercial comenzará a las 7:00 a. m. y tendrá como puntos de…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/hoy-venderan-trucha-a-precio-accesible-en-mollendo/",
+   "fecha": "2026-12-04T10:15:21Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mollendo",
+     "ubigeo": "040701",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "9a76310f4fda",
+   "titulo": "Corte de agua en Lima hoy 04 de diciembre: Distritos y horarios afectados",
+   "resumen": "EN VIVO Consulta aquí los distritos de Lima y horarios afectados por el corte de agua programado por el Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) para hoy.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-04-de-diciembre-distritos-y-horarios-afectados-noticia-1721200",
+   "fecha": "2026-12-04T10:00:38Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "76d8e84d2d2c",
+   "titulo": "Liberan a alcalde de San Cristóbal tras permanecer detenido por denuncia de violación sexual",
+   "resumen": "El alcalde del distrito de San Cristóbal-Calacoa, Claudio Vizcarra Maquera, recuperó su libertad luego de permanecer cerca de 48 horas detenido en una carceleta de la Policía Nacional del Perú (PNP), tras ser intervenido por una denuncia de presunta violación sexual en agravio de una funcionaria…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/liberan-a-alcalde-de-san-cristobal-tras-permanecer-detenido-por-denuncia-de-violacion-sexual/",
+   "fecha": "2026-12-04T10:00:07Z",
+   "temas": [
+    "seguridad",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Cristóbal",
+     "ubigeo": "180105",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.68323,
+     "lat": -16.73918,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "a77684e5f693",
+   "titulo": "Recolectan tapitas en Mejía para apoyar a niños con cáncer",
+   "resumen": "Las tapas de plástico que habitualmente terminan en la basura son recolectadas en Mejía para ayudar a niños y adolescentes con cáncer, como parte de la campaña denominada “Tapitas que salvan vidas”. A esta iniciativa se han sumado los estudiantes de la Institución Educativa Inicial Niño Jesús de…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/recolectan-tapitas-en-mejia-para-apoyar-a-ninos-con-cancer/",
+   "fecha": "2026-12-04T09:45:51Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mejía",
+     "ubigeo": "040705",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -71.90746,
+     "lat": -17.1012,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "5a48e48f3c2d",
+   "titulo": "Gladys Santos recibirá hoy credencial como alcaldesa provincial de Islay",
+   "resumen": "El Jurado Electoral Especial (JEE) de Camaná programó para hoy, a las 11:00 a. m., la entrega de credenciales a las autoridades electas de los dos municipios restantes de la provincia de Islay para el periodo municipal 2027-2030, luego de que ya se hiciera lo propio con otras cuatro comunas. Así…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/gladys-santos-recibira-hoy-credencial-como-alcaldesa-provincial-de-islay/",
+   "fecha": "2026-12-04T09:15:36Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Islay",
+     "ubigeo": "040700",
+     "precision": "provincia",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Camaná",
+     "ubigeo": "040200",
+     "precision": "provincia",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.71149,
+     "lat": -16.62466,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "1091b2462415",
+   "titulo": "Fiscalía realiza armado de restos óseos de ocho víctimas de la violencia en Huánuco",
+   "resumen": "La Fiscalía Penal Supraprovincial Especializada en Derechos Humanos y Contra el Terrorismo de Pasco y Huánuco realizó esta mañana la diligencia de armado de restos óseos de ocho personas víctimas del",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/fiscalia-realiza-armado-de-restos-oseos-de-ocho-victimas-de-la-violencia-en",
+   "fecha": "2026-12-04T09:01:55Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100101",
+     "precision": "distrito",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Pasco",
+     "ubigeo": "190000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Pasco",
+     "lon": -76.25691,
+     "lat": -10.68258,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "fcccbf4b9831",
+   "titulo": "Desarticulan presunta banda “Los Elegantes de la Cachina” y detienen a cuatro personas en Huánuco",
+   "resumen": "Agentes del Departamento de Investigación Criminal (Depincri) de la Policía Nacional de Huánuco, a través del Área de Policía Fiscal y en coordinación con representantes de la Superintendencia",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/desarticulan-presunta-banda-los-elegantes-de-la-cachina-y-detienen-a-cuatro",
+   "fecha": "2026-12-04T09:01:43Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ],
+   "grupo": "33c834c01008"
+  },
+  {
+   "id": "d0d56f9a95c6",
+   "titulo": "Ponen a disposición del juzgado a ocho detenidos por usurpación en Colpa Baja",
+   "resumen": "Tras cumplirse los siete días de detención preliminar dispuestos por el Primer Juzgado de Investigación Preparatoria de Huánuco, ocho personas investigadas por presunta usurpación agravada y",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/ponen-a-disposicion-del-juzgado-a-ocho-detenidos-por-usurpacion-en-colpa-baja",
+   "fecha": "2026-12-04T09:01:39Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Colpa Baja",
+     "ubigeo": "100101",
+     "ccpp": "1001010012",
+     "precision": "centro_poblado",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.21684,
+     "lat": -9.88089,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e2795d049584",
+   "titulo": "Intervienen a sujeto acusado de hurtar pertenencias a su hijastra en Tingo María",
+   "resumen": "Un hombre identificado con las iniciales Benabel J. H. Z., de 39 años, fue detenido en la ciudad de Tingo María, provincia de Leoncio Prado, departamento de Huánuco, tras ser sindicado como el",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/intervienen-a-sujeto-acusado-de-hurtar-pertenencias-a-su-hijastra-en-tingo-maria",
+   "fecha": "2026-12-04T09:01:35Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Rupa-Rupa",
+     "ubigeo": "100601",
+     "precision": "distrito",
+     "provincia": "Leoncio Prado",
+     "departamento": "Huánuco",
+     "lon": -76.00056,
+     "lat": -9.29799,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "69ffa7e7bb80",
+   "titulo": "Solicitan hasta 12 años de cárcel para exjefe de Seguridad Ciudadana de Pasco por acoso y tocamientos",
+   "resumen": "El Ministerio Público formuló acusación formal y solicitó una pena privativa de libertad efectiva de hasta 12 años contra Yosmel Miranda López, exjefe de Seguridad Ciudadana de la Honorable",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/solicitan-hasta-12-anos-de-carcel-para-exjefe-de-seguridad-ciudadana-de-pasco",
+   "fecha": "2026-12-04T09:01:31Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pasco",
+     "ubigeo": "190000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Pasco",
+     "lon": -76.25691,
+     "lat": -10.68258,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ee1e75bc15e5",
+   "titulo": "Piura: MIMP entrega ayuda humanitaria a más de 300 familias afectadas por El Niño",
+   "resumen": "Con el objetivo de mitigar el impacto de las intensas precipitaciones y garantizar el bienestar de las poblaciones más vulnerables del norte del país, el Ministerio de la Mujer y Poblaciones",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/sociedad/piura-mimp-entrega-ayuda-humanitaria-a-mas-de-300-familias-afectadas-por-el-nino",
+   "fecha": "2026-12-04T09:01:15Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "3a8d00927bbe",
+   "titulo": "El puente La Muyuna necesitaría tres semanas más",
+   "resumen": "El tramo mayor del puente entre Luyando y Castillo Grande lleva montado entre 20 y 25 %, según un especialista de la obra; el gobernador la visitó el jueves 3",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/el-puente-la-muyuna-necesitaria-tres-semanas-mas",
+   "fecha": "2026-12-04T09:01:08Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Luyando",
+     "ubigeo": "100605",
+     "precision": "distrito",
+     "provincia": "Leoncio Prado",
+     "departamento": "Huánuco",
+     "lon": -75.99406,
+     "lat": -9.24819,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Castillo Grande",
+     "ubigeo": "100608",
+     "precision": "distrito",
+     "provincia": "Leoncio Prado",
+     "departamento": "Huánuco",
+     "lon": -76.00897,
+     "lat": -9.27968,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0a2337ccbbc2",
+   "titulo": "Programa médico funcional del Oncológico, logra aprobación del Minsa",
+   "resumen": "Según el Gobierno Regional de Huánuco, la conformidad fue comunicada a la Anin mediante el Informe N.º D001286-2026. El documento orientará las siguientes etapas de planificación del establecimiento.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/programa-medico-funcional-del-oncologico-logra-aprobacion-del-minsa",
+   "fecha": "2026-12-04T09:01:05Z",
+   "temas": [
+    "salud",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a8771695cd1f",
+   "titulo": "Tingo María: Pista del aeropuerto aún continua pendiente",
+   "resumen": "La obra del Gobierno Regional de Huánuco estaba prevista para el 15 de octubre, según su cronograma; el alcalde de Leoncio Prado espera los vuelos para Navidad",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/tingo-maria-pista-del-aeropuerto-aun-continua-pendiente",
+   "fecha": "2026-12-04T09:01:02Z",
+   "temas": [
+    "transporte",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Rupa-Rupa",
+     "ubigeo": "100601",
+     "precision": "distrito",
+     "provincia": "Leoncio Prado",
+     "departamento": "Huánuco",
+     "lon": -76.00056,
+     "lat": -9.29799,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b65d165f9984",
+   "titulo": "Supervisan trabajos en aeropuerto de Tingo María, puente Muyuna y hospital",
+   "resumen": "Según el Gobierno Regional de Huánuco, el asfaltado de la pista ingresa a su etapa final y el hospital supera el 90 % de avance físico.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/supervisan-trabajos-en-aeropuerto-de-tingo-maria-puente-muyuna-y-hospital",
+   "fecha": "2026-12-04T09:00:59Z",
+   "temas": [
+    "salud",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Rupa-Rupa",
+     "ubigeo": "100601",
+     "precision": "distrito",
+     "provincia": "Leoncio Prado",
+     "departamento": "Huánuco",
+     "lon": -76.00056,
+     "lat": -9.29799,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "1c050a4eb3b8",
+   "titulo": "Amarilis y Conchamarca suscriben acta preliminar para avanzar en la definición de sus límites",
+   "resumen": "Según la Municipalidad de Amarilis, la propuesta comprende un tramo desde el cerro Shuntur hasta el río Huallaga. El acuerdo permitirá continuar con la elaboración de los documentos técnicos para el procedimiento ante la PCM.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/amarilis-y-conchamarca-suscriben-acta-preliminar-para-avanzar-en-la-definicion",
+   "fecha": "2026-12-04T09:00:55Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Amarilis",
+     "ubigeo": "100102",
+     "precision": "distrito",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.2405,
+     "lat": -9.94006,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Conchamarca",
+     "ubigeo": "100204",
+     "precision": "distrito",
+     "provincia": "Ambo",
+     "departamento": "Huánuco",
+     "lon": -76.21693,
+     "lat": -10.03581,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Huallaga",
+     "ubigeo": "220204",
+     "precision": "distrito",
+     "provincia": "Bellavista",
+     "departamento": "San Martín",
+     "lon": -76.64858,
+     "lat": -7.13116,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "afd041133be6",
+   "titulo": "Equipo de hemodiálisis siguen inoperativas en hospital de Tingo María",
+   "resumen": "El gobernador Antonio Pulgar admitió el retraso; según el ingeniero residente, la obra del hospital va al 85 % y su avance físico acabaría en abril de 2027",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/equipo-de-hemodialisis-siguen-inoperativas-en-hospital-de-tingo-maria",
+   "fecha": "2026-12-04T09:00:52Z",
+   "temas": [
+    "salud",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Rupa-Rupa",
+     "ubigeo": "100601",
+     "precision": "distrito",
+     "provincia": "Leoncio Prado",
+     "departamento": "Huánuco",
+     "lon": -76.00056,
+     "lat": -9.29799,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a00390fcc8aa",
+   "titulo": "Rocío Marín conducirá la Corte Superior de Justicia de Huánuco en 2027-2028",
+   "resumen": "La Sala Plena la eligió para 2027-2028; propone fortalecer la descarga procesal y acercar los servicios judiciales a las provincias más alejadas",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/rocio-marin-conducira-la-corte-superior-de-justicia-de-huanuco-en-2027-2028",
+   "fecha": "2026-12-04T09:00:49Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "d7108ed9825c",
+   "titulo": "Huánuco recibe 2000 dosis contra el dengue e inicia vacunación en Leoncio Prado",
+   "resumen": "Según la Diresa, la jornada está dirigida a personas de 10 a 20 años. El primer lote fue distribuido entre las redes de salud de Leoncio Prado y Puerto Inca y el Hospital Tingo María.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/huanuco-recibe-2000-dosis-contra-el-dengue-e-inicia-vacunacion-en-leoncio-prado",
+   "fecha": "2026-12-04T09:00:46Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puerto Inca",
+     "ubigeo": "100900",
+     "precision": "provincia",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -74.96592,
+     "lat": -9.37883,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d1173586b92b",
+   "titulo": "SENAMHI: Pronóstico del clima hoy viernes 04 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-viernes-04-de-diciembre-2026-noticia-1721198",
+   "fecha": "2026-12-04T09:00:45Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ],
+   "grupo": "10506cafb5ca"
+  },
+  {
+   "id": "4d4c99913278",
+   "titulo": "Construcción Civil de Huánuco anuncia huelga nacional",
+   "resumen": "Los obreros del sector en Huánuco se movilizaron el jueves 3 con la central sindical; su convención colectiva vence el 31 de diciembre",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/construccion-civil-de-huanuco-anuncia-huelga-nacional",
+   "fecha": "2026-12-04T09:00:39Z",
+   "temas": [
+    "conflicto_social",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100101",
+     "precision": "distrito",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "33496b909bc1",
+   "titulo": "Puerto Inca busca una filial de la Unheval",
+   "resumen": "Sus autoridades electas buscan un convenio entre el Gobierno Regional y la universidad, cuyo rector habla de un preacuerdo; la segunda reunión sería en enero",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/puerto-inca-busca-una-filial-de-la-unheval",
+   "fecha": "2026-12-04T09:00:37Z",
+   "temas": [
+    "educacion",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puerto Inca",
+     "ubigeo": "100900",
+     "precision": "provincia",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -74.96592,
+     "lat": -9.37883,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e9d831c385b3",
+   "titulo": "Dengue sube 274 % en Huánuco y Contraloría pide gestionar vacunas",
+   "resumen": "Según su informe, el Ministerio de Salud no habría priorizado a la región, que sumó 1688 casos de dengue hasta mediados de noviembre",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/dengue-sube-274-en-huanuco-y-contraloria-pide-gestionar-vacunas",
+   "fecha": "2026-12-04T09:00:33Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8bc2f0a10697",
+   "titulo": "Frente de Defensa de Marañon objeta al nuevo director agrario",
+   "resumen": "La resolución da por apto al designado con un reglamento que admite cualquier carrera; el frente invoca un manual de 2012 que pide agrónomo o afines",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/frente-de-defensa-de-maranon-objeta-al-nuevo-director-agrario",
+   "fecha": "2026-12-04T09:00:27Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Marañón",
+     "ubigeo": "100700",
+     "precision": "provincia",
+     "provincia": "Marañón",
+     "departamento": "Huánuco",
+     "lon": -77.14928,
+     "lat": -8.60485,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "d804a03abdbd",
+   "titulo": "Hallan sin vida a marisquero desaparecido en la zona costera de Ilo",
+   "resumen": "El pescador de orilla Rubén Elvis Maquera Espinoza, de 45 años, quien permanecía desaparecido desde la mañana del miércoles 2 de diciembre, fue encontrado sin vida en las inmediaciones de la playa Piedras Negras, en la Costanera Norte de Ilo. Maquera, conocido por sus compañeros como «Agujas»…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/hallan-sin-vida-a-marisquero-desaparecido-en-la-zona-costera-de-ilo/",
+   "fecha": "2026-12-04T09:00:05Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180301",
+     "precision": "distrito",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f9a8b62395a9",
+   "titulo": "Cuatro detenidos tras disparar cinco veces al aire en plena vía pública",
+   "resumen": "En P.J Dos de Mayo en Chimbote: Cuatro sujetos fueron detenidos por efectivos de la Policía Nacional luego de que uno de ellos realizara cinco disparos al aire en el pueblo joven Dos de Mayo,...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/04/cuatro-detenidos-tras-disparar-cinco-veces-al-aire-en-plena-via-publica/",
+   "fecha": "2026-12-04T06:56:14Z",
+   "temas": [
+    "seguridad",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chimbote",
+     "ubigeo": "021801",
+     "precision": "distrito",
+     "provincia": "Santa",
+     "departamento": "Áncash",
+     "lon": -78.60768,
+     "lat": -9.04169,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ed2536c1bcbd",
+   "titulo": "En menos de 20 segundos roban moto y escapan con rumbo desconocido",
+   "resumen": "En la Urbanización Bellamar: En menos de 20 segundos, dos delincuentes robaron una motocicleta que se encontraba estacionada en el exterior de una vivienda de la segunda etapa de la urbanización Bellamar, en Nuevo Chimbote....",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/04/en-menos-de-20-segundos-roban-moto-y-escapan-con-rumbo-desconocido/",
+   "fecha": "2026-12-04T06:55:51Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Nuevo Chimbote",
+     "ubigeo": "021809",
+     "precision": "distrito",
+     "provincia": "Santa",
+     "departamento": "Áncash",
+     "lon": -78.53072,
+     "lat": -9.12851,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "050652a7e428",
+   "titulo": "Agroexportaciones de Áncash crecieron 5,4% hasta setiembre de 2026",
+   "resumen": "Las agroexportaciones de Áncash mantienen una evolución favorable. Entre enero y setiembre de 2026 registraron un crecimiento de 5,4% respecto al mismo periodo del año anterior, destacando los despachos de arándanos frescos, paltas y mangos,...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/04/agroexportaciones-de-ancash-crecieron-54-hasta-setiembre-de-2026/",
+   "fecha": "2026-12-04T06:55:41Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Áncash",
+     "ubigeo": "020000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "dba9b87441ad",
+   "titulo": "Tacna: Retoman trabajos de emergencia para proteger la histórica Casa Jurídica",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/tacna/tacna-retoman-trabajos-de-emergencia-para-frenar-deterioro-de-historica-ex-casa-juridica-noticia/",
+   "fecha": "2026-12-04T06:55:35Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ],
+   "grupo": "920911ab417e"
+  },
+  {
+   "id": "e99a53f936a4",
+   "titulo": "UGEL investiga salida anticipada de alumnos tras muerte de adolescente ahogado",
+   "resumen": "Hechos sucedieron en Huambacho: La Unidad de Gestión Educativa Local (UGEL) Santa inició las verificaciones para esclarecer las circunstancias en que un adolescente de la I.E. N.° 88058 de Huambacho La Huaca salió del plantel...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/04/ugel-investiga-salida-anticipada-de-alumnos-tras-muerte-de-adolescente-ahogado/",
+   "fecha": "2026-12-04T06:55:26Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huambacho",
+     "ubigeo": "021805",
+     "ccpp": "0218050037",
+     "precision": "centro_poblado",
+     "provincia": "Santa",
+     "departamento": "Áncash",
+     "lon": -78.17968,
+     "lat": -9.15085,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "La Huaca",
+     "ubigeo": "200505",
+     "precision": "distrito",
+     "provincia": "Paita",
+     "departamento": "Piura",
+     "lon": -80.96133,
+     "lat": -4.91016,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "39479f9f13f6",
+   "titulo": "Denuncia robo en su vivienda y cuestiona demora policial de ocho días",
+   "resumen": "En el A.H Tahuantinsuyo: Una moradora del asentamiento humano Tahuantinsuyo, en Nuevo Chimbote, denunció haber sido víctima del robo de diversos objetos de valor de su vivienda y cuestionó la demora de ocho días de...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/04/denuncia-robo-en-su-vivienda-y-cuestiona-demora-policial-de-ocho-dias/",
+   "fecha": "2026-12-04T06:55:08Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Nuevo Chimbote",
+     "ubigeo": "021809",
+     "precision": "distrito",
+     "provincia": "Santa",
+     "departamento": "Áncash",
+     "lon": -78.53072,
+     "lat": -9.12851,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "9188187c86cb",
+   "titulo": "Niños se exponen a caer en pozo por falta de agua en baños",
+   "resumen": "Vecinos advierten: Una peligrosa situación que podría terminar en tragedia viene preocupando a los vecinos del complejo deportivo El Satélite, en Nuevo Chimbote, donde niños que acuden a practicar deporte están utilizando un pozo subterráneo...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/04/ninos-se-exponen-a-caer-en-pozo-por-falta-de-agua-en-banos/",
+   "fecha": "2026-12-04T06:54:47Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Nuevo Chimbote",
+     "ubigeo": "021809",
+     "precision": "distrito",
+     "provincia": "Santa",
+     "departamento": "Áncash",
+     "lon": -78.53072,
+     "lat": -9.12851,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "6278f09a293e",
+   "titulo": "Huarmey destruye parlantes decomisados a mototaxistas por generar ruidos molestos",
+   "resumen": "Para combatir contaminación sonora: La Municipalidad Provincial de Huarmey procedió a la destrucción de diversos equipos de sonido y parlantes decomisados a mototaxistas durante operativos de fiscalización vehicular, como parte de las acciones para combatir...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/04/huarmey-destruye-parlantes-decomisados-a-mototaxistas-por-generar-ruidos-molestos/",
+   "fecha": "2026-12-04T06:54:36Z",
+   "temas": [
+    "medio_ambiente",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarmey",
+     "ubigeo": "021100",
+     "precision": "provincia",
+     "provincia": "Huarmey",
+     "departamento": "Áncash",
+     "lon": -78.15177,
+     "lat": -10.06878,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "2c49c9f5226e",
+   "titulo": "Chimbotana Lilly Llap Unchón presidirá Corte de La Libertad",
+   "resumen": "Magistrada obtuvo 18 votos: La magistrada superior titular Lilly del Rosario Llap Unchón de Lora fue elegida presidenta de la Corte Superior de Justicia de La Libertad para el periodo 2027-2028, tras imponerse en la...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/04/chimbotana-lilly-llap-unchon-presidira-corte-de-la-libertad/",
+   "fecha": "2026-12-04T06:54:22Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e74de11f938b",
+   "titulo": "Centro de salud de Pachitea solo tiene una cama para dengue, instalada en un pasillo",
+   "resumen": "El centro de salud de Pachitea, en Piura, dispone de una sola cama para pacientes con dengue, ubicada en un pasillo. Piura acumula 22,538 casos y 23 fallecidos por la enfermedad, según el CDC, con corte al 1 de diciembre.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/pachitea-una-cama-dengue-pasillo",
+   "fecha": "2026-12-04T06:40:08Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pachitea",
+     "ubigeo": "100800",
+     "precision": "provincia",
+     "provincia": "Pachitea",
+     "departamento": "Huánuco",
+     "lon": -75.9941,
+     "lat": -9.89738,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "e44e21364f6d",
    "titulo": "Desterrados por el oro: el invisible desplazamiento forzado de comunidades en la Amazonía en Ecuador",
    "resumen": "“Yo no quiero irme de aquí, esta es mi casa, aquí nací”, dice Lucía Andi ―este no es su nombre real, protegemos su nombre por seguridad―, en las riberas de uno de los esteros del río Tuyano, una de las vertientes del Napo. A pocos kilómetros, Luis Pérez, a orillas del Jatunyaku, uno de los […]",
@@ -59,6 +4296,31 @@
      "lat": -5.1524,
      "confianza": 0.6,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "4dc6ba55dccc",
+   "titulo": "Denuncian a Jenry Huisa por presunto delito de corrupción de funcionarios",
+   "resumen": "Por Jorge Turpo Rivas Las conversaciones de WhatsApp del exalcalde de Majes revelarían presuntos vínculos",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/04/denuncian-a-jenry-huisa-por-presunto-delito-de-corrupcion-de-funcionarios/",
+   "fecha": "2026-12-04T05:28:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Majes",
+     "ubigeo": "040520",
+     "precision": "distrito",
+     "provincia": "Caylloma",
+     "departamento": "Arequipa",
+     "lon": -72.24712,
+     "lat": -16.35324,
+     "confianza": 0.9,
+     "principal": true
     }
    ]
   },
@@ -159,6 +4421,81 @@
      "lon": -73.24414,
      "lat": -3.74808,
      "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "38b7dd1da8ae",
+   "titulo": "RENIEC atenderá en Arequipa este sábado y domingo por segunda vuelta",
+   "resumen": "Electores arequipeños podrán realizar trámites y recoger sus documentos de identidad antes de acudir a",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/04/reniec-atendera-en-arequipa-este-sabado-y-domingo-por-segunda-vuelta/",
+   "fecha": "2026-12-04T05:23:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "26d67bd81a81",
+   "titulo": "Más de 6 mil personas con discapacidad votarán en Arequipa este domingo",
+   "resumen": "Un total de 6 mil 303 personas con discapacidad están habilitadas para votar en la",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/04/mas-de-6-mil-personas-con-discapacidad-votaran-en-arequipa-este-domingo/",
+   "fecha": "2026-12-04T05:22:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "61589f8e6c55",
+   "titulo": "Represas de Arequipa almacenan 51 hm³ menos de agua que en diciembre de 2025",
+   "resumen": "El bajo nivel de almacenamiento en las represas amenaza con generar nuevos recortes de agua",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/04/represas-de-arequipa-almacenan-51-hm%c2%b3-menos-de-agua-que-en-diciembre-de-2025/",
+   "fecha": "2026-12-04T05:19:00Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
      "principal": true
     }
    ]
