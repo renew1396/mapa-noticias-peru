@@ -1426,6 +1426,32 @@
    ]
   },
   {
+   "id": "a35cb872da9e",
+   "titulo": "UGEL Ilo coordina con ODPE medidas para elecciones regionales del 6 de diciembre",
+   "resumen": "La Unidad de Gestión Educativa Local (UGEL) Ilo coordinó con la Oficina Descentralizada de Procesos Electorales (ODPE) la adopción de medidas preventivas en las instituciones educativas que serán utilizadas como locales de votación durante la Segunda Elección Regional, programada para el domingo 6…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/ugel-ilo-coordina-con-odpe-medidas-para-elecciones-regionales-del-6-de-diciembre/",
+   "fecha": "2026-12-04T01:25:51Z",
+   "temas": [
+    "educacion",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "58812fff09af",
    "titulo": "INOPERATIVIDAD DE LAS MEDIDAS DE EMERGENCIA AGRAVA LA VULNERABILIDAD EN PIURA ANTE EL FENÓMENO EL NIÑO EXTRAORDINARIO",
    "resumen": "RCR, 03 de diciembre 2026.– Manuel Asmat, presidente del Consejo Regional de Decanos de los Colegios Profesionales de Piura y decano del Colegio de Ingenieros de Piura, señaló que la región enfrenta un fenómeno El Niño extraordinario sin que las autoridades hayan ejecutado las obras de largo plazo…",
@@ -3048,6 +3074,42 @@
      "lon": -80.45913,
      "lat": -3.571,
      "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "82dd28c22634",
+   "titulo": "Centro de Salud Mental de Cocachacra cumplió ocho años",
+   "resumen": "El Centro de Salud Mental Comunitario de Cocachacra celebró ocho años de servicio en la provincia de Islay con el reto de ampliar su atención especializada. El jefe del establecimiento, Anthony Valdés, indicó que buscan incrementar en 2 % anual la cobertura de atenciones y destacó el trabajo…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/centro-de-salud-mental-de-cocachacra-cumplio-ocho-anos/",
+   "fecha": "2026-12-03T22:37:24Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cocachacra",
+     "ubigeo": "040702",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -71.77397,
+     "lat": -17.09109,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Islay",
+     "ubigeo": "040700",
+     "precision": "provincia",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.85,
      "principal": false
     }
    ]
