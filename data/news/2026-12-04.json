@@ -2,6 +2,102 @@
  "fecha": "2026-12-04",
  "noticias": [
   {
+   "id": "5243ceedd2fe",
+   "titulo": "Riesgo de desborde en Ucayali: Senamhi advierte crecida repentina del río San Alejandro tras intensas lluvias",
+   "resumen": "El Senamhi reportó un brusco incremento del caudal del río San Alejandro en Ucayali, superando el doble del umbral rojo. Conoce las localidades en alerta según el COEN.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/ucayali/riesgo-de-desborde-en-ucayali-senamhi-advierte-crecida-repentina-del-rio-san-alejandro-tras-intensas-lluvias-fenomeno-el-nino-ultimas-noticia/",
+   "fecha": "2026-12-05T04:57:22Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Alejandro",
+     "ubigeo": "250302",
+     "ccpp": "2503020001",
+     "precision": "centro_poblado",
+     "provincia": "Padre Abad",
+     "departamento": "Ucayali",
+     "lon": -75.2133,
+     "lat": -8.82847,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Ucayali",
+     "ubigeo": "250000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ucayali",
+     "lon": -74.5434,
+     "lat": -8.36795,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "06a4d05a09fc",
+   "titulo": "Moquegua: trasladan material electoral a distritos de Sánchez Cerro para la segunda vuelta",
+   "resumen": "La Oficina Descentralizada de Procesos Electorales (ODPE) Mariscal Nieto inició el traslado del material electoral hacia la provincia General Sánchez Cerro y sus respectivos distritos, como parte de los preparativos para la segunda vuelta de las elecciones regionales que se desarrollará este…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/289829/moquegua-trasladan-material-electoral-a-distritos-de-sanchez-cerro-para-la-segunda-vuelta/",
+   "fecha": "2026-12-05T04:41:31Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Sanchez Cerro",
+     "ubigeo": "200306",
+     "ccpp": "2003060020",
+     "precision": "centro_poblado",
+     "provincia": "Huancabamba",
+     "departamento": "Piura",
+     "lon": -79.58252,
+     "lat": -5.40401,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Mariscal Nieto",
+     "ubigeo": "180100",
+     "precision": "provincia",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "General Sánchez Cerro",
+     "ubigeo": "180200",
+     "precision": "provincia",
+     "provincia": "General Sánchez Cerro",
+     "departamento": "Moquegua",
+     "lon": -70.97056,
+     "lat": -16.67367,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "d805534c74f1",
    "titulo": "Bomberos dan su respaldo a Yesenia Baltazar",
    "resumen": "El teniente brigadier CBP Aryf Torres Orihuela, oficial de amplia trayectoria en Huancayo, destacó, a título personal, la vocación de servicio de la candidata a vicegobernadora",
@@ -904,6 +1000,31 @@
    ]
   },
   {
+   "id": "04620e733eb3",
+   "titulo": "Ejército desplegó personal para resguardar locales de votación",
+   "resumen": "Personal del Ejército Peruano brindará seguridad en los locales de votación de la provincia de Ilo durante la Segunda Elección Regional 2026, como parte del operativo de resguardo dispuesto para la jornada electoral. El coronel de Artillería Leonardo Félix Morveli Mariño, comandante general del…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/ejercito-desplego-personal-para-resguardar-locales-de-votacion/",
+   "fecha": "2026-12-05T02:11:39Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "6e42bdafb39f",
    "titulo": "Piura: lluvias intensas causan el desborde del río Chipillico tras varios días de alerta",
    "resumen": "Lluvias con truenos y viento causaron el desborde del río Chipillico en Las Lomas, Piura, afectando un puente y elevando las inundaciones en la región.",
@@ -1317,6 +1438,31 @@
      "lat": -5.1524,
      "confianza": 0.7,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "2bf530767db7",
+   "titulo": "Torata refuerza medidas de seguridad ante desprendimiento de rocas en Lambramane",
+   "resumen": "Los recientes desprendimientos de rocas y las condiciones de inestabilidad geológica del terreno en el sector Lambramane motivaron que la Municipalidad Distrital de Torata disponga el reforzamiento de las medidas preventivas y de seguridad para proteger a la población y la infraestructura…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/torata-refuerza-medidas-de-seguridad-ante-desprendimiento-de-rocas-en-lambramane/",
+   "fecha": "2026-12-05T01:00:36Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Torata",
+     "ubigeo": "180106",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.84412,
+     "lat": -17.0767,
+     "confianza": 0.9,
+     "principal": true
     }
    ]
   },
@@ -1929,6 +2075,31 @@
      "lat": -15.84026,
      "confianza": 0.7,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "374aa321cc57",
+   "titulo": "EPS Moquegua amplía su flota vehicular con nuevas camionetas y una cisterna",
+   "resumen": "Con la incorporación de nuevas camionetas y una cisterna, EPS Moquegua busca fortalecer su capacidad operativa y mejorar la atención de las necesidades de los usuarios de los servicios de agua potable y alcantarillado. La empresa prestadora realizó este viernes 4 de diciembre la ceremonia de…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/eps-moquegua-amplia-su-flota-vehicular-con-nuevas-camionetas-y-una-cisterna/",
+   "fecha": "2026-12-05T00:00:58Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
     }
    ]
   },
@@ -3132,6 +3303,31 @@
    ]
   },
   {
+   "id": "35c748d43c68",
+   "titulo": "Clima en Tarapoto: el pronóstico del clima y las temperaturas de mañana",
+   "resumen": "Esta ciudad se caracteriza por tener un clima tropical de la selva alta amazónica, con temperaturas cálidas y lluvias frecuentes gran parte del año",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/04/clima-en-tarapoto-el-pronostico-del-clima-y-las-temperaturas-de-manana/",
+   "fecha": "2026-12-04T22:16:29Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tarapoto",
+     "ubigeo": "220901",
+     "precision": "distrito",
+     "provincia": "San Martín",
+     "departamento": "San Martín",
+     "lon": -76.3602,
+     "lat": -6.48943,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "0d50114c5fac",
    "titulo": "Predicción del estado del tiempo en Trujillo para mañana",
    "resumen": "La ciudad costera es reconocida a nivel nacional por su clima cálido y sus moderados niveles de humedad durante gran parte del año",
@@ -3837,6 +4033,31 @@
      "departamento": "Cusco",
      "lon": -71.97676,
      "lat": -13.51928,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "b541ec5f473c",
+   "titulo": "Automóvil se despista y termina empotrado contra una vivienda en Urb. Garibaldi",
+   "resumen": "Un automóvil se despistó y terminó empotrado contra una vivienda de la calle Chile, en la urbanización Garibaldi, en la ciudad de Ilo. El accidente se registró durante la mañana de este viernes 4 de diciembre y dejó daños materiales, sin que afortunadamente se reportaran personas heridas. El…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/automovil-se-despista-y-termina-empotrado-contra-una-vivienda-en-urb-garibaldi/",
+   "fecha": "2026-12-04T21:35:55Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180301",
+     "precision": "distrito",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
      "confianza": 0.7,
      "principal": true
     }
@@ -6210,6 +6431,42 @@
      "lat": -13.16032,
      "confianza": 0.6,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8d93ef4bc517",
+   "titulo": "Camión cargado de soya se despistó en la Panamericana Sur",
+   "resumen": "Un camión remolcador que transportaba sacos con soya se despistó alrededor de las 3:35 de la madrugada de este viernes 4 de diciembre, en el kilómetro 1150+050 de la carretera Panamericana Sur, en la provincia de Mariscal Nieto. Según el reporte policial, el vehículo se desplazaba de Moquegua…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/camion-cargado-de-soya-se-despisto-en-la-panamericana-sur/",
+   "fecha": "2026-12-04T18:36:16Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Mariscal Nieto",
+     "ubigeo": "180100",
+     "precision": "provincia",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.9,
+     "principal": false
     }
    ]
   },
