@@ -3254,6 +3254,31 @@
    ]
   },
   {
+   "id": "43b317556ca3",
+   "titulo": "Feria de emprendedores de la selva central en Lima",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/feria-de-emprendedores-de-la-selva-central-en-lima-noticia/",
+   "fecha": "2026-12-03T22:02:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "595645f2db56",
    "titulo": "Ciclista muere atropellado por bus de transporte público en San Juan de Miraflores",
    "resumen": "Un hombre de aproximadamente 50 años perdió la vida tras ser atropellado por un bus de transporte público en la avenida Salvador Allende, en el distrito de San Juan de Miraflores.",
@@ -5511,6 +5536,31 @@
      "lon": -76.20156,
      "lat": -13.70987,
      "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1fc071d6bfcd",
+   "titulo": "Festival de flores y perfumería en Surco",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/festival-de-flores-y-perfumeria-en-surco-noticia/",
+   "fecha": "2026-12-03T19:00:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Surco",
+     "ubigeo": "150732",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.43603,
+     "lat": -11.88246,
+     "confianza": 0.9,
      "principal": true
     }
    ]
