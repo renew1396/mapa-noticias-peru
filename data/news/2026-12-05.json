@@ -2,6 +2,190 @@
  "fecha": "2026-12-05",
  "noticias": [
   {
+   "id": "737f8b767fe6",
+   "titulo": "Municipal de Chacos visita al Colegio Comercio con la punta del Grupo 4 en juego",
+   "resumen": "Municipal de Chacos, líder del Grupo 4 con 15 puntos, visita al Colegio Comercio en Pucallpa por la fecha 6 de la Tradición Copera; su delantero Jhony Leiva calificó la plaza como complicada.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/municipal-chacos-visita-colegio-comercio-pucallpa",
+   "fecha": "2026-12-06T04:40:06Z",
+   "temas": [
+    "educacion",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Callería",
+     "ubigeo": "250101",
+     "precision": "distrito",
+     "provincia": "Coronel Portillo",
+     "departamento": "Ucayali",
+     "lon": -74.5434,
+     "lat": -8.36795,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ea02421c470d",
+   "titulo": "Destrozan e incendian comisaría de Oxapampa donde permanecen presuntos asesinos de empresario",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huancayo/destrozan-e-incendian-comisaria-de-oxapampa-intentando-linchar-a-presuntos-asesinos-de-empresario-noticia/",
+   "fecha": "2026-12-06T04:38:45Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Oxapampa",
+     "ubigeo": "190301",
+     "precision": "distrito",
+     "provincia": "Oxapampa",
+     "departamento": "Pasco",
+     "lon": -75.4046,
+     "lat": -10.5749,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "cc4904096f99",
+   "titulo": "Senamhi: alerta roja en el norte y calor nocturno hasta el domingo 6",
+   "resumen": "El Senamhi informó que el incremento de temperatura nocturna, de moderada a extrema intensidad, continuará hasta el domingo 6 de diciembre en la costa y la sierra. La alerta roja se mantiene en el norte del país por lluvias y abundante nubosidad. La Molina registró 33 grados y Lima Norte alcanzó…",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/senamhi-alerta-roja-norte-calor-nocturno",
+   "fecha": "2026-12-06T04:20:06Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Molina",
+     "ubigeo": "150114",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.91659,
+     "lat": -12.07815,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "5c14aadffce5",
+   "titulo": "La Libertad: lluvias intensas elevan el caudal del río Chicama e inundan cultivos en Ascope",
+   "resumen": "La Municipalidad Distrital de Casa Grande dispuso el envío de cinco volquetes con tierra amarilla para contener el avance del agua.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/la-libertad-lluvias-intensas-elevan-el-caudal-del-rio-chicama-e-inundan-cultivos-en-ascope-noticia-1721500",
+   "fecha": "2026-12-06T04:15:50Z",
+   "temas": [
+    "desastres",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chicama",
+     "ubigeo": "130202",
+     "precision": "distrito",
+     "provincia": "Ascope",
+     "departamento": "La Libertad",
+     "lon": -79.14404,
+     "lat": -7.84255,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Ascope",
+     "ubigeo": "130200",
+     "precision": "provincia",
+     "provincia": "Ascope",
+     "departamento": "La Libertad",
+     "lon": -79.10728,
+     "lat": -7.7135,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Casa Grande",
+     "ubigeo": "130208",
+     "precision": "distrito",
+     "provincia": "Ascope",
+     "departamento": "La Libertad",
+     "lon": -79.18801,
+     "lat": -7.74522,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "816a690b218c",
+   "titulo": "Segunda elección regional: ONPE cambia cinco locales de votación en Piura debido a las lluvias",
+   "resumen": "Según la institución, con esta decisión se cuidará la integridad de los electores. En tal sentido, solicitaron a la población informarse sobre estos cambios de locación.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/piura/segunda-eleccion-regional-onpe-cambia-cinco-locales-de-votacion-en-piura-debido-a-las-lluvias-noticia-1721499",
+   "fecha": "2026-12-06T04:12:08Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Segunda",
+     "ubigeo": "200301",
+     "ccpp": "2003010045",
+     "precision": "centro_poblado",
+     "provincia": "Huancabamba",
+     "departamento": "Piura",
+     "lon": -79.4457,
+     "lat": -5.2297,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "e86c73df7cc9",
    "titulo": "Ministro de Vivienda lidera mesa de trabajo para reforzar acciones frente a El Niño en Ica",
    "resumen": "Cumpliendo con su compromiso como responsable del Ejecutivo en Ica, el ministro de Vivienda, Mauricio Arnillas, lideró una mesa de trabajo del Comando FEN Ica, junto a diversas autoridades y representantes del sector privado, para coordinar acciones que permitan reforzar las medidas de prevención…",
@@ -1121,6 +1305,31 @@
     }
    ],
    "grupo": "80e2236244d2"
+  },
+  {
+   "id": "301710713838",
+   "titulo": "Junín: bloqueos, reclamos y obras pendientes ponen en aprietos a Zósimo Cárdenas (VIDEO)",
+   "resumen": "Las comunidades advierten que retomarán las medidas de fuerza si no se cumplen los acuerdos, mientras el gobernador reconoce que algunas obras de su gestión quedarán inconclusas.",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/12/junin-bloqueos-reclamos-y-obras-pendientes-ponen-en-aprietos-a-zosimo-cardenas-video/",
+   "fecha": "2026-12-06T00:00:00Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Junín",
+     "ubigeo": "120000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
   },
   {
    "id": "09c152116715",
