@@ -2,6 +2,133 @@
  "fecha": "2026-12-06",
  "noticias": [
   {
+   "id": "0c055f3f117c",
+   "titulo": "Diputado César Padilla mantiene en su despacho a dos investigados por integrar presuntas bandas criminales",
+   "resumen": "Según un reportaje de Panorama, el parlamentario del partido Obras presentó como su coordinador a un sindicado cabecilla de 'Los Intocables de Huacho' y contrató como técnico a otro procesado.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/politica/congreso/diputado-cesar-padilla-emplea-a-investigados-por-bandas-criminales-noticia-1721600",
+   "fecha": "2026-12-07T04:51:25Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huacho",
+     "ubigeo": "150801",
+     "precision": "distrito",
+     "provincia": "Huaura",
+     "departamento": "Lima",
+     "lon": -77.61039,
+     "lat": -11.10813,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "810712b78ecb",
+   "titulo": "Tacna: Mario Ruiz Rubio sería el próximo gobernador regional del 2027 al 2030",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/tacna/tacna-mario-ruiz-rubio-seria-el-proximo-gobernador-regional-del-2027-al-2030-noticia/",
+   "fecha": "2026-12-07T04:12:08Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "21407d691ae8",
+   "titulo": "Dolly Jaramillo habría recaudado más de S/15 millones con extorsiones a pescadores del Callao",
+   "resumen": "La investigación financiera identificó movimientos superiores a los S/15 millones en cuentas de la presunta cabecilla de una red que cobraba cupos a embarcaciones y transportistas del terminal pesquero.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/dolly-jaramillo-habria-recaudado-mas-de-s15-millones-con-extorsiones-a-pescadores-del-callao-noticia/",
+   "fecha": "2026-12-07T04:06:21Z",
+   "temas": [
+    "economia",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e51bee3fab65",
+   "titulo": "Piura: Lluvias provocan las proliferación de sapos y roedores",
+   "resumen": "Las recientes lluvias, el aumento de temperatura y las aguas estancadas en Piura coinciden con la presencia de sapos y el incremento de roedores.",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/peru/piura-lluvias-provocan-proliferacion-sapos-y-roedores-n496706",
+   "fecha": "2026-12-07T03:51:03Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "177c5c3d0e08",
+   "titulo": "Pobladores incendiaron comisaría de Oxapampa y chocan con la PNP",
+   "resumen": "Unos 200 pobladores atacaron e incendiaron parcialmente la comisaría de Oxapampa por el crimen de un guía turístico",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/peru/pobladores-incendiaron-comisaria-oxapampa-y-chocan-pnp-n496705",
+   "fecha": "2026-12-07T03:42:58Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Oxapampa",
+     "ubigeo": "190301",
+     "precision": "distrito",
+     "provincia": "Oxapampa",
+     "departamento": "Pasco",
+     "lon": -75.4046,
+     "lat": -10.5749,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
    "id": "fb63c3b133da",
    "titulo": "Dengue en Perú: contagios aumentan mientras hospitales registran alta ocupación de camas UCI",
    "resumen": "El país registra 174 fallecimientos confirmados por la enfermedad y Lima acumula 11 821 casos hasta el 21 de noviembre. Especialistas advierten que el incremento de las temperaturas podría elevar los contagios a unos 250 mil hacia fines de diciembre.",
@@ -1292,6 +1419,32 @@
    ]
   },
   {
+   "id": "efeaf64f12d8",
+   "titulo": "Alfredo Zegarra plantea comité de crisis para afrontar el fenómeno El Niño en Arequipa",
+   "resumen": "El virtual gobernador regional de Arequipa, Alfredo Zegarra Tejada, anunció que impulsará la conformación de un comité de crisis para hacer frente a los posibles efectos del fenómeno El Niño. Señaló que la situación debe abordarse de manera conjunta, con la participación de las autoridades y un…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/06/alfredo-zegarra-plantea-comite-de-crisis-para-afrontar-el-fenomeno-el-nino-en-arequipa/",
+   "fecha": "2026-12-07T00:43:25Z",
+   "temas": [
+    "desastres",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "04835c8fec27",
    "titulo": "Magdalena: árbol cayó sobre vehículo y vecino denuncia incumplimiento de reparación municipal",
    "resumen": "Rómulo Jorge Panaquí afirma que la comuna no cumplió con devolverle su vehículo en las condiciones previas al accidente del 21 de octubre. Municipalidad sostiene que asumió los gastos correspondientes y cuestiona que el propietario pretenda incluir daños ajenos al incidente.",
@@ -1899,6 +2052,32 @@
      "principal": true
     }
    ]
+  },
+  {
+   "id": "65af71c4d871",
+   "titulo": "Motociclista muere tras chocar con camioneta en San Antonio",
+   "resumen": "Un fatal accidente de tránsito cobró la vida de Claudio Orlando Ticona Quispe (49), este domingo 6 de diciembre, alrededor de las 13:30 horas, en la avenida Daniel Becerra Ocampo, distrito de San Antonio. El motociclista colisionó con una camioneta Toyota Hilux, de placa VEC-852, que llevaba el…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/motociclista-muere-tras-chocar-con-camioneta-en-san-antonio/",
+   "fecha": "2026-12-06T22:58:34Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Antonio",
+     "ubigeo": "180107",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -71.0247,
+     "lat": -17.32109,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
   },
   {
    "id": "a034e43b866c",
@@ -3205,6 +3384,31 @@
      "lat": -10.68258,
      "confianza": 0.85,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "1a3329d94ee9",
+   "titulo": "Ayacucho reunió a más de 100 deportistas en el Campeonato de Wushu 2026",
+   "resumen": "Ayacucho reunió a más de 100 deportistas en el Campeonato de la Libertad Americana de Wushu 2026, en las modalidades de Sanda y Taolu",
+   "medio": "Diario Jornada",
+   "medio_id": "jornada",
+   "url": "https://jornada.com.pe/ayacucho-reunio-a-mas-de-100-deportistas-en-el-campeonato-de-wushu-2026/",
+   "fecha": "2026-12-06T20:39:04Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050101",
+     "precision": "distrito",
+     "provincia": "Huamanga",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.6,
+     "principal": true
     }
    ]
   },

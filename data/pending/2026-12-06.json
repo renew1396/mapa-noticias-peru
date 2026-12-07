@@ -2,6 +2,150 @@
  "fecha": "2026-12-06",
  "noticias": [
   {
+   "id": "1272b6b1603a",
+   "titulo": "Palacio de Gobierno ha destinado más de S/ 2 millones en pagos a abogados de expresidentes investigados",
+   "resumen": "Un reportaje de Punto Final señala que Palacio tiene vigentes 24 contratos de defensa legal para casos que involucran a Ollanta Humala, Dina Boluarte, Alejandro Toledo y José Jerí.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/politica/gobierno/palacio-de-gobierno-ha-destinado-mas-de-s-2-millones-en-pagos-a-abogados-de-expresidentes-investigados-noticia-1721596",
+   "fecha": "2026-12-07T04:43:08Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "f3e64393348e",
+   "titulo": "Humor: ¡A quemar libros!",
+   "resumen": "Por Rosario Cerdeña",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/12/humor-a-quemar-libros/",
+   "fecha": "2026-12-07T04:31:05Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a5051706dad4",
+   "titulo": "¿Flores para la primavera? Gabuteau las reinterpreta en bolsos de cuero a través de siluetas experimentales y mucho color",
+   "resumen": "Bajo el concepto ‘Aprender a mirar’, la firma peruana de marroquinería invita a descubrir las formas, texturas y colores de la naturaleza que inspiran sus diseños. Conversamos con Denisse Gabuteau, fundadora y directora creativa de la marca, sobre el proceso creativo detrás de esta propuesta.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/cultura/mas-cultura/gabuteau-las-reinterpreta-en-bolsos-de-cuero-a-traves-de-siluetas-experimentales-y-mucho-color-noticia-1721597",
+   "fecha": "2026-12-07T04:14:31Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "7f7acb58854f",
+   "titulo": "Gobierno: Bono de S/200 para población vulnerable ante el FEN",
+   "resumen": "El gobierno aprobó el bono extraordinario FEN de S/ 200 para personas en situación de pobreza y pobreza extrema",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/gobierno-bono-s200-poblacion-vulnerable-ante-fen-n496707",
+   "fecha": "2026-12-07T04:05:04Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "9bdd00ba2dc1",
+   "titulo": "Senamhi advierte lluvias significativas en Áncash, Lima e Ica para diciembre y el verano por avance de aguas cálidas",
+   "resumen": "El especialista Matt Nieto explicó en la Rotativa del Aire de RPP que las lluvias que afectaban a Tumbes y Piura ya alcanzaron Lambayeque y La Libertad, y podrían impactar la costa centro los próximas semanas.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/senamhi-advierte-lluvias-en-lima-ancash-e-ica-en-verano-noticia-1721598",
+   "fecha": "2026-12-07T03:56:18Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Áncash",
+     "ubigeo": "020000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.26,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Ica",
+     "ubigeo": "110101",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "150110",
+     "ccpp": "1501100001",
+     "precision": "centro_poblado",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.04942,
+     "lat": -11.95716,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "6bf2b1695214",
    "titulo": "Resultados de La Tinka del domingo 6 de diciembre: números ganadores, premios del Pozo Millonario, boliyapa, S/50.000 y más",
    "resumen": "Intralot realizará el sorteo de La Tinka el 6 de diciembre, con un pozo acumulado de S/12.542.518. Los participantes tendrán la oportunidad de ganar el premio mayor y otros más según sus aciertos.",
