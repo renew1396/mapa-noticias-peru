@@ -1528,6 +1528,32 @@
    ]
   },
   {
+   "id": "66f212dd08da",
+   "titulo": "Eligen gobernador gay en Moquegua | Pico a Pico con Mabel Cáceres (VIDEO)",
+   "resumen": "Mineros anuncian movilización nacional - Cosas que solo pasan en el Perú: Buscan liberar a Castillo reeligiendo magistrados TC",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/12/eligen-gobernador-gay-en-moquegua-pico-a-pico-con-mabel-caceres-video/",
+   "fecha": "2026-12-08T01:10:00Z",
+   "temas": [
+    "conflicto_social",
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "8c22bc793519",
    "titulo": "Max Castro suspende su show en Ayacucho tras una lluvia torrencial que colapsó parte de la feria Perú, Mucho Gusto",
    "resumen": "El cantante tuvo que abandonar el escenario en plena presentación cuando el temporal provocó la caída de una estructura en el patio de comidas del evento.",
@@ -3735,6 +3761,31 @@
    ]
   },
   {
+   "id": "e637f6698bed",
+   "titulo": "Arequipa: cinco actas observadas mantienen pendiente el 100% del conteo electoral",
+   "resumen": "La segunda vuelta regional en Arequipa todavía no alcanza el 100 % de actas contabilizadas. Cinco documentos electorales permanecen observados y deberán ser revisados por el Jurado Electoral Especial (JEE). Según informó el jefe de la Oficina Descentralizada de Procesos Electorales (ODPE)…",
+   "medio": "Los Andes",
+   "medio_id": "losandes",
+   "url": "https://losandes.com.pe/arequipa-cinco-actas-observadas-mantienen-pendiente-el-100-del-conteo-electoral/",
+   "fecha": "2026-12-07T21:20:00Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "376f73de0595",
    "titulo": "Derrumbe restringe acceso a colegio y afecta a escolares en Yanahuaya",
    "resumen": "A unos 600 metros de la Institución Educativa Primaria N.° 72500 de Caballuni, en el distrito de Yanahuaya (Sandia), un derrumbe restringió el tránsito en la vía de acceso al plantel. La carretera amaneció afectada esta mañana debido a los deslizamientos de tierra que vienen ocasionando las…",
@@ -5814,6 +5865,42 @@
      "lat": -17.02929,
      "confianza": 0.9,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "3f328f9e985d",
+   "titulo": "Cusco: venta de boletos a Machu Picchu y Camino Inka para el 2027 iniciará el 15 de diciembre",
+   "resumen": "El Ministerio de Cultura anunció además que habilitará un nuevo sistema de venta continúa que permitirá comprar entradas durante todo el año.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/cusco-venta-de-boletos-a-machupicchu-y-camino-inka-para-el-2027-iniciara-el-15-de-diciembre-noticia-1721672",
+   "fecha": "2026-12-07T17:57:21Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Machupicchu",
+     "ubigeo": "081304",
+     "precision": "distrito",
+     "provincia": "Urubamba",
+     "departamento": "Cusco",
+     "lon": -72.52567,
+     "lat": -13.15421,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.7,
+     "principal": false
     }
    ]
   },
