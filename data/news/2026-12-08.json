@@ -1,0 +1,321 @@
+{
+ "fecha": "2026-12-08",
+ "noticias": [
+  {
+   "id": "9577321f97fa",
+   "titulo": "MIMP entrega 37,565 kits de abrigo en 15 regiones por heladas y friaje",
+   "resumen": "El Ministerio de la Mujer y Poblaciones Vulnerables adquirió 37,565 kits de abrigo por cerca de 3 millones de soles para poblaciones vulnerables de 15 regiones afectadas por heladas y friaje. La distribución incluye a Huánuco y se ejecuta con el Mininter en el marco del Plan Multisectorial…",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/sociedad/mimp-entrega-kits-abrigo-15-regiones-heladas-friaje",
+   "fecha": "2026-12-08T05:10:11Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "35c42242baa5",
+   "titulo": "Colegio de Dos de Mayo gana concurso regional de robótica educativa en Huánuco",
+   "resumen": "El club de ciencia del colegio Nuestra Señora de Lourdes, de Dos de Mayo, ganó el I Concurso Regional de Prototipos de Robótica Educativa en Huánuco. Participaron diez clubes de Huánuco, Ambo, Dos de Mayo y Leoncio Prado, en el marco del proyecto DER Huánuco Innova.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/colegio-dos-de-mayo-primer-lugar-concurso-robotica",
+   "fecha": "2026-12-08T05:10:09Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Dos de Mayo",
+     "ubigeo": "100300",
+     "precision": "provincia",
+     "provincia": "Dos de Mayo",
+     "departamento": "Huánuco",
+     "lon": -76.80351,
+     "lat": -9.83769,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Lourdes",
+     "ubigeo": "100602",
+     "ccpp": "1006020008",
+     "precision": "centro_poblado",
+     "provincia": "Leoncio Prado",
+     "departamento": "Huánuco",
+     "lon": -75.90227,
+     "lat": -9.17523,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Ambo",
+     "ubigeo": "100200",
+     "precision": "provincia",
+     "provincia": "Ambo",
+     "departamento": "Huánuco",
+     "lon": -76.20447,
+     "lat": -10.12916,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "abfba6863ef9",
+   "titulo": "ANIN contrata obras por S/ 376 millones para frenar huaicos en Chosica",
+   "resumen": "La ANIN suscribió un contrato por más de S/ 376 millones para obras de control y mitigación en trece quebradas del río Rímac, con prioridad en Carosio, La Libertad, Mariscal Castilla y Santo Domingo. La inversión busca proteger a 2,555 habitantes y 511 viviendas de Lurigancho-Chosica.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/anin-inversion-376-millones-huaicos-chosica",
+   "fecha": "2026-12-08T05:10:09Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chosica",
+     "ubigeo": "150118",
+     "ccpp": "1501180001",
+     "precision": "centro_poblado",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.69709,
+     "lat": -11.93583,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Rímac",
+     "ubigeo": "150128",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02697,
+     "lat": -12.0422,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Mariscal Castilla",
+     "ubigeo": "130601",
+     "ccpp": "1306010010",
+     "precision": "centro_poblado",
+     "provincia": "Otuzco",
+     "departamento": "La Libertad",
+     "lon": -78.56406,
+     "lat": -7.84825,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Santo Domingo",
+     "ubigeo": "130106",
+     "ccpp": "1301060023",
+     "precision": "centro_poblado",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -78.91249,
+     "lat": -8.10243,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "dd1c5e616c26",
+   "titulo": "Chorrillos: reiteran acumulación de basura y desmonte en distintas zonas del distrito limeño",
+   "resumen": "Rotafono de RPP | Desde hace más de un mes que los vecinos de Chorrillos reclaman sobre el no recojo de basura y desmonte en muchos lados de este distrito y exigen una solución inmediata.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/rotafono/servicios-publicos/chorrillos-reiteran-acumulacion-de-basura-y-desmonte-en-distintas-zonas-del-distrito-limeno-noticia-1721761",
+   "fecha": "2026-12-08T05:03:52Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chorrillos",
+     "ubigeo": "150108",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.01647,
+     "lat": -12.1769,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "5db3acf6bff3",
+   "titulo": "Lambayeque: río La Leche alcanza umbral rojo de peligro por incremento de caudal, alerta el Senamhi",
+   "resumen": "El río La Leche entró en umbral rojo en Lambayeque tras alcanzar los 4.50 metros. Conoce la lista completa de los 16 centros poblados en riesgo según el Senamhi.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/lambayeque/lambayeque-rio-la-leche-alcanza-umbral-rojo-de-peligro-por-incremento-de-caudal-alerta-el-senamhi-ultimas-noticia/",
+   "fecha": "2026-12-08T05:01:45Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140301",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.89526,
+     "lat": -6.70698,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "67a21a79def6",
+   "titulo": "Aldo Carlos Mariños, el perfil del nuevo gobernador regional de La Libertad",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/aldo-carlos-marinos-el-perfil-del-nuevo-gobernador-regional-de-la-libertad-noticia/",
+   "fecha": "2026-12-08T05:01:00Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "06a705113be2",
+   "titulo": "Estados Unidos dona telescopio de $ 1,5 millones a la FAP: ¿cómo vigilará el Perú los satélites y la basura espacial?",
+   "resumen": "El equipo, instalado en la Base Aérea de La Joya, en Arequipa, permitirá al país generar información propia sobre objetos en órbita y contribuir a la protección del PerúSAT-1. Un total de 18 personas fueron capacitadas para su operación y mantenimiento.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/arequipa/estados-unidos-dona-telescopio-de-15-millones-a-la-fap-como-vigilara-el-peru-los-satelites-y-la-basura-espacial-noticia/",
+   "fecha": "2026-12-08T05:01:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Joya",
+     "ubigeo": "040108",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.8182,
+     "lat": -16.42304,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ba1339c2631e",
+   "titulo": "Suspenden ingreso de turistas a la laguna Humantay y nevado Salkantay por emergencia de lluvias",
+   "resumen": "La municipalidad del distrito de Mollepata, en la provincia de Anta, región Cusco, suspendió temporalmente el ingreso de turistas a la laguna de Humantay y al nevado Salkantay debido a la emergencia por lluvias que se registra en la zona.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/suspenden-ingreso-de-turistas-a-la-laguna-humantay-y-nevado-salkantay-por-emergencia-de-lluvias-noticia/",
+   "fecha": "2026-12-08T05:00:00Z",
+   "temas": [
+    "medio_ambiente",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mollepata",
+     "ubigeo": "080307",
+     "precision": "distrito",
+     "provincia": "Anta",
+     "departamento": "Cusco",
+     "lon": -72.52777,
+     "lat": -13.50905,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Anta",
+     "ubigeo": "080300",
+     "precision": "provincia",
+     "provincia": "Anta",
+     "departamento": "Cusco",
+     "lon": -72.14738,
+     "lat": -13.45784,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  }
+ ]
+}
