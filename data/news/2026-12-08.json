@@ -2,6 +2,279 @@
  "fecha": "2026-12-08",
  "noticias": [
   {
+   "id": "73408ed2a282",
+   "titulo": "CHIMBOTE REGISTRA TEMPERATURA DEL MAR HASTA 7.6 GRADOS POR ENCIMA DE LO NORMAL",
+   "resumen": "El mar frente a las costas de Chimbote registra temperaturas extraordinariamente elevadas como consecuencia del desarrollo de El Niño Costero. Según los registros del 4 de diciembre de 2026, la temperatura superficial del mar alcanzó...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/08/chimbote-registra-temperatura-del-mar-hasta-7-6-grados-por-encima-de-lo-normal/",
+   "fecha": "2026-12-09T04:18:08Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chimbote",
+     "ubigeo": "021801",
+     "precision": "distrito",
+     "provincia": "Santa",
+     "departamento": "Áncash",
+     "lon": -78.60768,
+     "lat": -9.04169,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f656d52bc108",
+   "titulo": "La Victoria: bloqueos de cuentas amenazan seguridad y limpieza en Navidad",
+   "resumen": "La Municipalidad de La Victoria registró cuatro bloqueos de su Cuenta Única del Tesoro desde octubre por embargos laborales de años anteriores, lo que compromete seguridad ciudadana y limpieza pública en plena campaña navideña.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/la-victoria-bloqueos-cuentas-navidad",
+   "fecha": "2026-12-09T04:10:08Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Victoria",
+     "ubigeo": "150115",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03083,
+     "lat": -12.06493,
+     "confianza": 0.35,
+     "principal": true
+    },
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "b792e49dbb31",
+   "titulo": "VERIFICAN SEGURIDAD HÍDRICA EN COMUNIDADES ALTOANDINAS DE PALLASCA",
+   "resumen": "La Autoridad Nacional del Agua (ANA), realizó el 3 de diciembre de 2026 una verificación técnica de campo en el manantial Callegurame y sus inmediaciones, en el ámbito del caserío de Huachaullo, distrito y provincia...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/08/verifican-seguridad-hidrica-en-comunidades-altoandinas-de-pallasca/",
+   "fecha": "2026-12-09T04:06:23Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huachaullo",
+     "ubigeo": "021508",
+     "ccpp": "0215080068",
+     "precision": "centro_poblado",
+     "provincia": "Pallasca",
+     "departamento": "Áncash",
+     "lon": -78.03415,
+     "lat": -8.29964,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Pallasca",
+     "ubigeo": "021500",
+     "precision": "provincia",
+     "provincia": "Pallasca",
+     "departamento": "Áncash",
+     "lon": -78.00892,
+     "lat": -8.39293,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "35456fa111ea",
+   "titulo": "ASESINAN A CHOFER EN LS DELICIAS CUANDO CONDUCÍA AUTOCOLECTIVO DE LA LÍNEA SARITA COLONIA",
+   "resumen": "Un nuevo hecho de sangre se registró anoche en el distrito de Nuevo Chimbote. José Marlo Grados Moreno (40) fue victimado cuando se encontraba al volante de un autocolectivo de la línea de transporte público...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/08/asesinan-a-chofer-en-ls-delicias-cuando-conducia-autocolectivo-de-la-linea-sarita-colonia/",
+   "fecha": "2026-12-09T04:00:36Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Nuevo Chimbote",
+     "ubigeo": "021809",
+     "precision": "distrito",
+     "provincia": "Santa",
+     "departamento": "Áncash",
+     "lon": -78.53072,
+     "lat": -9.12851,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "4fa230074243",
+   "titulo": "HUARAZ RECUPERA SU CATEDRAL DESPUÉS DE MÁS DE MEDIO SIGLO DEL TERREMOTO DE 1970",
+   "resumen": "Después de más de medio siglo de espera, Huaraz volvió a celebrar la recuperación de uno de sus principales símbolos religiosos, culturales e históricos. En una ceremonia oficial se realizó la entrega de la culminación...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/08/huaraz-recupera-su-catedral-despues-de-mas-de-medio-siglo-del-terremoto-de-1970/",
+   "fecha": "2026-12-09T03:57:24Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huaraz",
+     "ubigeo": "020101",
+     "precision": "distrito",
+     "provincia": "Huaraz",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a6e011adb8d0",
+   "titulo": "Exigen traslado urgente a Lima para trabajadoras de peaje de AUNOR intoxicadas con ácido nítrico",
+   "resumen": "Huarmey: A más de dos días de la emergencia química registrada en el km 314 de la carretera Panamericana Norte, familiares de dos trabajadoras de la concesionaria Autopista del Norte (AUNOR) denunciaron que ambas permanecen...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/08/exigen-traslado-urgente-a-lima-para-trabajadoras-de-peaje-de-aunor-intoxicadas-con-acido-nitrico/",
+   "fecha": "2026-12-09T03:51:32Z",
+   "temas": [
+    "transporte",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Huarmey",
+     "ubigeo": "021101",
+     "precision": "distrito",
+     "provincia": "Huarmey",
+     "departamento": "Áncash",
+     "lon": -78.15177,
+     "lat": -10.06878,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e37c14ece4aa",
+   "titulo": "Proyecto de Ley que afectaría límites de Tacna y Moquegua sigue su trámite",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/tacna/proyecto-de-ley-sobre-limites-de-tacna-y-moquegua-sigue-su-tramite-noticia/",
+   "fecha": "2026-12-09T03:04:43Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "c419f68545bf",
+   "titulo": "Intentó matar a policía para impedir su captura: sujeto fue acusado de abusar de su nieta en Huacho",
+   "resumen": "El detenido fue identificado como José Antonio Pujada Changana, de 54 años, quien resultó herido en una mano y un hombro durante el intercambio de disparos con agente de la policía",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/09/intento-matar-a-policia-para-impedir-su-captura-sujeto-fue-acusado-de-abusar-de-su-nieta-en-huacho/",
+   "fecha": "2026-12-09T03:03:56Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huacho",
+     "ubigeo": "150801",
+     "precision": "distrito",
+     "provincia": "Huaura",
+     "departamento": "Lima",
+     "lon": -77.61039,
+     "lat": -11.10813,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "aa44690b3828",
+   "titulo": "Chiclayo: capturan a tres presuntos extorsionadores que exigían S/20.000 a agricultor",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/chiclayo-capturan-a-tres-presuntos-extorsionadores-que-exigian-s20000-a-agricultor-noticia/",
+   "fecha": "2026-12-09T03:02:27Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "f908c45959d5",
    "titulo": "Aves marinas: los pequeños yuncos multiplicaron por 300 su población en la isla chilena de Choros, clave para su reproducción",
    "resumen": "Las aves marinas suelen evocar imágenes de gaviotas, pingüinos y albatros con sus impresionantes envergaduras. Pero no todas son grandes. El petrel buceador peruano (Pelecanoides garnotii), conocido en Chile como yunco, caza con destreza en el océano Pacífico, frente a la costa occidental de…",
@@ -2791,6 +3064,43 @@
      "lon": -69.1768,
      "lat": -12.59367,
      "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d7fc7fd06e55",
+   "titulo": "Comunidades campesinas esperan oportunidades con creación del ACR Huaynaputina-Ticsani",
+   "resumen": "Las comunidades campesinas de Sijuaya, Sacuaya, Cuchumbaya y Saylapa esperan que la creación del Área de Conservación Regional (ACR) Huaynaputina-Ticsani contribuya a generar oportunidades económicas y mejorar las condiciones de vida de sus pobladores, además de proteger los recursos naturales de…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/comunidades-campesinas-esperan-oportunidades-con-creacion-del-acr-huaynaputina-ticsani/",
+   "fecha": "2026-12-08T20:29:04Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sacuaya",
+     "ubigeo": "180103",
+     "ccpp": "1801030006",
+     "precision": "centro_poblado",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.71478,
+     "lat": -16.75925,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Cuchumbaya",
+     "ubigeo": "180103",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.68612,
+     "lat": -16.75089,
+     "confianza": 0.9,
      "principal": false
     }
    ]
