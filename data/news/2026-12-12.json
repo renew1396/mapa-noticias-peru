@@ -2,6 +2,454 @@
  "fecha": "2026-12-12",
  "noticias": [
   {
+   "id": "8ad888b7dd06",
+   "titulo": "FF.AA. y PNP interdicen minería ilegal en Madre de Dios con daño de S/ 9.5 millones",
+   "resumen": "El Comando Conjunto de las Fuerzas Armadas y la Policía Nacional ejecutaron un operativo helitransportado contra la minería ilegal en Madre de Dios, con una afectación económica valorizada en S/ 9 540 770. Se intervinieron 15 balsas dragas, 16 campamentos y más de mil galones de diésel.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/interdiccion-mineria-ilegal-madre-de-dios-ffaa-pnp",
+   "fecha": "2026-12-13T04:20:07Z",
+   "temas": [
+    "mineria",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Madre de Dios",
+     "ubigeo": "170203",
+     "precision": "distrito",
+     "provincia": "Manu",
+     "departamento": "Madre de Dios",
+     "lon": -70.39422,
+     "lat": -12.61849,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "82589cb324f6",
+   "titulo": "Lambayeque: se reporta fallecimiento de enfermera del Hospital Regional por dengue",
+   "resumen": "Yenifer Janeth Quincho Damian, de 49 años, murió el último viernes luego de que su estado de salud se complicara. La región registra 84 fallecimientos y más de 26 800 casos confirmados y probables de la enfermedad.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-enfermera-del-hospital-regional-fallece-tras-contraer-dengue-noticia/",
+   "fecha": "2026-12-13T03:21:42Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "b4050ca7f09c",
+   "titulo": "Arequipa: mineros artesanales desbloquearon la Panamericana Sur en Ocoña [VIDEO]",
+   "resumen": "Los mineros empezaron a levantar su medida de protesta en la región tras aprobarse la ley MAPE. La misma decisión tomaron los manifestantes en Ica.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/arequipa/arequipa-mineros-artesanales-desbloquearon-la-panamericana-sur-en-ocona-noticia-1722537",
+   "fecha": "2026-12-13T03:10:34Z",
+   "temas": [
+    "mineria",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Ica",
+     "ubigeo": "110000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "218496845234",
+   "titulo": "Huánuco será incluido en decreto de emergencia por dengue, anuncia Diresa",
+   "resumen": "Huánuco será incluido en el próximo Decreto Supremo de emergencia por dengue, con más de 8 millones de soles para la Diresa en 2027. El director regional de Salud afirmó que la etapa crítica fue controlada y que el Hospital de Tingo María tiene camas disponibles.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/huanuco-emergencia-dengue-decreto-diresa",
+   "fecha": "2026-12-13T02:50:05Z",
+   "temas": [
+    "salud",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Rupa-Rupa",
+     "ubigeo": "100601",
+     "precision": "distrito",
+     "provincia": "Leoncio Prado",
+     "departamento": "Huánuco",
+     "lon": -76.00056,
+     "lat": -9.29799,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "89e46b888dec",
+   "titulo": "Nuevo ola de calor extrema en Perú: Lima y 20 regiones en alerta roja desde 15 hasta el 18 de diciembre por estos fenómenos",
+   "resumen": "El Senamhi advirtio sobre el ascenso de los termómetros durante el día y la noche, además de ráfagas de viento de hasta 45 km/h y radiación UV",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/13/nuevo-ola-de-calor-extrema-en-peru-lima-y-20-regiones-en-alerta-roja-desde-15-hasta-el-18-de-diciembre-por-estos-fenomenos/",
+   "fecha": "2026-12-13T02:49:35Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "898eb28a7ee1",
+   "titulo": "Enfermera que laboraba en Hospital Regional de Lambayeque fallece tras contraer dengue",
+   "resumen": "La región de Lambayeque ya acumula 84 fallecidos por el dengue y cerca de 26 000 casos entre confirmados y probables.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/lambayeque/enfermera-que-laboraba-en-hospital-regional-de-lambayeque-fallece-tras-contraer-dengue-noticia-1722536",
+   "fecha": "2026-12-13T02:44:04Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "9d811fb88c87",
+   "titulo": "Sismo de magnitud 4.0 se registró en Huancavelica",
+   "resumen": "El movimiento telúrico ocurrió la noche del sábado, a 2 kilómetros al suroeste del distrito de Huancavelica. Hasta el momento, no se han reportado daños personales ni materiales.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huancavelica/sismo-de-magnitud-40-se-registro-en-huancavelica-noticia/",
+   "fecha": "2026-12-13T02:39:45Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090101",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "606c43a21fb0",
+   "titulo": "Huánuco: Detenido por transportar 146 galones de presunto hidrocarburo vinculado a la minería ilegal",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/huanuco-detenido-por-transportar-146-galones-de-presunto-hidrocarburo-vinculado-a-la-mineria-ilegal-noticia/",
+   "fecha": "2026-12-13T02:27:39Z",
+   "temas": [
+    "mineria",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100101",
+     "precision": "distrito",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8d1488b69fed",
+   "titulo": "Huánuco: dos referencias de menores con dengue con signos de alarma viajan a Lima",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/huanuco-dos-referencias-de-menores-con-dengue-con-signos-de-alarma-viajan-a-lima-noticia/",
+   "fecha": "2026-12-13T02:23:50Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100101",
+     "precision": "distrito",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "7d889dad4d0b",
+   "titulo": "Árboles navideños de Harry Potter, Crystal Rain y otros con adornos llamativas en Lima: ¿dónde encontrarlos?",
+   "resumen": "La Plaza Mayor, Surco, San Isidro y Mallplaza reúnen árboles de gran formato, nacimientos, luces y espacios temáticos para recorrer durante la temporada navideña. Las instalaciones se suman a la tradición de armar y decorar el árbol en los hogares peruanos, una costumbre que marca el inicio de las…",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/13/arboles-navidenos-de-harry-potter-crystal-rain-y-otros-con-adornos-llamativas-en-lima-donde-encontrarlos/",
+   "fecha": "2026-12-13T02:23:17Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Surco",
+     "ubigeo": "150732",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.43603,
+     "lat": -11.88246,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "San Isidro",
+     "ubigeo": "150131",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02725,
+     "lat": -12.09775,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "53b16ec322c3",
+   "titulo": "Conocidas pollerías de Lima anuncian cambio de sabor en las papas fritas por impacto del fenómeno El Niño",
+   "resumen": "El encarecimiento y los problemas de calidad de la papa obligan a distintos establecimientos a buscar reemplazos, modificar sus preparaciones o ajustar los precios de sus platos. Norkys y Tori ya se pronunciaron",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/13/conocidas-pollerias-de-lima-anuncian-cambio-de-sabor-en-las-papas-fritas-por-impacto-del-fenomeno-el-nino/",
+   "fecha": "2026-12-13T02:18:48Z",
+   "temas": [
+    "desastres",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "38c26f86814d",
+   "titulo": "Un sismo de magnitud 4.0 sacudió Huancavelica esta noche",
+   "resumen": "El foco del sismo se localizó a 2 kilómetros al suroeste del distrito de Huancavelica, con una profundidad de 116 kilómetros.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/un-sismo-de-magnitud-40-sacudio-huancavelica-noticia-1722533",
+   "fecha": "2026-12-13T02:11:10Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090101",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a8dc59b789d1",
+   "titulo": "Hospital de EsSalud en Pasco queda bajo el agua tras intensas lluvias: inundación alcanza sótano y áreas de atención",
+   "resumen": "La emergencia afectó oficinas, vestuarios de enfermería, fisioterapia y otros ambientes del establecimiento. EsSalud activó medidas de contingencia, trasladó los servicios afectados y coordinó posibles evacuaciones de pacientes a otros hospitales",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/13/hospital-de-essalud-en-pasco-queda-bajo-el-agua-tras-intensas-lluvias-inundacion-alcanza-sotano-y-areas-de-atencion/",
+   "fecha": "2026-12-13T01:55:33Z",
+   "temas": [
+    "salud",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pasco",
+     "ubigeo": "190000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Pasco",
+     "lon": -76.25691,
+     "lat": -10.68258,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "bdad14996563",
+   "titulo": "Machu Picchu es elegida la Atracción Turística Líder del Mundo y Perú suma otros cinco premios en los World Travel Awards 2026",
+   "resumen": "Los premios destacan distintos aspectos de la oferta turística del Perú, como su patrimonio histórico, biodiversidad, gastronomía y acciones de turismo sostenible, elementos que forman parte de su presencia en el mercado internacional de viajes",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/13/machu-picchu-es-elegida-la-atraccion-turistica-lider-del-mundo-y-peru-suma-otros-cinco-premios-en-los-world-travel-awards-2026/",
+   "fecha": "2026-12-13T01:54:03Z",
+   "temas": [
+    "medio_ambiente",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Machupicchu",
+     "ubigeo": "081304",
+     "precision": "distrito",
+     "provincia": "Urubamba",
+     "departamento": "Cusco",
+     "lon": -72.52567,
+     "lat": -13.15421,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7518c5abadf8",
+   "titulo": "Presentan libro que recoge la historia, los retos y triunfos del Colegio César Vallejo de Amarilis",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/presentan-libro-que-recoge-la-historia-los-retos-y-triunfos-del-colegio-cesar-vallejo-de-amarilis-noticia/",
+   "fecha": "2026-12-13T01:46:51Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Amarilis",
+     "ubigeo": "100102",
+     "precision": "distrito",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.2405,
+     "lat": -9.94006,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "54b773b403fe",
    "titulo": "Se registran descargas eléctricas y se prevén lluvias de moderada a fuerte intensidad en Piura",
    "resumen": "El Servicio Nacional de Meteorología e Hidrología advirtió que las precipitaciones podrían estar acompañadas de tormentas eléctricas y ráfagas de viento en distintas zonas de la región. Las autoridades recomiendan a la población tomar precauciones, evitar exponerse a áreas inundables y mantenerse…",
@@ -500,6 +948,31 @@
      "departamento": "Lambayeque",
      "lon": -79.78837,
      "lat": -6.63894,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e11cbdd95e94",
+   "titulo": "Amador Núñez se corona campeón en Lima y suma 25 títulos nacionales",
+   "resumen": "El mollendino Amador Núñez Perea alcanzó los 25 títulos nacionales tras ganar la categoría Veteranos en el Campeonato Nacional de Tenis de Mesa, resultado que le permitió adjudicarse también el primer lugar del Circuito Nacional. El representante del Club Internacional Arequipa participó en el…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/amador-nunez-se-corona-campeon-en-lima-y-suma-25-titulos-nacionales/",
+   "fecha": "2026-12-12T23:10:30Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
      "confianza": 0.7,
      "principal": true
     }

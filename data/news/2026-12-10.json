@@ -224,6 +224,53 @@
    ]
   },
   {
+   "id": "5d51ce3c9dd6",
+   "titulo": "Lluvias intensas golpean a Piura con tormenta eléctrica y se prevé nueva precipitación fuerte durante la madrugada",
+   "resumen": "Las lluvias de fuerte intensidad registradas en varios distritos de la región Piura provocaron inundaciones en calles de Sullana, Catacaos y la ciudad de Piura, donde también se reportaron truenos y relámpagos.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/intensas-lluvias-golpean-a-piura-y-provoca-inundaciones-sullana-y-catacaos-live-3754",
+   "fecha": "2026-12-11T03:22:00Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sullana",
+     "ubigeo": "200601",
+     "precision": "distrito",
+     "provincia": "Sullana",
+     "departamento": "Piura",
+     "lon": -80.68788,
+     "lat": -4.89044,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Catacaos",
+     "ubigeo": "200105",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.67242,
+     "lat": -5.26727,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "74b814879091",
    "titulo": "Deudos exigen a Keiko Fujimori por víctimas de protestas (VIDEO)",
    "resumen": "Familiares de las víctimas de las protestas sociales esperan que presidenta Fujimori “dé la cara” y llegue personalmente hasta Juliaca",
