@@ -1202,6 +1202,67 @@
    "lugares": []
   },
   {
+   "id": "988777f449ff",
+   "titulo": "Aldo Mariños gana las elecciones en La Libertad y Cañaris rechaza proyecto minero | PASÓ EN EL PERÚ (VIDEO)",
+   "resumen": "En la Universidad Nacional de San Cristóbal de Huamanga, estudiantes han cambiado cursos, carreras o abandonado sus estudios para evitar presuntos acosadores",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/12/aldo-marinos-gana-las-elecciones-en-la-libertad-y-canaris-rechaza-proyecto-minero-paso-en-el-peru-video/",
+   "fecha": "2026-12-12T21:11:57Z",
+   "temas": [
+    "mineria",
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "040104",
+     "ccpp": "0401040001",
+     "precision": "centro_poblado",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.56088,
+     "lat": -16.37626,
+     "confianza": 0.15,
+     "principal": true
+    },
+    {
+     "nombre": "Cañaris",
+     "ubigeo": "140202",
+     "precision": "distrito",
+     "provincia": "Ferreñafe",
+     "departamento": "Lambayeque",
+     "lon": -79.2653,
+     "lat": -6.04614,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "San Cristobal",
+     "ubigeo": "140202",
+     "ccpp": "1402020063",
+     "precision": "centro_poblado",
+     "provincia": "Ferreñafe",
+     "departamento": "Lambayeque",
+     "lon": -79.2025,
+     "lat": -6.09931,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Huamanga",
+     "ubigeo": "050100",
+     "precision": "provincia",
+     "provincia": "Huamanga",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "a11a2add2349",
    "titulo": "Miguel Torres sobre cierre del Reinfo: \"Después de casi diez años de prórrogas, le ponemos fin\"",
    "resumen": "El presidente del Senado resaltó que la aprobación de la Ley Mape fue gracias al trabajo del nuevo Congreso bicameral.",
