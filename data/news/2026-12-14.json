@@ -2,6 +2,181 @@
  "fecha": "2026-12-14",
  "noticias": [
   {
+   "id": "f032c8482cd3",
+   "titulo": "Otro Islay en el mundo: la historia de 1 800 millones de años que conecta Arequipa con Escocia",
+   "resumen": "Un hallazgo geológico derivó en una curiosa hermandad e incluso una invitación oficial al alcalde de la provincia arequipeña, en un encuentro que la prensa británica calificó como una \"extraña coincidencia.",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/12/otro-islay-en-el-mundo-la-historia-de-1-800-millones-de-anos-que-conecta-arequipa-con-escocia/",
+   "fecha": "2026-12-15T03:44:04Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "afd2fd697fe8",
+   "titulo": "Minsa prevé pico de contagios de dengue en Lima entre enero y febrero",
+   "resumen": "El ministro de Salud, Luis Dyer, explicó los alcances de la declaratoria de emergencia sanitaria por 90 días y anunció medidas para ampliar la vacunación, reforzar la atención médica e incrementar la disponibilidad de camas UCI.",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/minsa-preve-pico-contagios-dengue-lima-entre-enero-y-febrero-n496867",
+   "fecha": "2026-12-15T03:43:32Z",
+   "temas": [
+    "salud",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "5637e0054a64",
+   "titulo": "Huancayo: dos hermanos mueren atrapados en un pozo artesanal de 10 metros de profundidad en el distrito de Chilca; detienen al dueño del inmueble",
+   "resumen": "Las autoridades han detenido al propietario del terreno mientras la Fiscalía investiga el incidente. Los cuerpos de las víctimas fueron recuperados tras un arduo esfuerzo de rescate.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/14/huancayo-dos-hermanos-mueren-atrapados-en-un-pozo-artesanal-de-10-metros-de-profundidad-en-el-distrito-de-chilca-detienen-al-dueno-del-inmueble-824684",
+   "fecha": "2026-12-15T03:42:06Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chilca",
+     "ubigeo": "120107",
+     "precision": "distrito",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.2083,
+     "lat": -12.08667,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Huancayo",
+     "ubigeo": "120100",
+     "precision": "provincia",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "337d75246834",
+   "titulo": "Entre minas chinas y retorno de capital de EE.UU.: el “boom” metalmecánico que asoma",
+   "resumen": "El sector metalmecánico peruano, concentrado en Lima y Arequipa y dedicado principalmente a estructuras metálicas para minería y construcción, ha crecido a ritmo mínimo en los últimos años. Sin embargo, el panorama empieza a cambiar. El Gobierno destinó más de S/4,200 millones para preparación…",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/economia/empresas/metalmecanicas-preven-boom-en-2027-por-mineria-reconstruccion-por-el-nino-y-demanda-de-eeuu-noticia/",
+   "fecha": "2026-12-15T03:30:00Z",
+   "temas": [
+    "mineria",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "767c956626b5",
+   "titulo": "El nacimiento más antiguo y mejor conservado de Arequipa tiene 295 años y llegó en un baúl",
+   "resumen": "Dos ángeles custodian el preciado contenido del baúl con bordes de pan de oro, que trajo desde Quito doce escenas de la Natividad",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/12/el-nacimiento-mas-antiguo-y-mejor-conservado-de-arequipa-tiene-295-anos-y-llego-en-un-baul/",
+   "fecha": "2026-12-15T03:01:00Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "faf6870ca3fe",
+   "titulo": "Lambayeque reporta 1,882 casos de leptospirosis y 4 fallecidos al cierre de 2026",
+   "resumen": "La Gerencia Regional de Salud (Geresa) de Lambayeque notificó al cierre de 2026 un total de 1,882 casos de leptospirosis y 4 personas fallecidas, en medio de la emergencia de lluvias intensas, acumulación de aguas y posibles focos de contaminación en zonas urbanas y mercados.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/lambayeque-reporta-1882-casos-de-leptospirosis-y-4-fallecidos-al-cierre-de-2026-noticia/",
+   "fecha": "2026-12-15T02:22:43Z",
+   "temas": [
+    "salud",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "c996a3079bf8",
    "titulo": "S. Maria: la nueva «serpiente ciega» nombrada en homenaje a una mujer esclavizada que ayudó a restaurar un bosque en Brasil",
    "resumen": "Un equipo de científicos describió una nueva especie de cecilia, un anfibio excavador sin patas conocido a veces como “serpiente ciega”, que al parecer habita solo en el estado brasileño de Río de Janeiro. El hallazgo se publicó en septiembre en la revista Zoological Journal of the Linnean Society…",
@@ -922,6 +1097,31 @@
      "lat": -15.48398,
      "confianza": 0.9,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "2e2a0e548a19",
+   "titulo": "Anuncian operativos contra la venta informal de pirotécnicos en Moquegua",
+   "resumen": "Ante la proximidad de las fiestas navideñas y de Año Nuevo, autoridades exhortaron a la población a evitar el uso de productos pirotécnicos debido a los efectos que generan los fuertes sonidos en niños, jóvenes y personas con autismo, discapacidad auditiva y otras condiciones que pueden verse…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/anuncian-operativos-contra-la-venta-informal-de-pirotecnicos-en-moquegua/",
+   "fecha": "2026-12-15T00:42:31Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
     }
    ]
   },
@@ -3323,6 +3523,31 @@
      "lat": -12.04533,
      "confianza": 0.9,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "c2aa58078c97",
+   "titulo": "Pasajeros quedan varados tras intervención a miniván informal en Montalvo",
+   "resumen": "Los ocupantes de una miniván tuvieron que descender y regresar a Moquegua luego de que el vehículo fuera intervenido por personal de la Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías (Sutran) y efectivos de la Policía Nacional, en las inmediaciones del cruce Montalvo.…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/pasajeros-quedan-varados-tras-intervencion-a-minivan-informal-en-montalvo/",
+   "fecha": "2026-12-14T21:52:01Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
     }
    ]
   },
@@ -7685,6 +7910,31 @@
      "lat": -4.83927,
      "confianza": 0.9,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b39b14a45156",
+   "titulo": "Con homenajes y desfile celebraron los 38 años de la PNP en Mollendo",
+   "resumen": "Tras culminar su carrera policial, los suboficiales técnicos de primera PNP Lesmes Hernán Espinoza Torres y Julio César Carpio Segura fueron homenajeados durante la celebración del 38° aniversario de creación de la Policía Nacional del Perú, en la plaza Bolognesi de Mollendo. Ambos recibieron…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/con-homenajes-y-desfile-celebraron-los-38-anos-de-la-pnp-en-mollendo/",
+   "fecha": "2026-12-14T14:28:02Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mollendo",
+     "ubigeo": "040701",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.9,
+     "principal": true
     }
    ]
   },
