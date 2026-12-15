@@ -2133,6 +2133,66 @@
    "lugares": []
   },
   {
+   "id": "7263240fa8e1",
+   "titulo": "CAF aprobó hasta US$450,22 millones para saneamiento en Chancay y conectividad turística en Cusco y Apurímac",
+   "resumen": "CAF aprobó hasta US$450,22 millones para ampliar los servicios de saneamiento en Chancay y mejorar la conectividad turística en Cusco y Apurímac.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/economia/caf-aprobo-hasta-us45022-millones-para-saneamiento-en-chancay-y-conectividad-turistica-en-cusco-y-apurimac-noticia/",
+   "fecha": "2026-12-12T16:23:44Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chancay",
+     "ubigeo": "150605",
+     "precision": "distrito",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -77.27052,
+     "lat": -11.56295,
+     "confianza": 0.15,
+     "principal": true
+    },
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080101",
+     "precision": "distrito",
+     "provincia": "Cusco",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Apurímac",
+     "ubigeo": "030000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Apurímac",
+     "lon": -72.88598,
+     "lat": -13.62888,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "bb8cbb68cef6",
+   "titulo": "SBS amplió hasta diciembre de 2030 el plazo para que las Coopac constituyan el total de sus provisiones",
+   "resumen": "La SBS amplió plazos regulatorios para las Coopac ante El Niño. La adecuación para constituir el total de las provisiones se extendió hasta diciembre de 2030.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/economia/sbs-amplio-hasta-diciembre-de-2030-el-plazo-para-que-las-coopac-constituyan-el-total-de-sus-provisiones-noticia/",
+   "fecha": "2026-12-12T16:22:52Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
    "id": "c879ca0970c3",
    "titulo": "Se viene boom de inversiones RER por US$ 10,000 millones, pero COES ve estos riesgos",
    "resumen": "Reglamento clave para inversión en energías renovables se aprobará en el primer trimestre del 2027, según el Minem.",
@@ -2168,6 +2228,19 @@
    "fecha": "2026-12-12T16:15:19Z",
    "temas": [
     "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "1833dd17273b",
+   "titulo": "Crédito de consumo creció 13,8% interanual en octubre y aceleró su avance",
+   "resumen": "El crédito de consumo creció 13,8% interanual en octubre, según el BCRP. Conoce cómo evolucionaron los préstamos vehiculares y las tarjetas de crédito.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/economia/credito-de-consumo-crecio-138-interanual-en-octubre-y-acelero-su-avance-noticia/",
+   "fecha": "2026-12-12T16:13:06Z",
+   "temas": [
+    "otros"
    ],
    "lugares": []
   },
