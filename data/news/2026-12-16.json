@@ -2,6 +2,621 @@
  "fecha": "2026-12-16",
  "noticias": [
   {
+   "id": "a246b78eb61c",
+   "titulo": "Intervienen a adolescente de 17 años con requisitoria vigente en Ciudad Nueva",
+   "resumen": "Un adolescente de 17 años fue intervenido por efectivos policiales en la intersección de la avenida Emancipación con la calle Ananea, en el distrito de Ciudad Nueva, luego de comprobarse que registraba una requisitoria vigente. Según la información policial, al consultar sus datos en el sistema…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/290892/intervienen-a-adolescente-de-17-anos-con-requisitoria-vigente-en-ciudad-nueva/",
+   "fecha": "2026-12-17T04:53:30Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ciudad Nueva",
+     "ubigeo": "230104",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.23814,
+     "lat": -17.98192,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a4f460d45f32",
+   "titulo": "Red de Salud Leoncio Prado refuerza prevención del dengue con feria informativa",
+   "resumen": "La Red de Salud Leoncio Prado desarrolló por segundo día una feria informativa contra el dengue con dinámicas como la ruleta educativa. La provincia es la más afectada de Huánuco, con 1 321 casos según la Diresa.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/feria-preventiva-dengue-leoncio-prado",
+   "fecha": "2026-12-17T04:30:11Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "6e664ae2ac01",
+   "titulo": "Motociclista herido en accidente en la carretera Costanera dio positivo en examen de alcoholemia",
+   "resumen": "Un motociclista de 29 años quedó detenido luego de protagonizar un accidente de tránsito con un minibús en el kilómetro uno de la carretera Costanera, cerca del Consorcio Vial Sama, en Tacna. El conductor de la motocicleta, identificado como Cristian Quispe Galarza, resultó herido tras el impacto…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/290886/motociclista-herido-en-accidente-en-la-carretera-costanera-dio-positivo-en-examen-de-alcoholemia/",
+   "fecha": "2026-12-17T04:20:16Z",
+   "temas": [
+    "infraestructura",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "0bfd657f6324",
+   "titulo": "Puno: Cobradora de vehículo de servicio urbano falleció tras choque con volquete en Juliaca",
+   "resumen": "La noche de este miércoles se registró un accidente de tránsito en la salida a Lampa, en la ciudad de Juliaca, donde un volquete impactó contra una combi de transporte urbano de la línea 35, empresa «Correcaminos», de placa Z6R-956.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/puno/puno-cobradora-de-vehiculo-de-servicio-urbano-fallecio-tras-choque-con-volquete-en-juliaca-noticia/",
+   "fecha": "2026-12-17T04:08:18Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Lampa",
+     "ubigeo": "210700",
+     "precision": "provincia",
+     "provincia": "Lampa",
+     "departamento": "Puno",
+     "lon": -70.36782,
+     "lat": -15.36469,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "1b2819e3821a",
+   "titulo": "Poder Judicial rechaza pedido de Rafael López Aliaga para volver a la Alcaldía de Lima",
+   "resumen": "Rafael López Aliaga no podrá asumir nuevamente la Alcaldía de Lima mediante la medida cautelar que presentó ante el Poder Judicial.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/politica/poder-judicial-rechaza-pedido-de-rafael-lopez-aliaga-para-volver-a-la-alcaldia-de-lima-noticia/",
+   "fecha": "2026-12-17T04:00:13Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ],
+   "grupo": "a3e24289f323"
+  },
+  {
+   "id": "867ce08dc3ff",
+   "titulo": "PJ rechazó medida cautelar de Rafael López Aliaga para asumir alcaldía de Lima",
+   "resumen": "La pretensión de Rafael López Aliaga de volver a ponerse al frente de la Municipalidad Metropolitana de Lima sufrió un nuevo revés. Y es que, este miércoles 16 de diciembre, el Noveno Juzgado Constitucional declaró improcedente la medida cautelar que presentó el excandidato de Renovación Popular…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/16/pj-rechazo-medida-cautelar-de-rafael-lopez-aliaga-para-asumir-alcaldia-de-lima/",
+   "fecha": "2026-12-17T03:59:41Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ],
+   "grupo": "a3e24289f323"
+  },
+  {
+   "id": "0c16fa12b0c2",
+   "titulo": "Huancavelica: vecina de Ascensión que perdió casa por huaico pide ayuda",
+   "resumen": "Rotafono de RPP | Karina Paucar solicita el apoyo de las Fuerzas Armadas para rescatar a las personas que se encuentran atrapadas en sus casas rústicas destruidas.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/rotafono/emergencias/huancavelica-vecina-de-ascension-que-perdio-casa-por-huaico-pide-ayuda-noticia-1723142",
+   "fecha": "2026-12-17T03:57:10Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ascensión",
+     "ubigeo": "090118",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97692,
+     "lat": -12.78526,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Páucar",
+     "ubigeo": "190204",
+     "precision": "distrito",
+     "provincia": "Daniel Alcides Carrión",
+     "departamento": "Pasco",
+     "lon": -76.44344,
+     "lat": -10.37111,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "25115982ce6f",
+   "titulo": "Comerciantes de la avenida Bolognesi denuncian deterioro de la alameda por instalación recurrente de ferias",
+   "resumen": "La instalación recurrente de ferias comerciales en la avenida Bolognesi de Tacna viene generando preocupación entre los comerciantes formales, quienes denuncian daños en las veredas, losetas y áreas verdes de esta emblemática alameda. Reyna Arana Medina, presidenta de los centros comerciales de la…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/290883/comerciantes-de-la-avenida-bolognesi-denuncian-deterioro-de-la-alameda-por-instalacion-recurrente-de-ferias/",
+   "fecha": "2026-12-17T03:45:52Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "5b6d300bcb07",
+   "titulo": "SUTEP Tacna cuestiona cambios en el año escolar 2027 y pide planificación y capacitación",
+   "resumen": "La secretaria regional del SUTEP en Tacna, Rossana Reynoso, expresó sus observaciones a los cambios anunciados por el Gobierno para el año escolar 2027, entre ellos el inicio de clases el 8 de marzo, la ampliación de semanas lectivas, la incorporación de contenidos de educación cívica y el retorno…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/290881/sutep-tacna-cuestiona-cambios-en-el-ano-escolar-2027-y-pide-planificacion-y-capacitacion/",
+   "fecha": "2026-12-17T03:27:59Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "42803b43b3fc",
+   "titulo": "Denuncian penalmente a alcalde de Ciudad Nueva y siete regidores por presunta omisión de funciones",
+   "resumen": "El ciudadano Eloy Mamani Ccalli presentó una denuncia penal ante el Ministerio Público contra el alcalde de Ciudad Nueva, Walter Cardoza Chura, y los siete regidores del concejo municipal, por la presunta comisión de los delitos de omisión, rehusamiento o demora de actos funcionales. En entrevista…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/290878/denuncian-penalmente-a-alcalde-de-ciudad-nueva-y-siete-regidores-por-presunta-omision-de-funciones/",
+   "fecha": "2026-12-17T03:19:00Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ciudad Nueva",
+     "ubigeo": "230104",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.23814,
+     "lat": -17.98192,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "6787da7c6e83",
+   "titulo": "Machu Picchu: Dirección Desconcentrada de Cultura (DDC) de Cusco validará compras de boletos y reembolsará pagos duplicados",
+   "resumen": "La Dirección Desconcentrada de Cultura de Cusco revisará operaciones de venta de entradas para Machu Picchu tras problemas técnicos en la plataforma TuBoleto. Se evaluarían reclamos por cobros duplicados.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/16/machu-picchu-direccion-desconcentrada-de-cultura-ddc-de-cusco-validara-compras-de-boletos-y-reembolsara-pagos-duplicados-253232",
+   "fecha": "2026-12-17T03:18:32Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Machupicchu",
+     "ubigeo": "081304",
+     "precision": "distrito",
+     "provincia": "Urubamba",
+     "departamento": "Cusco",
+     "lon": -72.52567,
+     "lat": -13.15421,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b4bd2164823a",
+   "titulo": "Poder Judicial no le da la razón a Rafael López Aliaga: rechaza medida cautelar para que asuma la alcaldía de Lima",
+   "resumen": "El pronunciamiento es preliminar y no resuelve la demanda de amparo, cuya audiencia está programada para abril de 2027, por lo que se mantiene vigente la proclamación de Jeanette Alonzo como alcaldesa de Lima.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/16/poder-judicial-no-le-da-la-razon-a-rafael-lopez-aliaga-rechaza-medida-cautelar-para-que-asuma-la-alcaldia-de-lima-hnews-367904",
+   "fecha": "2026-12-17T03:17:10Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ],
+   "grupo": "a3e24289f323"
+  },
+  {
+   "id": "6fcae7efa3f9",
+   "titulo": "Conductor de la empresa de transportes Nuevo Perú muere tras ser atacado por un falso pasajero en Pachacamac",
+   "resumen": "El asesino le disparó a la víctima para luego huir con un cómplice a bordo de una moto. La Policía informó que pese al plan cerco no se pudo atrapar a los responsables.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/policiales/conductor-de-la-empresa-de-transportes-nuevo-peru-muere-tras-ser-atacado-de-varios-disparos-por-un-falso-pasajero-noticia-1723138",
+   "fecha": "2026-12-17T02:58:32Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pachacámac",
+     "ubigeo": "150123",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.86668,
+     "lat": -12.18736,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e1d262cfc556",
+   "titulo": "Senamhi emite alerta roja por lluvias extremas en el norte: Piura la más afectada el jueves",
+   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió un aviso de nivel rojo por lluvias de moderada a extrema intensidad en la costa y sierra norte y centro del Perú.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/senamhi-emite-alerta-roja-por-lluvias-extremas-en-el-norte-piura-la-mas-afectada-el-jueves-noticia/",
+   "fecha": "2026-12-17T02:23:43Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "05ec91e187aa",
+   "titulo": "Lambayeque: Hospital de Tumán colapsa por pacientes con dengue (VIDEO)",
+   "resumen": "Familiares de pacientes con dengue reportaron el colapso del Hospital de Tumán, establecimiento de EsSalud ubicado en la región Lambayeque, donde personas con cuadros graves permanecen en el suelo y en sillas ante la falta de espacio para atenderlas.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-hospital-de-tuman-colapsa-por-pacientes-con-dengue-video-noticia/",
+   "fecha": "2026-12-17T02:19:42Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tumán",
+     "ubigeo": "140120",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.70124,
+     "lat": -6.75099,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "509ffefba338",
+   "titulo": "Huancavelica: Huaico aplasta casas dejando heridos y al menos seis fallecidos (VIDEO)",
+   "resumen": "Un desprendimiento del cerro Apsrinaky, en el sector Quinta Boliviana, distrito de Ascensión, habría afectado a más de 20 viviendas dejando una decena de heridos",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huancavelica/huancavelica-deslizamiento-de-cerro-sobre-casas-deja-decenas-de-heridos-y-presumen-un-fallecido-noticia/",
+   "fecha": "2026-12-17T02:18:38Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ascensión",
+     "ubigeo": "090118",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97692,
+     "lat": -12.78526,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "8875488077fa",
+   "titulo": "Ica registra temperaturas de hasta 38 grados y supera récords históricos en la región",
+   "resumen": "Según Senamhi, el incremento del calor también se presenta durante las noches, con temperaturas superiores a los 22 grados.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/ica/ica-registra-temperaturas-de-hasta-38-grados-y-supera-records-historicos-en-la-region-noticia-1723137",
+   "fecha": "2026-12-17T02:12:49Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1657365e1883",
+   "titulo": "Al menos cinco muertos tras un deslizamiento que arrasó viviendas en el distrito de Ascensión en Huancavelica",
+   "resumen": "Según el reporte preliminar del COER Huancavelica, el deslizamiento ocurrió a las 18:30 horas en el distrito de Ascensión, sepultó cinco viviendas y dejó 10 heridos.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/huancavelica/huancavelica-huaico-arrasa-viviendas-en-el-distrito-de-ascension-y-deja-al-menos-seis-fallecidos-noticia-1723136",
+   "fecha": "2026-12-17T01:52:21Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ascensión",
+     "ubigeo": "090118",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97692,
+     "lat": -12.78526,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "6015d1d80ce1",
+   "titulo": "Arequipa: Más de 40 menores de club de básquet quedan varados tras cancelación de vuelo",
+   "resumen": "Un total de 40 niños y adolescentes de un club de básquet de Lima permanecen varados en Arequipa, luego de que la aerolínea en la que viajarían cancelara su vuelo de retorno a la capital.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-mas-de-40-menores-de-club-de-basquet-quedan-varados-tras-cancelacion-de-vuelo-noticia/",
+   "fecha": "2026-12-17T01:39:31Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d67b979d46b3",
+   "titulo": "Áncash: alcalde electo de Comandante Noel es detenido en aparente estado de ebriedad tras accidente de tránsito",
+   "resumen": "Luis Enrique Huerta Elías fue intervenido tras un choque por alcance con una mototaxi conducida por un adolescente de 17 años. Ambos conductores presentaban signos de ebriedad, según la Policía.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/ancash/ancash-detienen-a-alcalde-electo-de-comandante-noel-por-choque-en-estado-de-ebriedad-noticia-1723135",
+   "fecha": "2026-12-17T01:38:25Z",
+   "temas": [
+    "transporte",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Comandante Noel",
+     "ubigeo": "020803",
+     "precision": "distrito",
+     "provincia": "Casma",
+     "departamento": "Áncash",
+     "lon": -78.38458,
+     "lat": -9.46237,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Áncash",
+     "ubigeo": "020000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "998ed50af921",
    "titulo": "MTC: Bono extraordinario beneficiará a más de 161,000 conductores de vehículos menores",
    "resumen": "El ministro de Transportes y Comunicaciones, Angello Tangherlini, se reunió con representantes de gremios de mototaxistas de Loreto para informar sobre las medidas que impulsa el Gobierno en beneficio de los conductores de vehículos menores, entre ellas la bonificación económica extraordinaria.",
@@ -25,6 +640,32 @@
      "principal": true
     }
    ]
+  },
+  {
+   "id": "b9f0ba8d6741",
+   "titulo": "PJ rechaza pedido de López Aliaga para volver a la Alcaldía de Lima",
+   "resumen": "El Noveno Juzgado Constitucional declaró improcedente la medida cautelar presentada por Rafael López Aliaga y mantiene la proclamación de Jeanette Alonzo como alcaldesa de Lima.",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/renovacion-popular-solicita-ampliar-legislatura-hasta-31-enero-n496917",
+   "fecha": "2026-12-17T01:18:17Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ],
+   "grupo": "a3e24289f323"
   },
   {
    "id": "f8ac6056c5c4",
@@ -471,6 +1112,31 @@
      "lat": -8.43335,
      "confianza": 0.9,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0e969f0006a7",
+   "titulo": "Maestros cesantes y jubilados de Ilo convocan a asamblea por pensiones dignas y deuda social",
+   "resumen": "Los integrantes de la junta directiva del Comité de Maestros Cesantes y Jubilados de la provincia de Ilo (COMASEJU) sostuvieron una reunión con el senador Víctor Cutipa para abordar dos demandas pendientes del magisterio nacional: la reglamentación de la Ley de Pensiones Dignas y el pago de la…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/maestros-cesantes-y-jubilados-de-ilo-convocan-a-asamblea-por-pensiones-dignas-y-deuda-social/",
+   "fecha": "2026-12-17T00:27:16Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.85,
+     "principal": true
     }
    ]
   },
@@ -1504,6 +2170,42 @@
    ]
   },
   {
+   "id": "61efd3e8f8b4",
+   "titulo": "Piden a la población cuidar adornos navideños y áreas verdes en el centro de Juliaca",
+   "resumen": "Área de Ornato de la Municipalidad de San Román exhorta a la población de Juliaca a cuidar los adornos e iluminaciones navideñas, así como las áreas verdes, para evitar daños al patrimonio público Máximo López, trabajador del área de Ornato de la Municipalidad Provincial de San Román, hizo un…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/piden-a-la-poblacion-cuidar-adornos-navidenos-y-areas-verdes-en-el-centro-de-juliaca/",
+   "fecha": "2026-12-16T22:47:07Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "San Román",
+     "ubigeo": "211100",
+     "precision": "provincia",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "97565f8c8c8e",
    "titulo": "Dirigente del SUTEP Puno anuncia posible huelga nacional indefinida para el próximo 2027",
    "resumen": "SUTEP evaluará una huelga nacional indefinida el 27 y 28 de enero de 2027 en Lima, con participación de dirigentes regionales y representantes del magisterio",
@@ -1651,6 +2353,31 @@
    ]
   },
   {
+   "id": "68579b12539f",
+   "titulo": "Beneficencia de San Román dejará 25 albergados atendidos y obras con presupuesto garantizado al cierre de gestión",
+   "resumen": "Beneficencia de San Román dejará 25 personas albergadas con atención integral, obras con 60 % de avance y presupuesto garantizado para dos meses de planillas, alimentación y mantenimiento de los cementerios Juana Pilco Escobedo, gerente de la Sociedad de Beneficencia de San Román, informó que…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/beneficencia-de-san-roman-dejara-25-albergados-atendidos-y-obras-con-presupuesto-garantizado-al-cierre-de-gestion/",
+   "fecha": "2026-12-16T22:40:52Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Román",
+     "ubigeo": "211100",
+     "precision": "provincia",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "fe6555ec43a0",
    "titulo": "Balean a chofer de bus de ‘Los Chinos’ en Villa El Salvador: empresa vuelve a ser blanco de la violencia",
    "resumen": "La empresa, conocida como 'Los Chinos' o 'La C', opera la ruta 1242 y forma parte del sistema de transporte de Lima Metropolitana. La situación de riesgo para los conductores sigue intensificándose.",
@@ -1688,6 +2415,56 @@
    ]
   },
   {
+   "id": "fde897bb8c9d",
+   "titulo": "Juliaca: padre de joven fallecido en discoteca Imperium exige justicia y denuncia presuntas irregularidades en la investigación a casi cuatro años del caso",
+   "resumen": "A casi cuatro años del fallecimiento de su hijo en la discoteca Imperium de Juliaca, Adrián Sucapuca cuestiona las actuaciones fiscales, denuncia presuntas irregularidades en la investigación y exige sanciones para todos los responsables, así como el cierre definitivo del establecimiento A casi…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/juliaca-padre-de-joven-fallecido-en-discoteca-imperium-exige-justicia-y-denuncia-presuntas-irregularidades-en-la-investigacion-a-casi-cuatro-anos-del-caso/",
+   "fecha": "2026-12-16T22:36:30Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "294e82e17076",
+   "titulo": "Liga Distrital de Fútbol de Puno culminará campeonato de segunda división este 19 y 20 de diciembre",
+   "resumen": "La Segunda División de la Liga Distrital de Fútbol de Puno definirá este 19 y 20 de diciembre a los equipos que ascenderán a primera división para 2027, mientras solicitan mejorar el grass sintético del estadio Carolino La Liga Distrital de Fútbol de Puno se encuentra en la recta final del…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/liga-distrital-de-futbol-de-puno-culminara-campeonato-de-segunda-division-este-19-y-20-de-diciembre/",
+   "fecha": "2026-12-16T22:30:35Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "92b88bb8fbb3",
    "titulo": "Presidente de la República de Corea se reúne con Keiko Fujimori este jueves en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
    "resumen": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su visita oficial al Perú.",
@@ -1710,6 +2487,43 @@
      "lat": -9.7381,
      "confianza": 0.9,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ce5367905763",
+   "titulo": "Adulta mayor denuncia falta de atención en el Hospital Regional Manuel Núñez Butrón de Puno",
+   "resumen": "Vecina del barrio 28 de Julio de Puno denuncia demora en una intervención quirúrgica ocular en el hospital Manuel Núñez Butrón y pide agilizar su atención ante el deterioro progresivo de su visión Marcelina Condori Peralta, vecina del barrio 28 de Julio de Puno, denunció dificultades para acceder…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/adulta-mayor-denuncia-falta-de-atencion-en-el-hospital-regional-manuel-nunez-butron-de-puno/",
+   "fecha": "2026-12-16T22:27:29Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "28 De Julio",
+     "ubigeo": "150605",
+     "ccpp": "1506050015",
+     "precision": "centro_poblado",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -77.25126,
+     "lat": -11.54145,
+     "confianza": 0.7,
+     "principal": false
     }
    ]
   },
@@ -1821,6 +2635,53 @@
      "lat": -13.16032,
      "confianza": 0.9,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7abd610629d3",
+   "titulo": "Municipios Escolares de Puno, Juliaca e Ilave participarán en el primer certamen de excelencia estudiantil",
+   "resumen": "Estudiantes de Puno, Juliaca e Ilave participarán en el primer Certamen de Excelencia Estudiantil, que busca fortalecer el liderazgo escolar, evaluar las gestiones 2026 y promover la continuidad de los municipios escolares Con el propósito de fortalecer el liderazgo y la gestión estudiantil, este…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/municipios-escolares-de-puno-juliaca-e-ilave-participaran-en-el-primer-certamen-de-excelencia-estudiantil/",
+   "fecha": "2026-12-16T22:17:58Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Ilave",
+     "ubigeo": "210501",
+     "precision": "distrito",
+     "provincia": "El Collao",
+     "departamento": "Puno",
+     "lon": -69.63819,
+     "lat": -16.08704,
+     "confianza": 0.9,
+     "principal": false
     }
    ]
   },
@@ -1966,6 +2827,31 @@
    ]
   },
   {
+   "id": "dc2067c8fb6e",
+   "titulo": "Tras permanecer con recurrentes fallas técnicas y operativas, crematorio del cementerio Collana de Juliaca vuelve a funcionar",
+   "resumen": "Crematorio del cementerio Collana de Juliaca reanuda sus operaciones tras la modernización de sus equipos y ofrece el servicio a 2 mil 500 soles, con atención de lunes a domingo Después de permanecer con consecutivas fallas técnicas y operativas, el crematorio del cementerio Collana de Juliaca…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/tras-permanecer-con-recurrentes-fallas-tecnicas-y-operativas-crematorio-del-cementerio-collana-de-juliaca-vuelve-a-funcionar/",
+   "fecha": "2026-12-16T22:11:09Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "53709555d4ab",
    "titulo": "Vecinos de la asociación de vivienda Chejoña Zona A de Puno protestan en el Gobierno Regional y exigen titulación de sus terrenos",
    "resumen": "Vecinos de Chejoña Zona A protestan en Puno y exigen titular sus terrenos, trámite pendiente desde 2023 que afecta a numerosas familias y adultos mayores",
@@ -2013,6 +2899,31 @@
      "departamento": "Lima",
      "lon": -76.69709,
      "lat": -11.93583,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1e2da438860e",
+   "titulo": "Mujer resulta herida tras ser atropellada por camioneta en Ilo",
+   "resumen": "Una mujer resultó herida tras ser atropellada por un automóvil en la intersección de la calle Juan Gasco con la avenida Mariano Lino Urquieta, a un costado de la jefatura de la Policía Nacional del Perú (PNP), en Ilo. El vehículo involucrado es de placa Z7O-457, marca Toyota, color rojo metálico…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/mujer-resulta-herida-tras-ser-atropellada-por-camioneta-en-ilo/",
+   "fecha": "2026-12-16T21:59:33Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180301",
+     "precision": "distrito",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
      "confianza": 0.7,
      "principal": true
     }
@@ -2804,6 +3715,31 @@
      "lat": -8.10012,
      "confianza": 0.7,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "f486e3aa162e",
+   "titulo": "Dos comerciantes detenidas por presunta venta de productos falsificados",
+   "resumen": "Dos comerciantes fueron detenidas durante un operativo policial y fiscal realizado este miércoles en el sector Nuevo Ilo de la Pampa Inalámbrica, en Ilo, por la presunta comisión del delito contra los derechos intelectuales, en la modalidad de fabricación o uso no autorizado de patente. La primera…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/dos-comerciantes-detenidas-por-presunta-venta-de-productos-falsificados/",
+   "fecha": "2026-12-16T20:42:02Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180301",
+     "precision": "distrito",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.7,
+     "principal": true
     }
    ]
   },
