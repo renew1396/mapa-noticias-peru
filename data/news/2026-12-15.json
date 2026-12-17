@@ -4432,6 +4432,31 @@
    ]
   },
   {
+   "id": "fc2bb1df21cc",
+   "titulo": "Clima en Ayacucho: probabilidad de lluvia y temperaturas de mañana",
+   "resumen": "Ayacucho cuenta con diferentes atractivos turísticos y conocer el clima puede ayudarte a evitar inconvenientes en tu visita",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/15/clima-en-ayacucho-probabilidad-de-lluvia-y-temperaturas-de-manana/",
+   "fecha": "2026-12-15T20:16:02Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050101",
+     "precision": "distrito",
+     "provincia": "Huamanga",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "4b939e2d645d",
    "titulo": "La Victoria: adulta mayor pasará por exámenes prequirúrgicos para que la operen de la cadera en el Hospital Guillermo Almenara",
    "resumen": "Rotafono de RPP | Después de la difusión de su pedido de ayuda, las autoridades de EsSalud garantizaron que se concretará la cirugía de Carmen Rosa Pacheco, quien fue atendida hoy en el área de Cardiología.",
@@ -8521,6 +8546,32 @@
      "principal": false
     }
    ]
+  },
+  {
+   "id": "a744e3674313",
+   "titulo": "EsSalud: envían 20 profesionales de salud a La Libertad para reforzar atención ante el avance del dengue",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/essalud-envian-cerca-de-20-profesionales-de-salud-a-la-libertad-para-reforzar-atencion-ante-el-avance-del-dengu-noticia/",
+   "fecha": "2026-12-15T13:10:00Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
   },
   {
    "id": "b049d0329a8f",
