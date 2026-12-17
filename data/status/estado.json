@@ -1,18 +1,18 @@
 {
- "ultima_ejecucion": "2026-12-17T15:55:08Z",
- "ultima_noticia_nueva": "2026-12-17T15:55:08Z",
- "nuevas": 320,
- "ubicadas": 197,
- "pendientes": 123,
+ "ultima_ejecucion": "2026-12-17T20:40:05Z",
+ "ultima_noticia_nueva": "2026-12-17T20:40:05Z",
+ "nuevas": 190,
+ "ubicadas": 103,
+ "pendientes": 87,
  "medios": {
   "rpp": {
    "nombre": "RPP",
    "ok": true,
    "error": null,
    "items_en_feed": 60,
-   "nuevas": 25,
-   "ubicadas": 15,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 23,
+   "ubicadas": 10,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "elcomercio": {
@@ -20,29 +20,29 @@
    "ok": true,
    "error": null,
    "items_en_feed": 100,
-   "nuevas": 24,
-   "ubicadas": 8,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 13,
+   "ubicadas": 6,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "larepublica-sociedad": {
    "nombre": "La República",
    "ok": true,
    "error": null,
-   "items_en_feed": 76,
-   "nuevas": 12,
-   "ubicadas": 10,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "items_en_feed": 73,
+   "nuevas": 9,
+   "ubicadas": 6,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "larepublica-politica": {
    "nombre": "La República",
    "ok": true,
    "error": null,
-   "items_en_feed": 38,
-   "nuevas": 3,
-   "ubicadas": 1,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "items_en_feed": 39,
+   "nuevas": 7,
+   "ubicadas": 5,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "correo": {
@@ -50,9 +50,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 100,
-   "nuevas": 45,
-   "ubicadas": 37,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 35,
+   "ubicadas": 25,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "gestion": {
@@ -60,9 +60,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 100,
-   "nuevas": 17,
-   "ubicadas": 7,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 8,
+   "ubicadas": 1,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "infobae": {
@@ -70,29 +70,29 @@
    "ok": true,
    "error": null,
    "items_en_feed": 100,
-   "nuevas": 71,
-   "ubicadas": 35,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 23,
+   "ubicadas": 10,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "andina": {
    "nombre": "Andina",
-   "ok": true,
-   "error": null,
-   "items_en_feed": 20,
-   "nuevas": 20,
-   "ubicadas": 11,
+   "ok": false,
+   "error": "sin respuesta: ConnectionError",
+   "items_en_feed": 0,
+   "nuevas": 0,
+   "ubicadas": 0,
    "ultimo_ok": "2026-12-17T15:55:08Z",
-   "fallos_seguidos": 0
+   "fallos_seguidos": 1
   },
   "canaln": {
    "nombre": "Canal N",
    "ok": true,
    "error": null,
    "items_en_feed": 33,
-   "nuevas": 8,
-   "ubicadas": 5,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 4,
+   "ubicadas": 2,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "rcr": {
@@ -100,9 +100,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 10,
-   "nuevas": 2,
-   "ubicadas": 1,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 10,
+   "ubicadas": 4,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "elbuho": {
@@ -110,9 +110,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 20,
-   "nuevas": 9,
-   "ubicadas": 6,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 8,
+   "ubicadas": 5,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "elpueblo": {
@@ -120,9 +120,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 10,
-   "nuevas": 3,
-   "ubicadas": 3,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 0,
+   "ubicadas": 0,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "losandes": {
@@ -130,9 +130,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 10,
-   "nuevas": 0,
-   "ubicadas": 0,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 3,
+   "ubicadas": 2,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "pachamama": {
@@ -140,29 +140,29 @@
    "ok": true,
    "error": null,
    "items_en_feed": 16,
-   "nuevas": 1,
-   "ubicadas": 1,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 6,
+   "ubicadas": 5,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "ondaazul": {
    "nombre": "Radio Onda Azul",
-   "ok": true,
-   "error": null,
-   "items_en_feed": 10,
-   "nuevas": 10,
-   "ubicadas": 10,
+   "ok": false,
+   "error": "sin respuesta: ReadTimeout",
+   "items_en_feed": 0,
+   "nuevas": 0,
+   "ubicadas": 0,
    "ultimo_ok": "2026-12-17T15:55:08Z",
-   "fallos_seguidos": 0
+   "fallos_seguidos": 1
   },
   "radiouno": {
    "nombre": "Radio Uno",
    "ok": true,
    "error": null,
    "items_en_feed": 20,
-   "nuevas": 4,
-   "ubicadas": 4,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 6,
+   "ubicadas": 6,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "prensaregional": {
@@ -170,29 +170,29 @@
    "ok": true,
    "error": null,
    "items_en_feed": 50,
-   "nuevas": 11,
-   "ubicadas": 9,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 0,
+   "ubicadas": 0,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "sinfronteras": {
    "nombre": "Diario Sin Fronteras",
-   "ok": true,
-   "error": null,
-   "items_en_feed": 10,
-   "nuevas": 2,
-   "ubicadas": 1,
+   "ok": false,
+   "error": "sin respuesta: ConnectionError",
+   "items_en_feed": 0,
+   "nuevas": 0,
+   "ubicadas": 0,
    "ultimo_ok": "2026-12-17T15:55:08Z",
-   "fallos_seguidos": 0
+   "fallos_seguidos": 1
   },
   "jornada": {
    "nombre": "Diario Jornada",
    "ok": true,
    "error": null,
    "items_en_feed": 10,
-   "nuevas": 1,
-   "ubicadas": 1,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 7,
+   "ubicadas": 7,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "ahora": {
@@ -200,9 +200,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 50,
-   "nuevas": 34,
-   "ubicadas": 26,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 3,
+   "ubicadas": 0,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "eltiempo": {
@@ -210,9 +210,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 10,
-   "nuevas": 1,
-   "ubicadas": 1,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 3,
+   "ubicadas": 3,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "cutivalu": {
@@ -221,8 +221,8 @@
    "error": null,
    "items_en_feed": 1,
    "nuevas": 1,
-   "ubicadas": 1,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "ubicadas": 0,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "maranon": {
@@ -232,7 +232,7 @@
    "items_en_feed": 10,
    "nuevas": 0,
    "ubicadas": 0,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "chimbote": {
@@ -240,9 +240,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 10,
-   "nuevas": 1,
-   "ubicadas": 1,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 0,
+   "ubicadas": 0,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "satelite": {
@@ -250,9 +250,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 10,
-   "nuevas": 1,
+   "nuevas": 0,
    "ubicadas": 0,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "proycontra": {
@@ -260,9 +260,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 50,
-   "nuevas": 2,
-   "ubicadas": 1,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 5,
+   "ubicadas": 3,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "laregion": {
@@ -272,7 +272,7 @@
    "items_en_feed": 5,
    "nuevas": 0,
    "ubicadas": 0,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "ser": {
@@ -282,27 +282,27 @@
    "items_en_feed": 10,
    "nuevas": 0,
    "ubicadas": 0,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "actualidadambiental": {
    "nombre": "Actualidad Ambiental",
-   "ok": true,
-   "error": null,
-   "items_en_feed": 12,
+   "ok": false,
+   "error": "sin respuesta: ConnectionError",
+   "items_en_feed": 0,
    "nuevas": 0,
    "ubicadas": 0,
    "ultimo_ok": "2026-12-17T15:55:08Z",
-   "fallos_seguidos": 0
+   "fallos_seguidos": 1
   },
   "mongabay": {
    "nombre": "Mongabay Latam",
    "ok": true,
    "error": null,
    "items_en_feed": 30,
-   "nuevas": 2,
-   "ubicadas": 1,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 4,
+   "ubicadas": 0,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "rumbominero": {
@@ -310,9 +310,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 10,
-   "nuevas": 10,
+   "nuevas": 2,
    "ubicadas": 1,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "cooperaccion": {
@@ -320,9 +320,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 12,
-   "nuevas": 0,
+   "nuevas": 6,
    "ubicadas": 0,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   },
   "dar": {
@@ -330,9 +330,9 @@
    "ok": true,
    "error": null,
    "items_en_feed": 10,
-   "nuevas": 0,
-   "ubicadas": 0,
-   "ultimo_ok": "2026-12-17T15:55:08Z",
+   "nuevas": 4,
+   "ubicadas": 2,
+   "ultimo_ok": "2026-12-17T20:40:05Z",
    "fallos_seguidos": 0
   }
  }
