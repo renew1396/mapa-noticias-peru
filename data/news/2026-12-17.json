@@ -1577,6 +1577,43 @@
    ]
   },
   {
+   "id": "4476116acbbe",
+   "titulo": "Puno: Más de 1,500 productores reciben apoyo ante heladas y El Niño",
+   "resumen": "Más de 1,500 productores agropecuarios del distrito de Mañazo, en Puno, recibieron insumos del Ministerio de Desarrollo Agrario y Riego (Midagri), a través de Agro Rural, como parte de las acciones frente al fenómeno El Niño y las bajas temperaturas. La entrega incluyó 1,200 kits de alimento para…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/17/puno-mas-de-1500-productores-reciben-apoyo-ante-heladas-y-el-nino/",
+   "fecha": "2026-12-18T00:57:17Z",
+   "temas": [
+    "desastres",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mañazo",
+     "ubigeo": "210109",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.34323,
+     "lat": -15.8012,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "24d1dcfb2b01",
    "titulo": "Cámaras de comercio del norte y colegio de contadores hacen llamado al gobierno",
    "resumen": "A través de un pronunciamiento público, las Cámaras de Comercio, entre ellas la de Piura, exigen al Gobierno declarar de inmediato el estado de emergencia por los daños causados por las intensas lluvias en Piura, Tumbes, Lambayeque, Cajarmarca, La Libertad y Áncash. Puedes Leer | Médicos de…",
@@ -3958,6 +3995,31 @@
      "lon": -77.03092,
      "lat": -12.04533,
      "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e4a2218a2ce3",
+   "titulo": "Conoce el pronóstico del clima de Tarapoto para Mañana",
+   "resumen": "Tarapoto es una de las ciudades más visitadas de Perú por sus múltiples atractivos turísticos naturales",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/17/conoce-el-pronostico-del-clima-de-tarapoto-para-manana/",
+   "fecha": "2026-12-17T22:16:27Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tarapoto",
+     "ubigeo": "220901",
+     "precision": "distrito",
+     "provincia": "San Martín",
+     "departamento": "San Martín",
+     "lon": -76.3602,
+     "lat": -6.48943,
+     "confianza": 0.85,
      "principal": true
     }
    ]

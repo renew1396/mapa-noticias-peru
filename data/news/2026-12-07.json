@@ -3223,6 +3223,78 @@
    ]
   },
   {
+   "id": "cb7ae42743b1",
+   "titulo": "ACR Amaru: inauguran sendero ecoturístico en bosque que alberga más de 200 especies de orquídeas",
+   "resumen": "Foto: Fovida Las comunidades campesinas de Chihuana y Huachocolpa, en la provincia de Tayacaja (Huancavelica), apuestan por el turismo comunitario como una alternativa económica compatible con la conservación de sus bosques. Como parte de esta iniciativa, inauguraron el sendero interpretativo…",
+   "medio": "Actualidad Ambiental",
+   "medio_id": "actualidadambiental",
+   "url": "https://www.actualidadambiental.pe/acr-amaru-inauguran-sendero-ecoturistico-en-bosque-que-alberga-mas-de-200-especies-de-orquideas/",
+   "fecha": "2026-12-07T22:13:59Z",
+   "temas": [
+    "infraestructura",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Amaru",
+     "ubigeo": "090705",
+     "ccpp": "0907050116",
+     "precision": "centro_poblado",
+     "provincia": "Tayacaja",
+     "departamento": "Huancavelica",
+     "lon": -74.64997,
+     "lat": -12.4561,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Chihuana",
+     "ubigeo": "090707",
+     "ccpp": "0907070017",
+     "precision": "centro_poblado",
+     "provincia": "Tayacaja",
+     "departamento": "Huancavelica",
+     "lon": -74.55535,
+     "lat": -12.09863,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Huachocolpa",
+     "ubigeo": "090707",
+     "precision": "distrito",
+     "provincia": "Tayacaja",
+     "departamento": "Huancavelica",
+     "lon": -74.59471,
+     "lat": -12.04844,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Tayacaja",
+     "ubigeo": "090700",
+     "precision": "provincia",
+     "provincia": "Tayacaja",
+     "departamento": "Huancavelica",
+     "lon": -74.86823,
+     "lat": -12.39906,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "b60abf5b012f",
    "titulo": "COER prepara a autoridades electas para el fenómeno El Niño",
    "resumen": "Ante los posibles efectos del Fenómeno El Niño y las emergencias que podrían registrarse durante el 2027, la Gerencia Regional de Gestión de Riesgos y Desastres del Gobierno Regional de Tacna, a través del Centro de Operaciones de Emergencia Regional (COER), desarrolla un plan de capacitación…",
@@ -3390,6 +3462,42 @@
      "lat": -11.16152,
      "confianza": 0.6,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "15b8fd8eaac4",
+   "titulo": "Abanico del Pastaza: aprueban diagnóstico que permitirá avanzar hacia la elaboración de su plan de gestión",
+   "resumen": "Foto: Profonanpe El Complejo de Humedales del Abanico del Río Pastaza, ubicado en Loreto, es el sitio Ramsar (humedal de importancia internacional) más extenso de la Amazonía peruana (3.8 millones de hectáreas). Además, alberga 804 especies de plantas y más de 700 especies de animales, y posee una…",
+   "medio": "Actualidad Ambiental",
+   "medio_id": "actualidadambiental",
+   "url": "https://www.actualidadambiental.pe/abanico-del-pastaza-aprueban-diagnostico-que-permitira-avanzar-hacia-la-elaboracion-de-su-plan-de-gestion/",
+   "fecha": "2026-12-07T22:02:11Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pastaza",
+     "ubigeo": "160705",
+     "precision": "distrito",
+     "provincia": "Datem del Marañón",
+     "departamento": "Loreto",
+     "lon": -76.58753,
+     "lat": -4.65117,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.9,
+     "principal": false
     }
    ]
   },
