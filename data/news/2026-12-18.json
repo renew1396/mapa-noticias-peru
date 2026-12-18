@@ -1,0 +1,448 @@
+{
+ "fecha": "2026-12-18",
+ "noticias": [
+  {
+   "id": "73bd751d218e",
+   "titulo": "IGP registró un sismo de magnitud 4.1 en Chulucanas, Piura",
+   "resumen": "El país se ubica en el llamado Cinturón de Fuego del Pacífico, una zona en donde suceden el 80% de los temblores más fuertes del mundo",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/18/igp-registro-un-sismo-de-magnitud-41-en-chulucanas-piura/",
+   "fecha": "2026-12-18T06:16:06Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chulucanas",
+     "ubigeo": "200401",
+     "precision": "distrito",
+     "provincia": "Morropón",
+     "departamento": "Piura",
+     "lon": -80.16034,
+     "lat": -5.09719,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "695ab4e0000b",
+   "titulo": "Ucayali inicia proceso de masificación del gas natural con 830 km de redes",
+   "resumen": "El Ministerio de Energía y Minas inició el proceso de masificación del gas natural en Ucayali, con 830 kilómetros de redes y un City Gate para distribuir gas del Lote 31-C a Pucallpa, Aguaytía y Curimaná. El proyecto beneficiaría a más de 139,000 habitantes en una primera etapa.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/politica/ucayali-inicia-masificacion-gas-natural",
+   "fecha": "2026-12-18T06:10:06Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Aguaytia",
+     "ubigeo": "250301",
+     "ccpp": "2503010001",
+     "precision": "centro_poblado",
+     "provincia": "Padre Abad",
+     "departamento": "Ucayali",
+     "lon": -75.5076,
+     "lat": -9.03363,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Ucayali",
+     "ubigeo": "250000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ucayali",
+     "lon": -74.5434,
+     "lat": -8.36795,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Callería",
+     "ubigeo": "250101",
+     "precision": "distrito",
+     "provincia": "Coronel Portillo",
+     "departamento": "Ucayali",
+     "lon": -74.5434,
+     "lat": -8.36795,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Curimana",
+     "ubigeo": "250303",
+     "precision": "distrito",
+     "provincia": "Padre Abad",
+     "departamento": "Ucayali",
+     "lon": -75.14789,
+     "lat": -8.43335,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "bdbf7475c4b1",
+   "titulo": "Destruyen e incineran balsa con maquinaria usada para minería ilegal en el río Aguaytía",
+   "resumen": "Efectivos policiales y el Ministerio Público destruyeron e incineraron una balsa traca con motor y accesorios presuntamente destinados a la extracción ilegal de minerales en el río Aguaytía, distrito de Nueva Requena, Ucayali. La intervención se realizó durante un patrullaje fluvial en el sector…",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/destruyen-balsa-mineria-ilegal-rio-aguaytia-nueva-requena",
+   "fecha": "2026-12-18T06:10:05Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Aguaytia",
+     "ubigeo": "250301",
+     "ccpp": "2503010001",
+     "precision": "centro_poblado",
+     "provincia": "Padre Abad",
+     "departamento": "Ucayali",
+     "lon": -75.5076,
+     "lat": -9.03363,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Nueva Requena",
+     "ubigeo": "250106",
+     "precision": "distrito",
+     "provincia": "Coronel Portillo",
+     "departamento": "Ucayali",
+     "lon": -74.85146,
+     "lat": -8.32068,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Ucayali",
+     "ubigeo": "250000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ucayali",
+     "lon": -74.5434,
+     "lat": -8.36795,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "8f100a034079",
+   "titulo": "Caen 31 “prestacuentas” en Lima y Callao y podrían recibir penas de 8 a 15 años de prisión",
+   "resumen": "Son personas que facilitan sus cuentas bancarias, billeteras digitales o puntos de giro para recibir, mover o retirar dinero proveniente de extorsiones. Delincuentes reclutan a ciudadanos por redes sociales, conocidos o en la calle y les prometen una comisión o dinero fácil a cambio de recibir una…",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/18/caen-31-prestacuentas-en-lima-y-callao-y-podrian-recibir-penas-de-8-a-15-anos-de-prision-extorsion-hnews-1774818",
+   "fecha": "2026-12-18T05:57:04Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "442dd9435b58",
+   "titulo": "En conteo final para Gobernación Regional APP obtiene mayor votación con 50.437 % y Somos Perú con 49.563 %",
+   "resumen": "ONPE reporta al 100% actas contabilizadas y se acerca la última etapa del proceso electoral. En tanto, hoy el JEE de Maynas realizará la audiencia de proclamación de resultados de la Segunda Vuelta Regional en Loreto. Un total de 2,714 actas fueron contabilizadas por la ODPE Maynas (ONPE)…",
+   "medio": "Diario La Región",
+   "medio_id": "laregion",
+   "url": "https://diariolaregion.com/en-conteo-final-para-gobernacion-regional-app-obtiene-mayor-votacion-con-50-437-y-somos-peru-con-49-563/",
+   "fecha": "2026-12-18T05:48:58Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Maynas",
+     "ubigeo": "160100",
+     "precision": "provincia",
+     "provincia": "Maynas",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "84b967d89b5d",
+   "titulo": "En cinco distritos de Loreto volverán a las urnas el 4 de julio",
+   "resumen": "Elecciones municipales 2027: Las jurisdicciones donde se repetirán las elecciones son: Pebas, Yavarí, Parinari, Santa Cruz y Balsapuerto. El JNE dispuso que los actuales alcaldes y regidores de siete regiones del país permanezcan en sus cargos hasta que las nuevas autoridades asuman funciones. Los…",
+   "medio": "Diario La Región",
+   "medio_id": "laregion",
+   "url": "https://diariolaregion.com/en-cinco-distritos-de-loreto-volveran-a-las-urnas-el-4-de-julio/",
+   "fecha": "2026-12-18T05:48:54Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Santa Cruz",
+     "ubigeo": "160301",
+     "ccpp": "1603010024",
+     "precision": "centro_poblado",
+     "provincia": "Loreto",
+     "departamento": "Loreto",
+     "lon": -73.54581,
+     "lat": -4.48026,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Pebas",
+     "ubigeo": "160402",
+     "precision": "distrito",
+     "provincia": "Mariscal Ramón Castilla",
+     "departamento": "Loreto",
+     "lon": -71.86191,
+     "lat": -3.32034,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Yavarí",
+     "ubigeo": "160403",
+     "precision": "distrito",
+     "provincia": "Mariscal Ramón Castilla",
+     "departamento": "Loreto",
+     "lon": -70.04168,
+     "lat": -4.35365,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Parinari",
+     "ubigeo": "160302",
+     "precision": "distrito",
+     "provincia": "Loreto",
+     "departamento": "Loreto",
+     "lon": -74.46308,
+     "lat": -4.63157,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Balsapuerto",
+     "ubigeo": "160202",
+     "precision": "distrito",
+     "provincia": "Alto Amazonas",
+     "departamento": "Loreto",
+     "lon": -76.55964,
+     "lat": -5.83334,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "bdd2c23f1004",
+   "titulo": "Trabajadores y proveedores de constructora JVC protestan y exigen pago de deuda de medio millón de soles",
+   "resumen": "Afectados denuncian que llevan entre cuatro y seis meses esperando el cumplimiento de las obligaciones económicas derivadas de la construcción del colegio Agustín Rivas de Tamshiyacu. Un grupo de proveedores y cerca de 80 trabajadores protestaron en los exteriores de las oficinas de la empresa…",
+   "medio": "Diario La Región",
+   "medio_id": "laregion",
+   "url": "https://diariolaregion.com/trabajadores-y-proveedores-de-constructora-jvc-protestan-y-exigen-pago-de-deuda-de-medio-millon-de-soles/",
+   "fecha": "2026-12-18T05:48:32Z",
+   "temas": [
+    "educacion",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tamshiyacu",
+     "ubigeo": "160103",
+     "ccpp": "1601030001",
+     "precision": "centro_poblado",
+     "provincia": "Maynas",
+     "departamento": "Loreto",
+     "lon": -73.157,
+     "lat": -4.00174,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "d711eeba236d",
+   "titulo": "“Sería un alto perjuicio para la población de Nauta si es que recibimos una obra con tantas observaciones”",
+   "resumen": "*Mencionó el alcalde electo de esa provincia Guido Coronel Zumaeta. Quien estuvo en la VI Jornada de Inducción a Autoridades Municipales Electas del departamento de Loreto 2027-2030. Él afirmó que ni por nada recibirán una obra sin las garantías del caso. “Ya tenemos en Lima un equipo técnico…",
+   "medio": "Diario La Región",
+   "medio_id": "laregion",
+   "url": "https://diariolaregion.com/seria-un-alto-perjuicio-para-la-poblacion-de-nauta-si-es-que-recibimos-una-obra-con-tantas-observaciones/",
+   "fecha": "2026-12-18T05:46:15Z",
+   "temas": [
+    "infraestructura",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Nauta",
+     "ubigeo": "160301",
+     "precision": "distrito",
+     "provincia": "Loreto",
+     "departamento": "Loreto",
+     "lon": -73.56942,
+     "lat": -4.50152,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ae428e4ee359",
+   "titulo": "Condenan a tres hombres por asesinato del sacerdote jesuita Carlos Riudavets",
+   "resumen": "El misionero español llevaba 38 años acompañando a las comunidades indígenas awajún y wampís cuando fue asesinado en la comunidad nativa de Yamakai-Entsa, distrito de Imaza, provincia de Bagua, región Amazonas, en el 2018. El último miércoles, el Poder Judicial impuso 20 años de prisión para Enoc…",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/18/condenan-a-tres-hombres-por-asesinato-del-sacerdote-jesuita-carlos-riudavets-poder-judicial-hnews-272017",
+   "fecha": "2026-12-18T05:05:01Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Imaza",
+     "ubigeo": "010205",
+     "precision": "distrito",
+     "provincia": "Bagua",
+     "departamento": "Amazonas",
+     "lon": -78.2889,
+     "lat": -5.1637,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Bagua",
+     "ubigeo": "010200",
+     "precision": "provincia",
+     "provincia": "Bagua",
+     "departamento": "Amazonas",
+     "lon": -78.53114,
+     "lat": -5.63885,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Amazonas",
+     "ubigeo": "010000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Amazonas",
+     "lon": -77.87281,
+     "lat": -6.22955,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "fd0f68ae4019",
+   "titulo": "Golpe de calor: tres expertos explican cómo actuar ante las altas temperaturas que tendrá Lima por el fenómeno El Niño",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/golpe-de-calor-tres-expertos-explican-como-actuar-ante-las-altas-temperaturas-que-tendra-lima-por-el-fenomeno-el-nino-noticia/",
+   "fecha": "2026-12-18T05:01:00Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  }
+ ]
+}
