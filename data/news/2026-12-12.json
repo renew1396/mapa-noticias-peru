@@ -450,6 +450,42 @@
    ]
   },
   {
+   "id": "a886c1520f24",
+   "titulo": "El Niño y la amenaza de inundar Lima: 21 distritos en riesgo, 21 by-pass vulnerables y alerta por la Costa Verde",
+   "resumen": "Durante los últimos días, expertos e instituciones han advertido que Lima y el Callao corren el riesgo de sufrir inundaciones debido al fenómeno de El Niño costero. El meteorólogo del Senamhi, Nelson Quispe, aseguró a Canal N que la capital podría registrar 20 milímetros o más de lluvias durante…",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/que-pasara-con-lima-y-callao-durante-las-lluvias-que-causara-el-nino-durante-el-verano-noticia/",
+   "fecha": "2026-12-13T01:36:03Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "54b773b403fe",
    "titulo": "Se registran descargas eléctricas y se prevén lluvias de moderada a fuerte intensidad en Piura",
    "resumen": "El Servicio Nacional de Meteorología e Hidrología advirtió que las precipitaciones podrían estar acompañadas de tormentas eléctricas y ráfagas de viento en distintas zonas de la región. Las autoridades recomiendan a la población tomar precauciones, evitar exponerse a áreas inundables y mantenerse…",
