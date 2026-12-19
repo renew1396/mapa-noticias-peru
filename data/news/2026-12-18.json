@@ -2,6 +2,711 @@
  "fecha": "2026-12-18",
  "noticias": [
   {
+   "id": "bc12d8fc366a",
+   "titulo": "Minsa: brigadas de salud atienden emergencia por deslizamiento en Huancavelica",
+   "resumen": "El Ministerio de Salud (Minsa), a través de la Dirección General de Gestión del Riesgo de Desastres y Defensa Nacional en Salud (Digerd), coordinó con la Dirección Regional de Salud Huancavelica el despliegue de 36 brigadistas de emergencia para atender a la población afectada por el deslizamiento…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-minsa-brigadas-salud-atienden-emergencia-deslizamiento-huancavelica-1104360.aspx",
+   "fecha": "2026-12-19T04:50:41Z",
+   "temas": [
+    "desastres",
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "92426aedfa22",
+   "titulo": "Arequipa: Choque frontal entre tráileres deja dos muertos y alerta por derrame de ácido en Camaná",
+   "resumen": "Dos conductores fallecieron tras un choque frontal en el km 846 de la Panamericana Sur, en Camaná. El derrame de ácido clorhídrico mantiene restringida la vía.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/choque-frontal-entre-traileres-deja-dos-muertos-y-alerta-por-derrame-de-acido-en-camana-ultimas-noticia/",
+   "fecha": "2026-12-19T04:36:55Z",
+   "temas": [
+    "medio_ambiente",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Camaná",
+     "ubigeo": "040200",
+     "precision": "provincia",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.71149,
+     "lat": -16.62466,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d9889123d8f9",
+   "titulo": "Callao: adulta diagnosticada con cáncer pide ayuda para ser trasladada al hospital Sabogal",
+   "resumen": "Rotafono de RPP | La paciente se encuentra en el hospital Barton del Callao y su familia exige envíen la referencia para que sea llevada al hospital Sabogal y tenga un diagnóstico más exacto.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/rotafono/servicios-publicos/callao-adulta-diagnosticada-con-cancer-pide-ayuda-para-ser-trasladada-al-hospital-sabogal-essalud-noticia-1723507",
+   "fecha": "2026-12-19T04:25:37Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "d3cb7db1e949",
+   "titulo": "Operativo de Contraloría alerta que comisaría central de Tacna está al borde del colapso",
+   "resumen": "En el marco del operativo de control multisectorial que se realiza en la región, el contralor general de la República, César Aguilar Surichaqui, supervisó el estado de la comisaría central de la Policía Nacional del Perú, ubicada en el centro de la ciudad, donde comprobó que presenta riesgo de…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/291097/operativo-de-contraloria-alerta-que-comisaria-central-de-tacna-esta-al-borde-del-colapso/",
+   "fecha": "2026-12-19T04:18:15Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ],
+   "grupo": "5b41075adc06"
+  },
+  {
+   "id": "c2da4b504fc2",
+   "titulo": "Especialista advierte que lluvias continuarán en Tacna y pide reforzar áreas de Defensa Civil",
+   "resumen": "El especialista en gestión del riesgo de desastres Carlos Vildoso advirtió que las lluvias y lloviznas que se registran en Tacna podrían prolongarse durante los próximos meses, por lo que exhortó a las autoridades locales a adoptar medidas de prevención y fortalecer sus equipos de Defensa Civil…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/291095/especialista-advierte-que-lluvias-continuaran-en-tacna-y-pide-reforzar-areas-de-defensa-civil/",
+   "fecha": "2026-12-19T04:15:45Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "b97c9c614a27",
+   "titulo": "Loreto registra 34 obras públicas paralizadas por más de 1031 millones de soles",
+   "resumen": "La inversión comprometida en proyectos paralizados aumentó un 22% durante los primeros nueve meses de 2026. Al cierre de setiembre de 2026, la región Loreto registró 34 proyectos de inversión pública paralizados, cuyo costo asciende a 1031 millones de soles entre los tres niveles de gobierno…",
+   "medio": "Diario La Región",
+   "medio_id": "laregion",
+   "url": "https://diariolaregion.com/loreto-registra-34-obras-publicas-paralizadas-por-mas-de-1031-millones-de-soles/",
+   "fecha": "2026-12-19T04:15:03Z",
+   "temas": [
+    "infraestructura",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "c512839e3915",
+   "titulo": "JNE señala que proclamación del gobernador regional de Loreto podría realizarse antes del 23 de diciembre",
+   "resumen": "Los 314 pedidos de nulidad presentados ante el JEE de Maynas ya fueron resueltos. Se encuentran pendientes las proclamaciones descentralizadas para consolidar los resultados oficiales de la segunda vuelta electoral. La proclamación oficial de las próximas autoridades del Gobierno Regional de…",
+   "medio": "Diario La Región",
+   "medio_id": "laregion",
+   "url": "https://diariolaregion.com/jne-senala-que-proclamacion-del-gobernador-regional-de-loreto-podria-realizarse-antes-del-23-de-diciembre/",
+   "fecha": "2026-12-19T04:14:57Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Maynas",
+     "ubigeo": "160100",
+     "precision": "provincia",
+     "provincia": "Maynas",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "77c7d477e3e2",
+   "titulo": "La Corte Superior de Justicia de Loreto capacita a personal militar naval en prevención de la violencia familiar y convivencia pacífica",
+   "resumen": "La Corte Superior de Justicia de Loreto, bajo la dirección de la magistrada Gabriela Ramírez Reátegui, llevó a cabo una importante jornada de capacitación dirigida al personal de la Marina de Guerra del Perú en la región. Este encuentro formativo se centró en la prevención de la violencia…",
+   "medio": "Diario La Región",
+   "medio_id": "laregion",
+   "url": "https://diariolaregion.com/la-corte-superior-de-justicia-de-loreto-capacita-a-personal-militar-naval-en-prevencion-de-la-violencia-familiar-y-convivencia-pacifica/",
+   "fecha": "2026-12-19T04:14:52Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8c3d6876e419",
+   "titulo": "Cinco coros de la parroquia San Martín de Porres ofrecerán esta noche conciertos navideños simultáneos en Iquitos",
+   "resumen": "Las presentaciones comenzarán a las 8:00 de la noche en diferentes plazas de la ciudad, con el propósito de preservar la tradición de los villancicos amazónicos y promover su conocimiento entre las nuevas generaciones. Cinco coros de la parroquia San Martín de Porres ofrecerán hoy, sábado 19 de…",
+   "medio": "Diario La Región",
+   "medio_id": "laregion",
+   "url": "https://diariolaregion.com/cinco-coros-de-la-parroquia-san-martin-de-porres-ofreceran-esta-noche-conciertos-navidenos-simultaneos-en-iquitos/",
+   "fecha": "2026-12-19T04:14:40Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Iquitos",
+     "ubigeo": "160101",
+     "precision": "distrito",
+     "provincia": "Maynas",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "San Martín de Porres",
+     "ubigeo": "150135",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.05763,
+     "lat": -12.03005,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e591e3f49547",
+   "titulo": "General Manuel Lozada niega presunto pago de coimas vinculadas a la minería ilegal",
+   "resumen": "El teniente general Manuel Lozada Morales rechazó haber recibido presuntas coimas de 10 mil dólares mensuales para permitir operaciones de minería ilegal en Amazonas. El alto mando policial aseguró que las acusaciones deberán ser demostradas. La investigación fiscal comprende también a otros tres…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/18/general-manuel-lozada-niega-presunto-pago-de-coimas-vinculadas-a-la-mineria-ilegal/",
+   "fecha": "2026-12-19T04:12:39Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Amazonas",
+     "ubigeo": "010000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Amazonas",
+     "lon": -77.87281,
+     "lat": -6.22955,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8819f04e6ce0",
+   "titulo": "Cuatro oficiales estarían implicados en presunto robo de municiones de guerra en cuartel de Moquegua",
+   "resumen": "La diputada por Moquegua, Graciela Chipana, solicitó información al jefe de la Tercera Brigada Blindada sobre el presunto robo de municiones de guerra del Fuerte Los Ángeles, ubicado en el distrito de Samegua. Según informó la parlamentaria, serían cuatro oficiales los que estarían comprometidos…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/291093/cuatro-oficiales-estarian-implicados-en-presunto-robo-de-municiones-de-guerra-en-cuartel-de-moquegua/",
+   "fecha": "2026-12-19T03:59:05Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Samegua",
+     "ubigeo": "180104",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.90025,
+     "lat": -17.18218,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0f09fdc9f882",
+   "titulo": "El Niño: Defensa coordinará con autoridades electas de Piura para reforzar respuesta ante emergencias",
+   "resumen": "El ministro de Defensa anunció que también trabajará con los nuevos alcaldes para identificar equipos, personal y capacidades disponibles en cada jurisdicción",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/politica/fenomeno-el-nino-defensa-coordinara-con-autoridades-electas-de-piura-para-reforzar-respuesta-ante-emergencias-noticia/",
+   "fecha": "2026-12-19T03:48:30Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1f6f0643913d",
+   "titulo": "Áncash: COER advierte sobre lluvias intensas en 18 provincias de la región",
+   "resumen": "De acuerdo con el aviso de corto plazo, las precipitaciones estarán acompañadas de ráfagas de viento y descargas eléctricas.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/ancash-coer-advierte-sobre-lluvias-intensas-en-18-provincias-de-la-region-noticia-1723506",
+   "fecha": "2026-12-19T03:48:04Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Áncash",
+     "ubigeo": "020000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "6c648a4e12c7",
+   "titulo": "Ministerio de Vivienda refuerza evacuación de lluvias y recupera vías afectadas en Piura",
+   "resumen": "El Ministerio de Vivienda, Construcción y Saneamiento intensifica los trabajos para mejorar la evacuación de aguas pluviales y recuperar progresivamente la transitabilidad en Piura, mediante acciones coordinadas con el Ejército para reubicar las mangas de bombeo en el cruce de las avenidas Country…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ministerio-vivienda-refuerza-evacuacion-lluvias-y-recupera-vias-afectadas-piura-1104353.aspx",
+   "fecha": "2026-12-19T03:44:46Z",
+   "temas": [
+    "agua",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8627c875b820",
+   "titulo": "Obispo exhorta a fieles a fortalecer la evangelización por los 82 años de la Diócesis de Tacna y Moquegua",
+   "resumen": "La Diócesis de Tacna y Moquegua celebró su 82.º aniversario de creación con una misa de acción de gracias en la Catedral de Tacna. Durante la ceremonia, el obispo Marco Antonio Cortés Lara exhortó a los fieles a asumir un compromiso activo con la evangelización y a no permanecer indiferentes…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/291086/obispo-exhorta-a-fieles-a-fortalecer-la-evangelizacion-por-los-82-anos-de-la-diocesis-de-tacna-y-moquegua/",
+   "fecha": "2026-12-19T03:42:01Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "00e2226f162a",
+   "titulo": "Backus invertirá US$ 425 millones en Perú: ¿a qué destinará los recursos?",
+   "resumen": "El anuncio se realizó durante la visita de la presidenta Keiko Fujimori a la planta de la compañía en Ate, donde se colocó la primera piedra de una nueva línea de producción de latas.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/economia/empresas/backus-anuncia-inversion-de-us-425-millones-en-peru-para-los-proximos-cinco-anos-noticia/",
+   "fecha": "2026-12-19T03:14:42Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ate",
+     "ubigeo": "150103",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.92126,
+     "lat": -12.02637,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "65c81fbc797c",
+   "titulo": "Huancavelica: sobreviviente del deslizamiento que perdió a sus padres pide ayuda para sepultarlos",
+   "resumen": "El lodo arrasó con los ahorros de Soraida Anccasi Poma y con el pequeño negocio ambulatorio que sostenía a la familia. En medio del duelo y sin ningún sustento, su mayor urgencia ahora es cómo alimentar a su hijo de 9 años.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/huancavelica-sobreviviente-del-deslizamiento-que-perdio-a-sus-padres-pide-ayuda-para-sepultarlos-noticia-1723502",
+   "fecha": "2026-12-19T03:02:01Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090101",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "c15bf7792ef3",
+   "titulo": "La Libertad: fieles de Virgen de la Puerta de Otuzco dejaron más de S/ 50 mil en ofrendas",
+   "resumen": "Durante la Festividad de la Virgen de la Puerta de Otuzco, que se celebra en el mes de diciembre, los fieles dejaron 50 mil 234 soles en ofrendas depositadas en las alcancías del templo de la también llamada ‘Mamita’.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-la-libertad-fieles-virgen-de-puerta-otuzco-dejaron-mas-s-50-mil-ofrendas-1104347.aspx",
+   "fecha": "2026-12-19T03:00:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130601",
+     "ccpp": "1306010009",
+     "precision": "centro_poblado",
+     "provincia": "Otuzco",
+     "departamento": "La Libertad",
+     "lon": -78.53767,
+     "lat": -7.82899,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Otuzco",
+     "ubigeo": "130600",
+     "precision": "provincia",
+     "provincia": "Otuzco",
+     "departamento": "La Libertad",
+     "lon": -78.56546,
+     "lat": -7.90228,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "3636955a02d5",
+   "titulo": "Fuertes lluvias obligan a suspender el rescate de víctimas del aluvión en Huancavelica: siete personas siguen desaparecidas",
+   "resumen": "Las precipitaciones comenzaron durante la tarde y se intensificaron por la noche, lo que dificultó el trabajo de los rescatistas en el distrito de Ascensión, donde ya se recuperaron 21 cuerpos",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/fuertes-lluvias-obligan-a-suspender-el-rescate-de-victimas-del-aluvion-en-huancavelica-siete-personas-siguen-desaparecidas/",
+   "fecha": "2026-12-19T02:55:51Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ascensión",
+     "ubigeo": "090118",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97692,
+     "lat": -12.78526,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "41e7974c3e74",
+   "titulo": "Talara: familias forman largas colas y reclaman por el incumplimiento en el abastecimiento de agua",
+   "resumen": "Vecinos de Talara denuncian deficiencias en el reparto de agua con cisternas de EPS Grau tras las intensas lluvias en Piura y Tumbes bajo aviso rojo del Senamhi.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/piura/talara-familias-forman-largas-colas-y-reclaman-por-el-incumplimiento-en-el-abastecimiento-de-agua-ultimas-noticia/",
+   "fecha": "2026-12-19T02:46:26Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pariñas",
+     "ubigeo": "200701",
+     "precision": "distrito",
+     "provincia": "Talara",
+     "departamento": "Piura",
+     "lon": -81.26936,
+     "lat": -4.5795,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Grau",
+     "ubigeo": "240201",
+     "ccpp": "2402010003",
+     "precision": "centro_poblado",
+     "provincia": "Contralmirante Villar",
+     "departamento": "Tumbes",
+     "lon": -80.63072,
+     "lat": -3.66521,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "5afb6348dd11",
+   "titulo": "De falta de agua a enfermedades: la dura realidad en Nauta por el fenómeno de El Niño",
+   "resumen": "Ante los efectos del fenómeno de El Niño en la provincia de Loreto-Nauta, la municipalidad provincial de la región selvática viene tomando medidas para atender a las familias y comunidades afectadas, principalmente por la sequía. Así lo señaló el ingeniero Jorge Noriega, funcionario del municipio…",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/corresponsales-escolares/la-dura-realidad-en-nauta-por-el-fenomeno-de-el-nino-loreto-fen-noticia/",
+   "fecha": "2026-12-19T02:32:51Z",
+   "temas": [
+    "agua",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Nauta",
+     "ubigeo": "160301",
+     "precision": "distrito",
+     "provincia": "Loreto",
+     "departamento": "Loreto",
+     "lon": -73.56942,
+     "lat": -4.50152,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "12e5d1f7c6d2",
+   "titulo": "Arequipa: Entregan primera etapa de moderna sede judicial de Cerro Colorado",
+   "resumen": "El anhelo de contar con una moderna sede judicial propia en el distrito de Cerro Colorado está cada vez más cerca de convertirse en realidad. Hoy se realizó la entrega de la primera etapa de construcción de este importante proyecto, que contempla un edificio de cinco pisos que actualmente luce su…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/18/arequipa-entregan-primera-etapa-de-moderna-sede-judicial-de-cerro-colorado/",
+   "fecha": "2026-12-19T02:28:45Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cerro Colorado",
+     "ubigeo": "040104",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.56088,
+     "lat": -16.37626,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "3f41e4c50adc",
+   "titulo": "MINISTRO GUILLERMO SHINNO: “LEY MAPE ES UN MARCO NORMATIVO MODERNO Y PERMANENTE CON REGLAS CLARAS HACIA LA FORMALIDAD”",
+   "resumen": "FUENTE: Ministerio de Energía y Minas La presidente de la República, Keiko Fujimori, promulgó la norma que permitirá a cerca de 31 000 mineros con inscripción vigente en el REINFO culminar su formalización en un plazo de 12 meses. Lima, 18 de diciembre del 2026.- La presidente de la República…",
+   "medio": "RCR",
+   "medio_id": "rcr",
+   "url": "https://www.rcrperu.com/ministro-guillermo-shinno-ley-mape-es-un-marco-normativo-moderno-y-permanente-con-reglas-claras-hacia-la-formalidad/",
+   "fecha": "2026-12-19T02:28:31Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Marco",
+     "ubigeo": "120415",
+     "precision": "distrito",
+     "provincia": "Jauja",
+     "departamento": "Junín",
+     "lon": -75.5611,
+     "lat": -11.74055,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "c46676a31e30",
    "titulo": "Puno: Dos escolares mueren ahogados en río de Azángaro en último día de clases",
    "resumen": "Los compañeros que se encontraban en el lugar intentaron prestar auxilio, pero no lograron ponerlos a salvo",
