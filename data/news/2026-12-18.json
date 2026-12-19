@@ -2,6 +2,2077 @@
  "fecha": "2026-12-18",
  "noticias": [
   {
+   "id": "c46676a31e30",
+   "titulo": "Puno: Dos escolares mueren ahogados en río de Azángaro en último día de clases",
+   "resumen": "Los compañeros que se encontraban en el lugar intentaron prestar auxilio, pero no lograron ponerlos a salvo",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/puno/puno-dos-escolares-mueren-ahogados-en-el-rio-de-azangaro-en-el-ultimo-dia-de-clases-noticia/",
+   "fecha": "2026-12-19T02:20:05Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Azángaro",
+     "ubigeo": "210200",
+     "precision": "provincia",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.19543,
+     "lat": -14.90818,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "6b122282439d",
+   "titulo": "Chiclayo: alias “FM” sale del penal y es detenido por presunta violación sexual",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/chiclayo-alias-fm-sale-del-penal-y-es-detenido-por-presunta-violacion-sexual-noticia/",
+   "fecha": "2026-12-19T02:13:35Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "dbe27591f5ce",
+   "titulo": "Arequipa: dos personas fallecidas por choque de camiones pesados en Camaná",
+   "resumen": "Dos camiones de carga pesada chocaron frontalmente en el kilómetro 849 de la carretera Panamericana Sur, a la altura de la playa Los Cerrillos, en el distrito de La Punta, de la provincia de Camaná, perdiendo la vida los conductores de ambos vehículos.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-arequipa-dos-personas-fallecidas-choque-camiones-pesados-camana-1104345.aspx",
+   "fecha": "2026-12-19T02:05:04Z",
+   "temas": [
+    "transporte",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Camaná",
+     "ubigeo": "040200",
+     "precision": "provincia",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.71149,
+     "lat": -16.62466,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "La Punta",
+     "ubigeo": "070105",
+     "precision": "distrito",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.16347,
+     "lat": -12.07288,
+     "confianza": 0.5,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0e35158f8d0b",
+   "titulo": "Minem: cuatro proyectos eléctricos fortalecerán suministro en La Libertad y Piura",
+   "resumen": "Por encargo del Ministerio de Energía y Minas (Minem), la Agencia de Promoción de la Inversión Privada (ProInversión) adjudicó cuatro proyectos del Grupo 3 del Plan de Transmisión 2025-2034, cuya buena pro fue otorgada a la empresa Celeo Redes. Estas iniciativas permitirán fortalecer la…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-minem-cuatro-proyectos-electricos-fortaleceran-suministro-la-libertad-y-piura-1104346.aspx",
+   "fecha": "2026-12-19T02:03:29Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.5,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "945d84cefa99",
+   "titulo": "Martín Vizcarra denuncia \"implacable persecución política\" tras ratificarse su condena de 14 años de prisión",
+   "resumen": "El expresidente se pronunció luego de que el Poder Judicial confirmara la sentencia de 14 años de prisión en su contra por los casos Lomas de Ilo y Hospital de Moquegua. Continuará recluido en el Penal de Barbadillo.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/politica/judiciales/martin-vizcarra-denuncia-implacable-persecucion-politica-tras-ratificarse-su-condena-de-14-anos-de-prision-noticia-1723500",
+   "fecha": "2026-12-19T01:58:43Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lomas",
+     "ubigeo": "040311",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -74.85136,
+     "lat": -15.56971,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "af0f550997cb",
+   "titulo": "Navidad lleva alegría a 300 niños de familias vulnerables en Cayma",
+   "resumen": "Policías comparten el espíritu navideño con los niños",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/navidad-lleva-alegria-a-300-ninos-de-familias-vulnerables-en-cayma-noticia/",
+   "fecha": "2026-12-19T01:52:49Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cayma",
+     "ubigeo": "040103",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.54409,
+     "lat": -16.36253,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "0cedeae3f350",
+   "titulo": "Hallan el cuerpo de exreina de belleza desaparecida en Tarapoto: cuatro personas estarían vinculadas al crimen, según la Policía",
+   "resumen": "El cuerpo fue encontrado en un descampado cerca del río Cumbaza. La Policía busca esclarecer el crimen y establecer la participación de los cuatro intervenidos",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/hallan-el-cuerpo-de-exreina-de-belleza-desaparecida-en-tarapoto-cuatro-personas-estarian-vinculadas-al-crimen-segun-la-policia/",
+   "fecha": "2026-12-19T01:50:09Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tarapoto",
+     "ubigeo": "220901",
+     "precision": "distrito",
+     "provincia": "San Martín",
+     "departamento": "San Martín",
+     "lon": -76.3602,
+     "lat": -6.48943,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "38b58c77c554",
+   "titulo": "Dengue en Lambayeque: muertes llegan a 107 y la región concentra el 34,3% de fallecimientos del país",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/dengue-en-lambayeque-muertes-llegan-a-107-y-la-region-concentra-el-343-de-fallecimientos-del-pais-noticia/",
+   "fecha": "2026-12-19T01:45:17Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "41666f35ec96",
+   "titulo": "Nuevo atentado en Pataz: Minera Poderosa reporta seis heridos",
+   "resumen": "La compañía denunció un nuevo atentado con explosivos y pidió al Gobierno desarticular las organizaciones criminales vinculadas a la minería ilegal.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/nuevo-atentado-en-pataz-minera-poderosa-reporta-seis-heridos-mineria-informal-noticia/",
+   "fecha": "2026-12-19T01:39:33Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pataz",
+     "ubigeo": "130809",
+     "precision": "distrito",
+     "provincia": "Pataz",
+     "departamento": "La Libertad",
+     "lon": -77.59384,
+     "lat": -7.785,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a6ba0dcea66b",
+   "titulo": "Lucha contra el dengue en Lima Norte: INPE y Diris ejecutan control larvario en cementerio de Carabayllo",
+   "resumen": "Sentenciados que cumplen servicio comunitario limpiaron nichos y floreros en el Cementerio San Lázaro de Carabayllo para prevenir el dengue junto al INPE y la Diris Lima Norte.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/lucha-contra-el-dengue-en-lima-norte-inpe-y-diris-ejecutan-control-larvario-en-cementerio-de-carabayllo-ultimas-noticia/",
+   "fecha": "2026-12-19T01:38:10Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Carabayllo",
+     "ubigeo": "150106",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02695,
+     "lat": -11.89017,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "42e62d25c05f",
+   "titulo": "Cusco: rescatan a turista británico atrapado en una pendiente en distrito de Pisaq",
+   "resumen": "Un turista británico fue rescatado por la Policía Nacional, sano y salvo, luego que resbalara y cayera a una pendiente del distrito de Pisaq, de la provincia cusqueña Calca.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-cusco-rescatan-a-turista-britanico-atrapado-una-pendiente-distrito-pisaq-1104339.aspx",
+   "fecha": "2026-12-19T01:30:00Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Calca",
+     "ubigeo": "080400",
+     "precision": "provincia",
+     "provincia": "Calca",
+     "departamento": "Cusco",
+     "lon": -71.95569,
+     "lat": -13.32104,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "3092a24a9ef7",
+   "titulo": "Colegio recién entregado por Pronied en Piura colapsa con las lluvias: paredes con hongos, luminarias dañadas y requiere S/30 mil para reparaciones",
+   "resumen": "La infraestructura del colegio Emilia Barcia Bonifatti en Piura muestra daños a solo seis meses de su entrega, tras las recientes lluvias en la región.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/18/colegio-recien-entregado-por-pronied-en-piura-colapsa-con-las-lluvias-paredes-con-hongos-luminarias-danadas-y-requiere-s30-mil-para-reparaciones-1314522",
+   "fecha": "2026-12-19T01:29:18Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "4155838de9f8",
+   "titulo": "Dengue en Lambayeque: 243 pacientes siguen internados y hospitales llegaron a 276 en diciembre",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/dengue-en-lambayeque-243-pacientes-siguen-internados-y-hospitales-llegaron-a-276-en-diciembre-noticia/",
+   "fecha": "2026-12-19T01:28:44Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140301",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.89526,
+     "lat": -6.70698,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7b72b56aacbf",
+   "titulo": "Alcalde electo de Ticaco gestiona ante senadora financiamiento para obras por más de S/10 millones",
+   "resumen": "El alcalde electo del distrito de Ticaco, Guzmán Gutiérrez Cutipa, junto a su equipo técnico y la electa regidora, Virginia Quispe, sostuvieron una reunión con la senadora Juana Guisella Ticona Cohaila para solicitar su apoyo en las gestiones ante los ministerios de Vivienda y Agricultura, con el…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/291072/alcalde-electo-de-ticaco-gestiona-ante-senadora-financiamiento-para-obras-por-mas-de-s-10-millones/",
+   "fecha": "2026-12-19T01:26:44Z",
+   "temas": [
+    "politica_local",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ticaco",
+     "ubigeo": "230408",
+     "precision": "distrito",
+     "provincia": "Tarata",
+     "departamento": "Tacna",
+     "lon": -70.04674,
+     "lat": -17.44714,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "d160d34aa02c",
+   "titulo": "Defensoría del Pueblo solicitó al TC intervenir como amicus curiae en demanda competencial de la MML contra el JNE",
+   "resumen": "La Defensoría del Pueblo señaló que su requerimiento se formula a solicitud de la Municipalidad Metropolitana de Lima. No obstante, remarcó que su opinión, respecto a la resolución del JNE que impide a exburgomaestres asumir la alcaldía, la emite con \"plena autonomía e independencia de criterio\".",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/actualidad/defensoria-del-pueblo-solicito-al-tc-intervenir-como-amicus-curiae-en-demanda-competencial-de-la-mml-contra-el-jne-noticia-1723496",
+   "fecha": "2026-12-19T01:26:37Z",
+   "temas": [
+    "conflicto_social",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "c79f23b0502d",
+   "titulo": "Exdirector de Educación de Puno cuestiona politización de cursos escolares",
+   "resumen": "Maximiliano Cornejo considera beneficiosas las 39 semanas escolares para 2027, pero pide mayor capacitación docente para mejorar el aprendizaje de los estudiantes",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/exdirector-de-educacion-de-puno-cuestiona-politizacion-de-cursos-escolares/",
+   "fecha": "2026-12-19T01:04:48Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "572a4856f91d",
+   "titulo": "Conductor en presunto estado de ebriedad colisiona su vehículo contra otro estacionado",
+   "resumen": "Accidente entre dos vehículos deja heridos y daños en el puesto de salud de Central Esquen; vecinos denuncian riesgos por falta de reductores de velocidad",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/conductor-en-presunto-estado-de-ebriedad-colisiona-su-vehiculo-contra-otro-estacionado/",
+   "fecha": "2026-12-19T01:01:09Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Central Esquen",
+     "ubigeo": "211101",
+     "ccpp": "2111010040",
+     "precision": "centro_poblado",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.16527,
+     "lat": -15.50605,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "838e4910ee22",
+   "titulo": "Rock and Pez ya sirve almuerzos en Miraflores con cocina marina al ritmo del rock",
+   "resumen": "De 12 p.m. a 4 p.m. el restaurante recibe a quienes salen a almorzar con sus compañeros de oficina. También ofrece paquetes para grupos de hasta 120 personas.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/campanas/publirreportaje/rock-and-pez-ya-sirve-almuerzos-en-miraflores-con-cocina-marina-al-ritmo-del-rock-noticia-1723497",
+   "fecha": "2026-12-19T01:00:08Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Miraflores",
+     "ubigeo": "150122",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02918,
+     "lat": -12.1218,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "2da41f3d9639",
+   "titulo": "Huancavelica: búsqueda de cuerpos y remoción de escombros continúa en Quinta Boliviana",
+   "resumen": "Continúan los trabajos de búsqueda y remoción de restos en el sector de Quinta Boliviana, del distrito de Ascensión, en el departamento de Huancavelica.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-huancavelica-busqueda-cuerpos-y-remocion-escombros-continua-quinta-boliviana-1104332.aspx",
+   "fecha": "2026-12-19T01:00:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ascensión",
+     "ubigeo": "090118",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97692,
+     "lat": -12.78526,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b06bd10b96e5",
+   "titulo": "CARLOS DEL PIÉLAGO: NUESTRO TRABAJO HA SIDO TRANSPARENTE... SE HA RESPETADO EL VOTO CIUDADANO",
+   "resumen": "*Presidente del JEE Maynas expresó \"Nadie nos ha presionado para cambiar la voluntad del pueblo\". Presentó resultados de provincias de Loreto, El Putumayo y Maynas.",
+   "medio": "Pro & Contra",
+   "medio_id": "proycontra",
+   "url": "https://proycontra.com.pe/noticias/carlos-del-pielago-nuestro-trabajo-ha-sido-transparente",
+   "fecha": "2026-12-19T00:53:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160300",
+     "precision": "provincia",
+     "provincia": "Loreto",
+     "departamento": "Loreto",
+     "lon": -73.56942,
+     "lat": -4.50152,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Maynas",
+     "ubigeo": "160100",
+     "precision": "provincia",
+     "provincia": "Maynas",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Putumayo",
+     "ubigeo": "160800",
+     "precision": "provincia",
+     "provincia": "Putumayo",
+     "departamento": "Loreto",
+     "lon": -72.66792,
+     "lat": -2.447,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "8e576d114f57",
+   "titulo": "Puno: Asesor de Pandia pide suspender concurso de nombramiento de trabajadores del gobierno regional",
+   "resumen": "Equipo de transferencia de Eduardo Quispe pide suspender nombramientos 276 en Puno por observaciones al clasificador de cargos y falta de requisitos detallados",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/puno-asesor-de-pandia-pide-suspender-concurso-de-nombramiento-de-trabajadores-del-gobierno-regional/",
+   "fecha": "2026-12-19T00:51:38Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "64d580467b7d",
+   "titulo": "Vecinos de la circunvalación denuncian que obra de recapeo estaría paralizada",
+   "resumen": "Vecinos denuncian que el recapeo de la avenida Circunvalación de Juliaca lleva tres semanas paralizado y deja cuatro cuadras sin terminar",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/vecinos-de-la-circunvalacion-denuncian-que-obra-de-recapeo-estaria-paralizada/",
+   "fecha": "2026-12-19T00:45:28Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f74820c19dfb",
+   "titulo": "Puno: Subgerente de seguridad cuestiona presencia de menores ebrios en las calles durante la madrugada",
+   "resumen": "Serenazgo de Puno intervino a cuatro jóvenes por presunta agresión a una muchacha en el jirón Tacna y reportó resistencia contra un agente municipal",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/puno-subgerente-de-seguridad-cuestiona-presencia-de-menores-ebrios-en-las-calles-durante-la-madrugada/",
+   "fecha": "2026-12-19T00:42:07Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "916d6d064897",
+   "titulo": "Aumentan a 21 los cuerpos recuperados tras devastador aluvión en Huancavelica: continúan las labores de rescate en Ascensión",
+   "resumen": "Las labores de búsqueda continúan en el sector de Quinta Boliviana, donde los rescatistas recuperaron los cuerpos de una madre y su pequeña hija, halladas abrazadas bajo el lodo y los escombros",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/aumentan-a-21-los-cuerpos-recuperados-tras-devastador-aluvion-en-huancavelica-continuan-las-labores-de-rescate-en-ascension/",
+   "fecha": "2026-12-19T00:39:39Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ascensión",
+     "ubigeo": "090118",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97692,
+     "lat": -12.78526,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "904ed5b9090a",
+   "titulo": "Puno: DIRESA no garantiza funcionamiento de la línea 106 durante fiestas de Navidad y Año Nuevo",
+   "resumen": "DIRESA Puno no garantiza la activación del SAMU 106 para Navidad y Año Nuevo porque el operador aún no traslada la línea de emergencias",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/puno-diresa-no-garantiza-funcionamiento-de-la-linea-106-durante-fiestas-de-navidad-y-ano-nuevo/",
+   "fecha": "2026-12-19T00:39:26Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "63e6b63accd6",
+   "titulo": "Huánuco: condenan a extrabajador municipal por uso de documentos falsos",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/huanuco-condenan-a-ex-trabajador-municipal-por-uso-de-documentos-falsos-noticia/",
+   "fecha": "2026-12-19T00:38:14Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100101",
+     "precision": "distrito",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "98e31043cf65",
+   "titulo": "Trujillo: óvalo La Marina ahora llevará nombre de Papa León XIV",
+   "resumen": "El Concejo Provincial de Trujillo aprobó por unanimidad cambiar la denominación del óvalo La Marina por el del Papa León XIV.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-trujillo-ovalo-marina-ahora-llevara-nombre-papa-leon-xiv-1104335.aspx",
+   "fecha": "2026-12-19T00:33:43Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130101",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ],
+   "grupo": "1a77a36d90d7"
+  },
+  {
+   "id": "636c17f416fd",
+   "titulo": "EMSA Puno incumple plazos y aún no garantiza financiamiento para proyecto en Salcedo",
+   "resumen": "Emsapuno retrasa la aprobación del expediente técnico del río Willy; pobladores esperan el documento mientras persisten dudas sobre el financiamiento",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/emsa-puno-incumple-plazos-y-aun-no-garantiza-financiamiento-para-proyecto-en-salcedo/",
+   "fecha": "2026-12-19T00:32:33Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "2772e6546877",
+   "titulo": "Derrame de ácido clorhídrico en la Panamericana Sur: Policía investiga invasión de carril en fatal choque en Camaná que dejó dos muertos",
+   "resumen": "El choque provocó el derrame de ácido clorhídrico, generando vapores peligrosos que requirieron la intervención de bomberos y la Policía para controlar la situación y resguardar la zona.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/18/derrame-de-acido-clorhidrico-en-la-panamericana-sur-policia-investiga-invasion-de-carril-en-fatal-choque-en-camana-que-dejo-dos-muertos-219888",
+   "fecha": "2026-12-19T00:31:16Z",
+   "temas": [
+    "medio_ambiente",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Camaná",
+     "ubigeo": "040201",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.71149,
+     "lat": -16.62466,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "fbb741dc46d1",
+   "titulo": "Alerta roja por dengue: hospital de Tingo María al límite de su capacidad",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/alerta-roja-por-dengue-hospital-de-tingo-maria-al-limite-de-su-capacidad-noticia/",
+   "fecha": "2026-12-19T00:29:15Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Rupa-Rupa",
+     "ubigeo": "100601",
+     "precision": "distrito",
+     "provincia": "Leoncio Prado",
+     "departamento": "Huánuco",
+     "lon": -76.00056,
+     "lat": -9.29799,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Alerta",
+     "ubigeo": "170303",
+     "ccpp": "1703030004",
+     "precision": "centro_poblado",
+     "provincia": "Tahuamanu",
+     "departamento": "Madre de Dios",
+     "lon": -69.23503,
+     "lat": -11.65636,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "3d7a12351056",
+   "titulo": "Padre de sereno y madre de adolescente agredido dan versiones opuestas sobre agresión en Puno",
+   "resumen": "Madre denuncia agresión de un sereno contra un adolescente de 15 años en Puno, mientras el padre del agente asegura que su hijo también sufrió lesiones",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/padre-de-sereno-y-madre-de-adolescente-agredido-dan-versiones-opuestas-sobre-agresion-en-puno/",
+   "fecha": "2026-12-19T00:26:51Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Padre",
+     "ubigeo": "211209",
+     "ccpp": "2112090029",
+     "precision": "centro_poblado",
+     "provincia": "Sandia",
+     "departamento": "Puno",
+     "lon": -69.22629,
+     "lat": -14.08288,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "8d3b825df382",
+   "titulo": "La Bolsa de Lima llegó a ganar 40% hasta setiembre del 2026, pero cerrará el año con un rendimiento de 10%: ¿qué pasó?",
+   "resumen": "Pese a la corrección de los últimos meses, el mercado bursátil peruano acumula tres años con rendimientos superiores a los de otros mercados internacionales, según Julio César Plácido, gerente comercial de la Bolsa de Lima.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/economia/economia/la-bolsa-de-lima-llego-a-ganar-40-hasta-setiembre-del-2026-pero-cerrara-el-ano-con-un-rendimiento-de-10-que-paso-noticia-1723491",
+   "fecha": "2026-12-19T00:25:23Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "3520177bbb1e",
+   "titulo": "Lambayeque: barman muere tras violento choque entre automóvil y mototaxi",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-barman-muere-tras-violento-choque-entre-automovil-y-mototaxi-noticia/",
+   "fecha": "2026-12-19T00:24:29Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140301",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.89526,
+     "lat": -6.70698,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "81907da57929",
+   "titulo": "Mario Vargas Llosa dará nombre a una de las principales avenidas de Lima",
+   "resumen": "El Concejo Metropolitano de Lima aprobó cambiar el nombre de la avenida Garcilaso de la Vega por el de avenida Mario Vargas Llosa, en homenaje al escritor peruano y Premio Nobel de Literatura.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/mario-vargas-llosa-dara-nombre-a-una-de-las-principales-avenidas-de-lima-que-cambiara-noticia/",
+   "fecha": "2026-12-19T00:23:03Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "dfdbb79e404b",
+   "titulo": "Refuerzan vigilancia contra el dengue en Camaná, Caravelí e Islay ante riesgo de contagio",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/refuerzan-vigilancia-contra-el-dengue-en-camana-caraveli-e-islay-ante-riesgo-de-contagio-noticia/",
+   "fecha": "2026-12-19T00:16:07Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Camaná",
+     "ubigeo": "040200",
+     "precision": "provincia",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.71149,
+     "lat": -16.62466,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Caravelí",
+     "ubigeo": "040300",
+     "precision": "provincia",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.36575,
+     "lat": -15.77255,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Islay",
+     "ubigeo": "040700",
+     "precision": "provincia",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "bbbe546f8549",
+   "titulo": "Germán Alejo advierte que Eduardo Quispe recibirá un gobierno regional con graves problemas",
+   "resumen": "Germán Alejo advierte que Eduardo Quispe recibirá hospitales sin presupuesto suficiente y obras pendientes, incluido el Materno Infantil de Juliaca",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/german-alejo-advierte-que-eduardo-quispe-recibira-un-gobierno-regional-con-graves-problemas/",
+   "fecha": "2026-12-19T00:10:57Z",
+   "temas": [
+    "politica_local",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "973abc40d7a9",
+   "titulo": "Denuncian deficiencias en pavimento de obra del GORE Lambayeque en José Leonardo Ortiz",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/denuncian-deficiencias-en-pavimento-de-obra-del-gore-lambayeque-en-jose-leonardo-ortiz-noticia/",
+   "fecha": "2026-12-19T00:10:06Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "José Leonardo Ortíz",
+     "ubigeo": "140105",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.83448,
+     "lat": -6.76296,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e321f269c959",
+   "titulo": "Alcalde provincial y dirigente de la Fenatracc se enfrentaron verbalmente",
+   "resumen": "Un áspero intercambio de palabras protagonizaron el alcalde provincial de Islay, Richard Ale Cruz, y Roberto Tito Apaza, secretario general del Sindicato Nueva Generación de Construcción Civil de Islay, afiliado a la Fenatracc. El dirigente llegó el último jueves a la comuna edil acompañado de un…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/alcalde-provincial-y-dirigente-de-la-fenatracc-se-enfrentaron-verbalmente/",
+   "fecha": "2026-12-19T00:09:43Z",
+   "temas": [
+    "politica_local",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Islay",
+     "ubigeo": "040704",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.09741,
+     "lat": -17.00083,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "05aae42c74b6",
+   "titulo": "Qué es el tusi y por qué es peligroso mezclarlo con alcohol: el caso de la escolar fallecida en Miraflores",
+   "resumen": "El consumo de esta droga fue mencionado por el hombre de 31 años detenido tras la muerte de la adolescente. Mientras avanzan las investigaciones, organismos internacionales advierten sobre los riesgos de su composición",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/que-es-el-tusi-y-por-que-es-peligroso-mezclarlo-con-alcohol-el-caso-de-la-escolar-fallecida-en-miraflores/",
+   "fecha": "2026-12-19T00:07:56Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Miraflores",
+     "ubigeo": "150122",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02918,
+     "lat": -12.1218,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "1517ba5c8bce",
+   "titulo": "Milagros Porturas despide el año con humor en “Hasta el más Grinch, quiere su Nochebuena”",
+   "resumen": "La actriz y comediante presentará este 19 de diciembre en Miraflores un espectáculo de stand-up comedy sobre las promesas incumplidas, los deseos secretos y todo lo que amamos y odiamos de las fiestas navideñas.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/desde-la-redaccion/promociones/milagros-porturas-llega-al-jazz-zone-con-hasta-el-mas-grinch-quiere-su-nochebuena-para-despedir-el-ano-con-humor-noticia/",
+   "fecha": "2026-12-18T23:56:08Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Miraflores",
+     "ubigeo": "150122",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02918,
+     "lat": -12.1218,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "d8f47ef7f881",
+   "titulo": "Arequipa: Choque de dos tráilers deja dos muertos y derrame de material tóxico",
+   "resumen": "Choque frontal de dos tráileres en el kilómetro 846 de la Panamericana Sur , en Camaná , dejó dos fallecidos",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/peru/arequipa-choque-dos-trailers-deja-dos-muertos-y-derrame-material-toxico-n496961",
+   "fecha": "2026-12-18T23:52:24Z",
+   "temas": [
+    "transporte",
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Camaná",
+     "ubigeo": "040200",
+     "precision": "provincia",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.71149,
+     "lat": -16.62466,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "528abb8d8021",
+   "titulo": "Poder Judicial confirma 14 años de prisión para Martín Vizcarra y seguirá preso hasta 2039",
+   "resumen": "La Tercera Sala de Apelaciones ratificó la condena contra el expresidente por los casos Lomas de Ilo y Hospital de Moquegua. Además, elevó la reparación civil a más de 3.6 millones de soles El Poder Judicial confirmó este viernes 18 de diciembre la condena de 14 años de prisión contra el…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/poder-judicial-confirma-14-anos-de-prision-para-martin-vizcarra-y-seguira-preso-hasta-2039/",
+   "fecha": "2026-12-18T23:47:57Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lomas",
+     "ubigeo": "040311",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -74.85136,
+     "lat": -15.56971,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "6631accbee41",
+   "titulo": "Identifica si tu casa en Lima podría inundarse por lluvias: paso a paso para ver tu manzana en el mapa oficial de Cenepred",
+   "resumen": "Los vecinos de Lima Metropolitana y Callao pueden consultar el nivel de riesgo de inundaciones en su zona a través de la plataforma digital Sigrid, del Cenepred.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/18/identifica-si-tu-casa-en-lima-podria-inundarse-por-lluvias-paso-a-paso-para-ver-tu-manzana-en-el-mapa-oficial-de-cenepred-1182564",
+   "fecha": "2026-12-18T23:44:11Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "c1cd02c64ad4",
+   "titulo": "Defensa Civil de Islay se mantiene activa ante emergencias",
+   "resumen": "Con el objetivo de afrontar posibles emergencias por el fenómeno de El Niño, la subprefecta provincial de Islay, Fabiola Calle Espino, informó que la Plataforma Provincial de Defensa Civil “se mantiene activa todos los días”. Explicó que a través de esta instancia la Policía Nacional, bomberos…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/defensa-civil-de-islay-se-mantiene-activa-ante-emergencias/",
+   "fecha": "2026-12-18T23:40:19Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Islay",
+     "ubigeo": "040704",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.09741,
+     "lat": -17.00083,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1a19c16114b4",
+   "titulo": "Arequipa registra 78 incendios forestales en 2026",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-registra-78-incendios-forestales-en-2026-noticia/",
+   "fecha": "2026-12-18T23:39:06Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "2ec9ba019c35",
+   "titulo": "Los distritos más seguros e inseguros de Lima",
+   "resumen": "San Juan de Lurigancho registró la mayor percepción de inseguridad entre los 32 distritos evaluados de Lima Metropolitana, con un 96,5% de vecinos que manifestó temor al transitar por sus calles",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/18/los-distritos-mas-seguros-e-inseguros-de-lima/",
+   "fecha": "2026-12-18T23:38:26Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "San Juan de Lurigancho",
+     "ubigeo": "150132",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.01003,
+     "lat": -12.02963,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0a4425f1c836",
+   "titulo": "CAJAMARCA: DETIENEN OCHO PERSONAS Y DESTRUYEN OCHO BOCAMINAS EN OPERATIVO MULTISECTORIAL CONTRA LA MINERÍA ILEGAL",
+   "resumen": "FUENTE: IIMPE La intervención, realizada en la provincia de Celendín, también permitió la destrucción de tres campamentos y doce motocicletas. Lima, 18 de diciembre de 2026.- Un operativo multisectorial contra la minería ilegal en Cajamarca dejó ocho personas detenidas y ocho bocaminas destruidas…",
+   "medio": "RCR",
+   "medio_id": "rcr",
+   "url": "https://www.rcrperu.com/cajamarca-detienen-ocho-personas-y-destruyen-ocho-bocaminas-en-operativo-multisectorial-contra-la-mineria-ilegal/",
+   "fecha": "2026-12-18T23:38:19Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Celendín",
+     "ubigeo": "060300",
+     "precision": "provincia",
+     "provincia": "Celendín",
+     "departamento": "Cajamarca",
+     "lon": -78.14312,
+     "lat": -6.86695,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Cajamarca",
+     "ubigeo": "060000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cajamarca",
+     "lon": -78.5107,
+     "lat": -7.1546,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "grupo": "fcf44ba61b07"
+  },
+  {
+   "id": "e1054f66b21c",
+   "titulo": "INICIA LA CONSTRUCCIÓN DE UN AUDITORIO DE ALTA CAPACIDAD EN CERRO JULI GRACIAS AL CONVENIO ENTRE EL GORE AREQUIPA Y EL IIMP",
+   "resumen": "FUENTE: IIMPE La nueva infraestructura permitirá que Cerro Juli cuente con un centro de convenciones y eventos de alto nivel internacional. Lima, 17 de diciembre de 2026.- El Instituto de Ingenieros de Minas del Perú (IIMP), organizador oficial de PERUMIN Convención Minera, dio inicio a la…",
+   "medio": "RCR",
+   "medio_id": "rcr",
+   "url": "https://www.rcrperu.com/inicia-la-construccion-de-un-auditorio-de-alta-capacidad-en-cerro-juli-gracias-al-convenio-entre-el-gore-arequipa-y-el-iimp/",
+   "fecha": "2026-12-18T23:38:17Z",
+   "temas": [
+    "infraestructura",
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juli",
+     "ubigeo": "210401",
+     "precision": "distrito",
+     "provincia": "Chucuito",
+     "departamento": "Puno",
+     "lon": -69.4595,
+     "lat": -16.21279,
+     "confianza": 0.63,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "479d663a6035",
+   "titulo": "Juntas vecinales de San Román exigen más presupuesto y denuncian presuntas sobrevaloraciones en implementos",
+   "resumen": "Dirigente pide transparencia en las compras municipales y reclama mayor apoyo para fortalecer la seguridad ciudadana en los barrios de Juliaca Saúl Vargas Reyes, coordinador de las Juntas Vecinales de la provincia de San Román, solicitó mayor presupuesto y atención por parte de las autoridades…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/juntas-vecinales-de-san-roman-exigen-mas-presupuesto-y-denuncian-presuntas-sobrevaloraciones-en-implementos/",
+   "fecha": "2026-12-18T23:34:40Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Román",
+     "ubigeo": "211100",
+     "precision": "provincia",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "74d3e03e468f",
+   "titulo": "Hospitales de Puno podrían paralizarse en 2027 por falta de presupuesto, advierte exgobernador",
+   "resumen": "Germán Alejo señala que el Materno Infantil de Juliaca lleva más de 15 años sin concluirse y requiere entre S/ 30 y 40 millones para su culminación Germán Alejo, exgobernador regional de Puno, advirtió que varios proyectos hospitalarios de la región podrían quedar paralizados durante el 2027…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/hospitales-de-puno-podrian-paralizarse-en-2027-por-falta-de-presupuesto-advierte-exgobernador/",
+   "fecha": "2026-12-18T23:34:29Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "9f8560f0b01d",
+   "titulo": "Bomberos de Juliaca exigen a Oscar Cáceres acelerar licitación del segundo cuartel antes de dejar la alcaldía",
+   "resumen": "El jefe de la compañía advierte que nuevas demoras podrían postergar la obra y cuestiona el retraso en la compra de equipos de protección personal Lui Edgar Frisancho Aroco, jefe de la Compañía de Bomberos San Román N.° 53 de Juliaca, manifestó su inquietud por la demora en la construcción del…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/de-juliaca-exigen-a-oscar-caceres-acelerar-licitacion-del-segundo-cuartel-antes-de-dejar-la-alcaldia/",
+   "fecha": "2026-12-18T23:34:17Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1afa57c90d19",
+   "titulo": "Choque en Juliaca deja heridos y destruye parte del muro de un centro de salud",
+   "resumen": "Accidente en la salida Arequipa movilizó a Serenazgo y la Policía. Vecinos exigen rompemuelles ante el riesgo constante para peatones y pacientes Un accidente de tránsito se registró entre dos vehículos particulares que dejó personas heridas y daños materiales en la salida Arequipa de Juliaca, a…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/choque-en-juliaca-deja-heridos-y-destruye-parte-del-muro-de-un-centro-de-salud/",
+   "fecha": "2026-12-18T23:34:15Z",
+   "temas": [
+    "salud",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "55f34a3c2c36",
+   "titulo": "Ica: ONP refuerza medidas para evitar interrupciones en la atención por El Niño",
+   "resumen": "Con el objetivo de garantizar la continuidad de los servicios previsionales ante posibles emergencias asociadas al Fenómeno El Niño (FEN), la Oficina de Normalización Previsional (ONP) reforzó las acciones de prevención en la región Ica, donde verificó las condiciones de su centro de atención y…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ica-onp-refuerza-medidas-para-evitar-interrupciones-la-atencion-por-nino-1104328.aspx",
+   "fecha": "2026-12-18T23:33:36Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e7a21ba8c18e",
+   "titulo": "Campaña de DNI para menores en Lima: Reniec habilitará atención especial este domingo 20 y 27 de diciembre de cara a la matrícula escolar",
+   "resumen": "Los padres deben pagar el trámite antes de asistir y no necesitan llevar fotos, ya que Reniec toma imágenes y huellas dactilares sin costo para los menores.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/18/campana-de-dni-para-menores-en-lima-reniec-habilitara-atencion-especial-este-domingo-20-y-27-de-diciembre-de-cara-a-la-matricula-escolar-991206",
+   "fecha": "2026-12-18T23:30:05Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f0f161b8e277",
+   "titulo": "Martín Vizcarra: PJ confirma su condena de 14 años de prisión por caso Lomas de Ilo y Hospital de Moquegua",
+   "resumen": "La Tercera Sala Penal de Apelaciones Nacional rechazó los recursos presentados por la defensa del expresidente y descartó el pedido de prescripción. La resolución también mantuvo su inhabilitación por nueve años para ejercer cargos públicos, aunque modificó los montos de las sanciones económicas.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/18/martin-vizcarra-poder-judicial-confirma-su-condena-de-14-anos-de-prision-por-caso-lomas-de-ilo-y-hospital-de-moquegua-hnews-317808",
+   "fecha": "2026-12-18T23:20:52Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lomas",
+     "ubigeo": "040311",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -74.85136,
+     "lat": -15.56971,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "c1a4f5b07416",
+   "titulo": "El distrito de Lima donde más miedo da caminar: SJL llega al 96,5% de percepción de inseguridad",
+   "resumen": "El ranking ubica a San Juan de Lurigancho en el primer lugar: casi todos los encuestados registran temor al andar por sus calles. Le siguen Santa Anita (96,4%), Carabayllo (94,7%) y Villa María del Triunfo (94%).",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/18/el-distrito-de-lima-donde-mas-miedo-da-caminar-sjl-llega-al-965-de-percepcion-de-inseguridad-414594",
+   "fecha": "2026-12-18T23:20:31Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "San Juan de Lurigancho",
+     "ubigeo": "150132",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.01003,
+     "lat": -12.02963,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Santa Anita",
+     "ubigeo": "150137",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.97137,
+     "lat": -12.04378,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Carabayllo",
+     "ubigeo": "150106",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02695,
+     "lat": -11.89017,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Villa María del Triunfo",
+     "ubigeo": "150143",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.94361,
+     "lat": -12.16248,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "203ccdbe9767",
+   "titulo": "Exconsejero de Moquegua saluda ratificación de condena a Vizcarra",
+   "resumen": "El exconsejero regional de Moquegua, Luis Miguel Caya señaló que la decisión del Poder Judicial representa un acto de justicia para la población de Moquegua y recordó que el proyecto Lomas de Ilo continúa sin funcionar.",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/exconsejero-moquegua-saluda-ratificacion-condena-vizcarra-n496959",
+   "fecha": "2026-12-18T23:18:40Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Lomas",
+     "ubigeo": "040311",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -74.85136,
+     "lat": -15.56971,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "bc5ef722e052",
+   "titulo": "Renuncia de presidente electo de Emsapuno genera incertidumbre sobre la conducción de la empresa de agua",
+   "resumen": "Lucio Ávila renuncia irrevocablemente a Emsapuno por motivos personales antes de asumir la presidencia y deja pendiente la conducción de la empresa de agua de Puno",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/renuncia-de-presidente-electo-de-emsapuno-genera-incertidumbre-sobre-la-conduccion-de-la-empresa-de-agua/",
+   "fecha": "2026-12-18T23:17:46Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e289f254af09",
+   "titulo": "Fenómeno El Niño: ¿En qué región del Perú llueve más?",
+   "resumen": "La especialista en gestión de riesgos Elizabeth Silvestre señaló que Piura concentra los mayores registros de precipitaciones durante diciembre, aunque alertó que las lluvias también superan los valores habituales en otras zonas del país",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/18/fenomeno-el-nino-en-que-region-del-peru-llueve-mas/",
+   "fecha": "2026-12-18T23:16:29Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a9929c40d124",
+   "titulo": "Pacientes con dengue son atendidos en el piso en hospital de Trujillo por falta de camas ante aumento de casos",
+   "resumen": "Ante el incremento de pacientes, EsSalud desplegó cerca de 20 profesionales de salud desde Lima y habilitó nuevas camas hospitalarias para reforzar la atención en los establecimientos de Trujillo",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/18/pacientes-con-dengue-son-atendidos-en-el-piso-en-hospital-de-trujillo-por-falta-de-camas-ante-aumento-de-casos/",
+   "fecha": "2026-12-18T23:07:55Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130101",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "87201110d45e",
+   "titulo": "Poderosa reporta seis heridos tras nuevo ataque en concesión de Pataz",
+   "resumen": "La minera informó que seis agentes de seguridad privada fueron trasladados a Trujillo tras un ataque con explosivos en La Libertad. La empresa atribuyó el hecho a presuntos mineros ilegales. Seis agentes de seguridad privada resultaron heridos el 17 de diciembre de 2026 tras un ataque en una…",
+   "medio": "Rumbo Minero",
+   "medio_id": "rumbominero",
+   "url": "https://www.rumbominero.com/actualidad/poderosa-nuevo-ataque-en-concesion-de-pataz/",
+   "fecha": "2026-12-18T23:07:37Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pataz",
+     "ubigeo": "130800",
+     "precision": "provincia",
+     "provincia": "Pataz",
+     "departamento": "La Libertad",
+     "lon": -77.29604,
+     "lat": -8.275,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130101",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "1a77a36d90d7",
+   "titulo": "Trujillo: Óvalo La Marina llevará el nombre del papa León XIV",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/ovalo-la-marina-llevara-el-nombre-del-papa-leon-xiv-trujillo-la-libertad-peru-noticia/",
+   "fecha": "2026-12-18T23:01:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130101",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "4657a59936d2",
+   "titulo": "Rogers Valencia mantendrá las gestiones para abrir mercados",
+   "resumen": "Tres noticias económicas y de interés público ponen el foco en subastas, construcción y pagos estatales. Esto es lo que adelantan sus titulares. La Sunat prepara una subasta de 31 propiedades La entidad realizará en Lima el último remate del año. La oferta comprende 31 inmuebles, con precios que…",
+   "medio": "Diario Satélite",
+   "medio_id": "satelite",
+   "url": "https://satelite.pe/rogers-valencia-mantendra-las-gestiones-para-abrir-mercados",
+   "fecha": "2026-12-18T23:00:11Z",
+   "temas": [
+    "infraestructura",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "4bbf558622a3",
+   "titulo": "Martín Vizcarra: Poder Judicial confirma condena de 14 años contra expresidente",
+   "resumen": "Martín Vizcarra: Poder Judicial confirma condena de 14 años contra expresidente por los casos Lomas de Ilo y Hospital de Moquegua.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/politica/martin-vizcarra-poder-judicial-confirma-condena-de-14-anos-contra-expresidente-noticia/",
+   "fecha": "2026-12-18T22:56:13Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lomas",
+     "ubigeo": "040311",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -74.85136,
+     "lat": -15.56971,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ],
+   "grupo": "a587aba04d8a"
+  },
+  {
    "id": "a397c15c9069",
    "titulo": "«Feliz Navidark» llega a Arequipa con el regreso de Vértigo tras dos años fuera de los escenarios",
    "resumen": "En el cartel figuran Fobya y Bleu, además de una banda sorpresa que completará la programación en vivo.",
@@ -421,6 +2492,31 @@
     }
    ],
    "grupo": "1bd1c7b3a52a"
+  },
+  {
+   "id": "fb918d4fc04f",
+   "titulo": "Inician instalación de cámaras de seguridad en el mercado San José",
+   "resumen": "El mercado San José de Mollendo contará con un sistema de videovigilancia cuya instalación ya comenzó. El ingeniero Gianmarco Zevallos, residente de la obra, estimó que serán siete u ocho cámaras. “Se va a colocar una central donde se puedan revisar todas las grabaciones”, explicó. Una de las…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/inician-instalacion-de-camaras-de-seguridad-en-el-mercado-san-jose/",
+   "fecha": "2026-12-18T22:42:40Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mollendo",
+     "ubigeo": "040701",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
   },
   {
    "id": "487a7a66ba5d",
@@ -902,6 +2998,31 @@
    ]
   },
   {
+   "id": "03e4e7dd013f",
+   "titulo": "Consejo Regional suspende sesión por falta de cuórum y deja pendientes proyectos sociales y de vivienda",
+   "resumen": "La sesión extraordinaria N.° 29 del Consejo Regional de Moquegua, convocada este viernes 18 de diciembre, fue suspendida por falta de cuórum, debido a la inasistencia de la mayoría de sus integrantes. Tras realizarse un segundo llamado, únicamente estuvieron presentes el consejero delegado…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/consejo-regional-suspende-sesion-por-falta-de-cuorum-y-deja-pendientes-proyectos-sociales-y-de-vivienda/",
+   "fecha": "2026-12-18T21:37:56Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "15054b7e1e76",
    "titulo": "Senamhi advierte que Lima podría superar los 36 °C por El Niño y presenta escenarios climáticos para 2027",
    "resumen": "Además, se anticipan lluvias por encima de lo habitual, aunque no alcanzarán niveles históricos. Se busca fortalecer la preparación de las autoridades ante estos eventos climáticos.",
@@ -1083,6 +3204,118 @@
      "lat": -5.1524,
      "confianza": 0.7,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "9fda55cd0a6d",
+   "titulo": "Lago Titicaca pierde 69 centímetros y ríos de Puno registran déficit de caudal de hasta 80 %",
+   "resumen": "Senamhi advierte que las altas temperaturas y la reducción de los caudales incrementan el riesgo de déficit hídrico en la región El director regional del Senamhi, Sixto Flores Sancho, informó que el nivel del lago Titicaca descendió 69 centímetros desde el 27 de abril hasta diciembre de 2026. Esta…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/lago-titicaca-pierde-69-centimetros-y-rios-de-puno-registran-deficit-de-caudal-de-hasta-80/",
+   "fecha": "2026-12-18T21:29:59Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "189251b3368e",
+   "titulo": "Azángaro culmina construcción de moderno laboratorio para análisis y control de calidad del agua",
+   "resumen": "La EPS Nor-Puno concluyó una obra valorizada en más de S/ 624 mil que permitirá fortalecer los análisis fisicoquímicos y microbiológicos La EPS Nor-Puno de Azángaro culminó al 100 % el proyecto de mejoramiento de los servicios operativos institucionales de su laboratorio de análisis de agua, obra…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/azangaro-culmina-construccion-de-moderno-laboratorio-para-analisis-y-control-de-calidad-del-agua/",
+   "fecha": "2026-12-18T21:29:58Z",
+   "temas": [
+    "agua",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Azángaro",
+     "ubigeo": "210201",
+     "precision": "distrito",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.19543,
+     "lat": -14.90818,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "aff2ddc8573f",
+   "titulo": "Productores de Azángaro cuestionan calidad genética de reproductores entregados por proyecto Llamas",
+   "resumen": "Beneficiarios expresan preocupación por las características de los ejemplares y piden explicaciones sobre los criterios de selección Productores de camélidos sudamericanos de la provincia de Azángaro expresaron su preocupación por la calidad de los ejemplares machos entregados en el marco del…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/productores-de-azangaro-cuestionan-calidad-genetica-de-reproductores-entregados-por-proyecto-llamas/",
+   "fecha": "2026-12-18T21:29:56Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Azángaro",
+     "ubigeo": "210200",
+     "precision": "provincia",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.19543,
+     "lat": -14.90818,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "6a3b6c492b9e",
+   "titulo": "Adulto mayor es encontrado sin vida en vivienda de la Pampa Inalámbrica",
+   "resumen": "Un adulto mayor de aproximadamente 82 años fue encontrado sin vida la mañana de este viernes 18 de diciembre en una vivienda ubicada en la manzana I, lote 10, del sector Siglo XXI, en la Pampa Inalámbrica, en Ilo. Se trata de Leoncio Ruiz Caro, quien vivía solo y tenía dificultades para…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/adulto-mayor-es-encontrado-sin-vida-en-vivienda-de-la-pampa-inalambrica/",
+   "fecha": "2026-12-18T21:29:25Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180301",
+     "precision": "distrito",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.7,
+     "principal": true
     }
    ]
   },
@@ -2125,6 +4358,42 @@
    ]
   },
   {
+   "id": "e97f844ace82",
+   "titulo": "Mujeres de Moquegua reciben reconocimiento y juramentan en el programa Parlamento Mujer",
+   "resumen": "Una ceremonia de juramentación y reconocimiento a mujeres líderes de Moquegua se realizó en el auditorio de la Municipalidad Provincial de Mariscal Nieto, como parte del programa Parlamento Mujer. La actividad contó con la participación de la diputada Graciela Chipana Condori, quien impuso las…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/mujeres-de-moquegua-reciben-reconocimiento-y-juramentan-en-el-programa-parlamento-mujer/",
+   "fecha": "2026-12-18T20:01:41Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Mariscal Nieto",
+     "ubigeo": "180100",
+     "precision": "provincia",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "9de04fc1c2a5",
    "titulo": "Huancavelica: deslizamiento de cerro deja al menos 21 fallecidos y continúa búsqueda de desaparecidos",
    "resumen": "",
@@ -3086,6 +5355,54 @@
      "lat": -16.58562,
      "confianza": 0.9,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "b3f3560b1957",
+   "titulo": "MTC actualiza registro de ferrocarriles de Ilo, Cuajone y Mollendo",
+   "resumen": "El Ministerio de Transportes y Comunicaciones (MTC) actualizó la relación de vías férreas que forman parte del Sistema Ferroviario Nacional bajo su competencia, incluyendo los tramos vinculados con las operaciones mineras de Ilo y Cuajone, en Moquegua, así como las conexiones ferroviarias de…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/mtc-actualiza-registro-de-ferrocarriles-de-ilo-cuajone-y-mollendo/",
+   "fecha": "2026-12-18T18:01:18Z",
+   "temas": [
+    "transporte",
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Mollendo",
+     "ubigeo": "040701",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.7,
+     "principal": false
     }
    ]
   },
