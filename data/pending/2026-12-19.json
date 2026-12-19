@@ -2,6 +2,832 @@
  "fecha": "2026-12-19",
  "noticias": [
   {
+   "id": "81ce57ea4950",
+   "titulo": "Argentina: Senado aprueba proyecto del súper RIGI y ambientalistas alertan riesgos para el agua y la energía",
+   "resumen": "El Senado de Argentina aprobó la noche del jueves el proyecto conocido como súper RIGI (Régimen de Incentivos para Grandes Inversiones). Esta iniciativa impulsada por el gobierno de Javier Milei busca atraer más inversiones en nuevas industrias e infraestructura digital. Debido a la incorporación…",
+   "medio": "Mongabay Latam",
+   "medio_id": "mongabay",
+   "url": "https://es.mongabay.com/short-article/2026/12/senado-argentino-aprueba-proyecto-super-rigi-alertan-riesgos-agua-territorios/",
+   "fecha": "2026-12-19T19:54:27Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a168272929ad",
+   "titulo": "Hallan la cámara funeraria del faraón Sahura en Abusir tras 190 años de error",
+   "resumen": "Arqueólogos egipcios y alemanes identificaron la cámara funeraria original del faraón Sahura en la pirámide de Abusir, la mayor documentada de las dinastías V y VI, con fragmentos de su sarcófago de basalto.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/cultura/camara-funeraria-faraon-sahura-abusir",
+   "fecha": "2026-12-19T19:40:06Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "f840d9464c12",
+   "titulo": "Verano 2027 será uno de los más calurosos: Lima podría superar los 36 °C y el norte alcanzaría los 40 °C",
+   "resumen": "El Senamhi advierte sobre lluvias intensas entre enero y marzo, con acumulados de hasta 300 mm en Tumbes y Piura. Se esperan caudales altos en varios ríos del país.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/19/verano-2027-sera-uno-de-los-mas-calurosos-lima-podria-superar-los-36-c-y-el-norte-alcanzaria-los-40-c-1072265",
+   "fecha": "2026-12-19T19:33:26Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.21,
+     "principal": true
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a0166ba58fc5",
+   "titulo": "Juegos Magisteriales Pisco 2026 reunieron a instituciones educativas",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/juegos-magisteriales-pisco-2026-reunieron-a-instituciones-educativas-noticia/",
+   "fecha": "2026-12-19T19:32:46Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "83ec301810a8",
+   "titulo": "¿Por qué se moverán incluso los feriados de los viernes en 2027? La respuesta del MTPE",
+   "resumen": "Los feriados cambiarán en 2027. Si caen martes a viernes se moverán a los lunes. Esto aplicará a siete de estas fechas libres, las otras once se mantendrán tal cual",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/por-que-se-moveran-incluso-los-feriados-de-los-viernes-en-2027-la-respuesta-del-mtpe/",
+   "fecha": "2026-12-19T19:24:44Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "3d556c4a8d4e",
+   "titulo": "Lima es un horno: temperatura supera los 31 °C, similar a las de Piura, Chiclayo y Trujillo, según el Senamhi",
+   "resumen": "La estación Campo de Marte registró 31,3 °C al mediodía de este sábado. Según el Senamhi, la temperatura fue similar a la reportada en Trujillo, Chiclayo y Piura, donde también se superaron los 31 °C.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/lima-es-un-horno-temperatura-supera-los-31-0c-similar-a-las-de-piura-chiclayo-y-trujillo-segun-el-senamhi-noticia-1723565",
+   "fecha": "2026-12-19T19:06:10Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130101",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.15,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d15a76e0b4eb",
+   "titulo": "Fenómeno El Niño: a contrarreloj, regiones azotadas por emergencia climática inician transferencia",
+   "resumen": "La proximidad de las lluvias pone en riesgo la capacidad de respuesta de las nuevas administraciones. Especialista advierte que el cambio de autoridades, la pérdida de recursos presupuestales y las tensiones políticas con el Ejecutivo podrían agravar la emergencia climática.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/19/fenomeno-el-nino-segunda-vuelta-electoral-retrasa-la-transferencia-de-cuatro-gobiernos-regionales-del-norte-hnews-1041876",
+   "fecha": "2026-12-19T19:05:28Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "cbdb89429fb7",
+   "titulo": "Advierten que la violencia entre escolares debe corregirse y exigen hacer respetar las normas de convivencia",
+   "resumen": "Abogado Jacinto Ticona cuestiona las agresiones entre estudiantes y exhorta a las instituciones educativas a intervenir oportunamente para evitar que estos hechos se conviertan en prácticas habituales Frente a los recientes hechos de violencia protagonizados por escolares en instituciones…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/advierten-que-la-violencia-entre-escolares-debe-corregirse-y-exigen-hacer-respetar-las-normas-de-convivencia/",
+   "fecha": "2026-12-19T19:01:59Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "ec2ce2318d60",
+   "titulo": "Recomiendan consumir productos andinos para mantener una alimentación saludable ante el alza de precios",
+   "resumen": "Especialista en alimentación bioenergética aconseja priorizar quinua, habas, cebada, trigo, chuño y tarwi como alternativas nutritivas y económicas frente a los alimentos ultraprocesados Ante el incremento de los precios de algunos alimentos y la posible afectación de la producción agrícola por el…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/recomiendan-consumir-productos-andinos-para-mantener-una-alimentacion-saludable-ante-el-alza-de-precios/",
+   "fecha": "2026-12-19T19:01:55Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "450d28561b3a",
+   "titulo": "Congreso: publicación de la Ley MAPE marca un paso importante para el país",
+   "resumen": "El Congreso de la República afirmó hoy que la publicación de la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE), constituye un paso importante para el país.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-congreso-publicacion-de-ley-mape-marca-un-paso-importante-para-pais-1104387.aspx",
+   "fecha": "2026-12-19T19:00:00Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "e09363365922",
+   "titulo": "Alborada se une a Otter y Javier Areda en “Etnotechno”, un EP que fusiona quechua y Hard Techno",
+   "resumen": "La agrupación andina participa en “Etnotechno”, un EP que mezcla electrónica de alta intensidad, voces ancestrales y referencias a la cosmovisión peruana",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/alborada-se-une-a-otter-y-javier-areda-en-etnotechno-un-ep-que-fusiona-quechua-y-hard-techno/",
+   "fecha": "2026-12-19T18:58:50Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "7c57aa02e0fd",
+   "titulo": "Defensor del Pueblo toma posición a favor de López Aliaga en demanda de la MML ante el TC",
+   "resumen": "La demanda busca anular el criterio del JNE y la proclamación de Jeanette Alonzo, permitiendo que Rafael López Aliaga asuma la alcaldía, quien fue primer regidor.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/19/defensoria-pide-al-tc-declarar-fundada-la-demanda-de-la-mml-que-busca-avalar-la-reeleccion-encubierta-de-lopez-aliaga-hnews-956422",
+   "fecha": "2026-12-19T18:58:08Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "3d003b60895e",
+   "titulo": "Carl Sagan y el peregrinaje en Ithaca: cómo el divulgador de “Cosmos” sigue conquistando a generaciones a 30 años de su partida",
+   "resumen": "A treinta años de la muerte del astrónomo de la Universidad de Cornell y popular divulgador, Ithaca recuerda a su vecino más ilustre con visitas a su tumba y un sistema solar que articula la ciudad.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/eldominical/carl-sagan-y-el-peregrinaje-en-ithaca-como-el-divulgador-de-cosmos-sigue-conquistando-a-generaciones-a-30-anos-de-su-partida-noticia/",
+   "fecha": "2026-12-19T18:43:56Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "0e4cdc742567",
+   "titulo": "Modelo de OnlyFans acusada de robar a hombres adinerados fue condenada a cuatro años de prisión",
+   "resumen": "La modelo de 29 años utilizaba aplicaciones de citas para acercarse a sus víctimas.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/famosos/celebridades/mia-ventura-la-modelo-de-onlyfans-que-estafaba-a-hombres-adinerados-fue-condenada-a-prision-noticia-1723564",
+   "fecha": "2026-12-19T18:32:06Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "46aa3f7d48b3",
+   "titulo": "Arequipa se consolida como el segundo destino universitario del Perú",
+   "resumen": "La formación del talento profesional del Perú no se concentra solo en Lima. Según un informe del Centro de Análisis de Políticas Públicas en Educación Superior (CAPPES), elaborado con datos del Sistema de Información Universitaria (SIU) de la Sunedu, Lima y Callao reciben el 49.7% de las…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-arequipa-se-consolida-como-segundo-destino-universitario-del-peru-1104398.aspx",
+   "fecha": "2026-12-19T18:31:56Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.18,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "40fb971dd4f8",
+   "titulo": "Sigue temblor en Perú hoy, sábado 19 de diciembre: Sismos vía IGP, epicentro y magnitud",
+   "resumen": "El Instituto Geofísico del Perú continúa monitoreando la actividad sísmica en el país. Conoce el último reporte, su epicentro, magnitud y profundidad.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/sigue-temblor-hoy-en-peru-sismos-en-vivo-reportes-del-igp-epicentro-y-magnitud-tdpe-noticia/",
+   "fecha": "2026-12-19T18:28:00Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "bfb197e5a421",
+   "titulo": "Guty Carrera afirmó que no quería pasar su vida en Esto es Guerra y cuestiona a los concursantes históricos: “Ya hagan otra cosa”",
+   "resumen": "Tras ganar Top Chef famoso, el ex chico reality recordó por qué decidió alejarse del formato y habló de su etapa junto a Nicola Porcella y Yaco Eskenazi",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/guty-carrera-afirmo-que-no-queria-pasar-su-vida-en-esto-es-guerra-y-cuestiona-a-los-concursantes-historicos-ya-hagan-otra-cosa/",
+   "fecha": "2026-12-19T18:24:08Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "96eedad1ae77",
+   "titulo": "Perú sigue importando plantas de arándano de Chile: Autorizan ingreso de 30 mil para enero de 2027",
+   "resumen": "Empresas peruanas sigue abasteciéndose de la planta para impulsar la industria local y exportadora de arándanos",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/peru-sigue-importando-plantas-de-arandano-de-chile-autorizan-ingreso-de-30-mil-para-enero-de-2027/",
+   "fecha": "2026-12-19T18:17:51Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "5c29cce7b749",
+   "titulo": "\"La puerta de salida ahora está más cerrada todavía\" para Endrick, dice José Mourinho",
+   "resumen": "El entrenador del Real Madrid José Mourinho descartó este sábado cualquier posibilidad de que Endrick abandone el club blanco en el mercado de enero, dos días después de que el joven delantero brasileño mostrara su deseo de cambiar de equipo en busca de más minutos de juego.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-la-puerta-salida-ahora-esta-mas-cerrada-todavia-para-endrick-dice-jose-mourinho-1104395.aspx",
+   "fecha": "2026-12-19T18:17:42Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "010d22db51ea",
+   "titulo": "Explora Pacaya Samiria: la aventura amazónica que se vive de la mano de las comunidades",
+   "resumen": "Navegar hacia el corazón de la Amazonía, acompañar a las crías de taricaya en su regreso al río y aprender de las familias que las protegen. Esa es parte de la experiencia que propone “Explora Pacaya Samiria”, campaña lanzada por el Ministerio del Ambiente (Minam), a través del Servicio Nacional…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-explora-pacaya-samiria-aventura-amazonica-se-vive-de-mano-las-comunidades-1104394.aspx",
+   "fecha": "2026-12-19T18:17:20Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a971df367566",
+   "titulo": "Piden ayuda para que joven con fracturas en el pie sea recibido en hospital con especialidad de cirugía plástica",
+   "resumen": "Rotafono de RPP | César contó que su hijo sufrió un accidente automovilístico el pasado 29 de noviembre, producto de ello, el joven de 20 años sufrió fracturas en el peroné y tibia y necesita ser operado de urgencia.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/rotafono/servicios-publicos/piden-ayuda-para-que-joven-con-fracturas-en-el-pie-sea-recibido-en-hospital-con-especialidad-de-cirugia-plastica-noticia-1723562",
+   "fecha": "2026-12-19T18:14:12Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "1216bf832e40",
+   "titulo": "¿Cómo se transmite la leptospirosis de los animales a las personas?",
+   "resumen": "Las lluvias, inundaciones y acumulaciones de agua pueden incrementar la exposición a enfermedades infecciosas como la leptospirosis. Ante este escenario, el Seguro Social de Salud (EsSalud) recomendó reforzar las medidas de higiene en los hogares y tener especial cuidado con las mascotas, debido a…",
+   "medio": "El Tiempo",
+   "medio_id": "eltiempo",
+   "url": "https://eltiempo.pe/salud/como-se-transmite-la-leptospirosis-de-los-animales-a-las-personas/",
+   "fecha": "2026-12-19T18:00:41Z",
+   "temas": [
+    "agua",
+    "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "58bf44055029",
+   "titulo": "ONP registra a 2,180 pensionistas mayores de 100 años en todo el país",
+   "resumen": "Los peruanos con un siglo de historia son prueba de que la esperanza de vida en el país ha crecido: 2,180 pensionistas con más de 100 años registra la Oficina de Normalización Previsional (ONP). El servicio Pensionista Centenario no solo visita en días especiales a los 1,614 integrantes del…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-onp-registra-a-2180-pensionistas-mayores-100-anos-todo-pais-1104391.aspx",
+   "fecha": "2026-12-19T18:00:36Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "ae66ca4d0bc1",
+   "titulo": "Minjusdh dialogó con representantes de organizaciones de capellanía penitenciaria",
+   "resumen": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, junto al primer vicepresidente del Senado de la República, Alejandro Muñante, sostuvo una reunión de trabajo con representantes de las organizaciones de capellanía penitenciaria.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-minjusdh-dialogo-representantes-organizaciones-capellania-penitenciaria-1104383.aspx",
+   "fecha": "2026-12-19T18:00:01Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "9841d29c06be",
+   "titulo": "Campaña contra el dengue llegará a hoteles y restaurantes de Lima, Piura, Tumbes y otras regiones",
+   "resumen": "La estrategia incluye visitas preventivas a hoteles y restaurantes, orientación a turistas y capacitaciones para trabajadores del sector",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/peru/campana-contra-el-dengue-llegara-a-hoteles-y-restaurantes-de-lima-piura-tumbes-y-otras-regiones-noticia/",
+   "fecha": "2026-12-19T17:59:28Z",
+   "temas": [
+    "salud",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.21,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e9f6752f3e57",
+   "titulo": "Radio Onda Azul presentará su Calendario 2027 con dos expresiones emblemáticas de la cultura puneña",
+   "resumen": "La propuesta busca revalorar las danzas declaradas Patrimonio Cultural y promover la identidad y las tradiciones de la región a través de sus dos modelos institucionales Con el propósito de promover la identidad, las tradiciones y la riqueza cultural de la región, Radio Onda Azul realizará este…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/radio-onda-azul-presentara-su-calendario-2027-con-dos-expresiones-emblematicas-de-la-cultura-punena/",
+   "fecha": "2026-12-19T17:58:12Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "9840a082c560",
+   "titulo": "Manchester City vence 2-1 al Hull City con un doblete de Haaland y no se baja de la pelea",
+   "resumen": "Dos goles de la estrella noruega Erling Haaland permitieron al Manchester City abrir el cerrojo del Hull City y ganar por 2-1 en su duelo de este sábado en la 16ª jornada de la Premier League, donde los Sky Blues presionan al líder Arsenal.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-manchester-city-vence-21-al-hull-city-un-doblete-haaland-y-no-se-baja-de-pelea-1104393.aspx",
+   "fecha": "2026-12-19T17:56:21Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "17835556e8ba",
+   "titulo": "El Vancouver Whitecaps de Kenji Cabrera es campeón de la MLS por primera vez",
+   "resumen": "El Vancouver Whitecaps, club del futbolista peruano Kenji Cabrera, conquistó el viernes su primer título de la liga norteamericana (MLS) al vencer en la final por 1-0 al New England Revolution.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-el-vancouver-whitecaps-kenji-cabrera-es-campeon-de-mls-primera-vez-1104392.aspx",
+   "fecha": "2026-12-19T17:43:37Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "fb4c15c12d60",
+   "titulo": "Keiko Fujimori sobre la Ley MAPE: El minero artesanal tiene hoy al Estado al lado suyo",
+   "resumen": "La presidenta Keiko Fujimori promulgó la tarde de ayer en Palacio de Gobierno la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE), que establece un nuevo marco normativo para culminar la formalización de los pequeños productores mineros y mineros artesanales. Señaló que la nueva…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/19/keiko-fujimori-sobre-la-ley-mape-el-minero-artesanal-tiene-hoy-al-estado-al-lado-suyo/",
+   "fecha": "2026-12-19T17:43:23Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "17c568dac067",
+   "titulo": "JNE aprueba el cronograma electoral de Elecciones Municipales Complementarias 2027",
+   "resumen": "El Jurado Nacional de Elecciones (JNE) aprobó el cronograma electoral para el proceso de Elecciones Municipales Complementarias 2027 en 14 circunscripciones distritales donde no pudieron elegirse alcaldes ni regidores debido a la declaración de nulidad de los comicios del 4 de octubre.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-jne-aprueba-cronograma-electoral-elecciones-municipales-complementarias-2027-1104386.aspx",
+   "fecha": "2026-12-19T17:30:00Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "ab159f914004",
+   "titulo": "¿Qué fiesta costumbrista del Perú celebra la Navidad y es las más prolongada del orbe?",
+   "resumen": "La Navidad es una de las celebraciones más esperadas del calendario y en cada región del Perú se festeja de una manera muy especial. De todas las efemérides del nacimiento de Jesús, hay una que destaca por ser la más prolongada del orbe y donde resalta una fiesta protagonizada por una danza…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-que-fiesta-costumbrista-del-peru-celebra-navidad-y-es-las-mas-prolongada-del-orbe-1104302.aspx",
+   "fecha": "2026-12-19T17:30:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "6f84743d4624",
+   "titulo": "Gobierno promulga Ley Mape y seguirá formalizando a mineros tras cierre del Reinfo en 2027",
+   "resumen": "El Perú le dice adiós al Reinfo. Pero la Ley Mape sí seguirá formalizando a mineros informales, pero bajo estándares más estrictos, asegura el Gobierno",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/gobierno-promulga-ley-mape-y-seguira-formalizando-a-mineros-tras-cierre-del-reinfo-en-2027/",
+   "fecha": "2026-12-19T17:28:03Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "d0ba9fc18412",
+   "titulo": "Mujer que disparó contra la casa de Rihanna utilizó ChatGPT para planear el ataque",
+   "resumen": "Nuevos documentos exponen las consultas que realizó la mujer investigada y el estremecedor testimonio de la cantante sobre el ataque a su vivienda.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/famosos/celebridades/tiroteo-en-casa-de-rihanna-lo-que-consulto-la-acusada-en-chatgpt-antes-del-ataque-noticia-1723552",
+   "fecha": "2026-12-19T17:21:36Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "196b6100167c",
+   "titulo": "MTPE actualiza plataforma digital para registrar contratos de trabajadores del hogar",
+   "resumen": "El Ministerio de Trabajo y Promoción del Empleo (MTPE) aprobó la versión 2.0 de la plataforma digital VILMA, que permitirá facilitar a empleadores y trabajadores del hogar la revisión, suscripción y obtención de sus contratos laborales, mediante nuevas funcionalidades orientadas a simplificar…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-mtpe-actualiza-plataforma-digital-para-registrar-contratos-trabajadores-del-hogar-1104388.aspx",
+   "fecha": "2026-12-19T17:20:25Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "07d376d4b4b7",
+   "titulo": "Heber López pide a Comisión de Ética reconsiderar suspensión de 120 días",
+   "resumen": "La defensa legal del diputado Heber López presentó un recurso de reconsideración ante la Comisión de Ética Parlamentaria de la Cámara de Diputados para solicitar la revisión del informe final que recomienda su suspensión por 120 días de legislatura. El documento, suscrito por los abogados Elio…",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/politica/congreso/heber-lopez-pide-a-comision-de-etica-reconsiderar-suspension-de-120-dias-ultimas-noticia/",
+   "fecha": "2026-12-19T17:19:53Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "8d282507aa23",
+   "titulo": "El barrio del movimiento: José Carlos Yrigoyen reseña el poemario “Sullorqui”",
+   "resumen": "“‘Sullorqui’ es un libro juguetón, mucho más pensado de lo que aparenta”, escribe el crítico de “El Comercio”.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/eldominical/resenas/jose-carlos-yrigoyen-resena-el-poemario-sullorqui-de-mirko-lauer-noticia/",
+   "fecha": "2026-12-19T17:01:12Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "1d084c566996",
+   "titulo": "EsSalud Ica fortalece su capacidad asistencial con el pase de 39 trabajadores a CAS Regular",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/essalud-ica-fortalece-su-capacidad-asistencial-con-el-pase-de-39-trabajadores-a-cas-regular-noticia/",
+   "fecha": "2026-12-19T16:48:38Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "68e106e5ccd7",
+   "titulo": "Artesano Alberto Ayala convierte cajas de fósforos en pequeños retablos ayacuchanos",
+   "resumen": "Una caja de fósforos puede convertirse en un pequeño universo de historias. Esa es la propuesta del artesano ayacuchano Alberto Ayala, quien transforma estos objetos cotidianos en retablos en miniatura, elaborados completamente a mano y sin utilizar moldes. Presente en diferentes ferias de…",
+   "medio": "Diario Jornada",
+   "medio_id": "jornada",
+   "url": "https://jornada.com.pe/artesano-alberto-ayala-convierte-cajas-de-fosforos-en-pequenos-retablos-ayacuchanos/",
+   "fecha": "2026-12-19T16:43:20Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a31e9969482f",
+   "titulo": "“Ruta Navideña de Jaimito” continúa llegando a las zonas más alejadas de Pisco",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/ruta-navidena-de-jaimito-continua-llegando-a-las-zonas-mas-alejadas-de-pisco-noticia/",
+   "fecha": "2026-12-19T16:43:19Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "857c590a48aa",
+   "titulo": "Una memoria personal: Alonso Cueto escribe sobre Mario Vargas Llosa",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/eldominical/columna/una-memoria-personal-alonso-cueto-escribe-sobre-mario-vargas-llosa-noticia/",
+   "fecha": "2026-12-19T16:36:44Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "831efcc9e956",
+   "titulo": "Fenómeno El Niño: Mar peruano registra calentamiento sin precedentes y excede los 10°C de anomalía",
+   "resumen": "Además, el Enfen advierte que las lluvias del verano de 2027 podrían superar los récords de 1982-1983 y 1997-1998, principalmente en la costa norte y central",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/peru/fenomeno-el-nino-mar-peruano-registra-calentamiento-sin-precedentes-y-sobrepasa-los-10c-de-anomalia-noticia/",
+   "fecha": "2026-12-19T16:33:48Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "5cab87323541",
+   "titulo": "Aldo Miyashiro confirmó la muerte de su hermano y lamentó no haber pasado más tiempo con él: “Me queda el orgullo de llevar su sangre”",
+   "resumen": "El actor publicó una despedida en redes sociales para homenajear a Ricardo, a quien definió como su compañero y mejor amigo tras varios días de silencio",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/aldo-miyashiro-confirmo-la-muerte-de-su-hermano-y-lamento-no-haber-pasado-mas-tiempo-con-el-me-queda-el-orgullo-de-llevar-su-sangre/",
+   "fecha": "2026-12-19T16:29:04Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "6ca1cfa1ccdf",
+   "titulo": "Reniec abre seis sedes este domingo 20 de diciembre para tramitar el DNI de menores: conoce dónde atenderán",
+   "resumen": "Las campañas dominicales ofrecen una alternativa para que las familias regularicen la documentación de sus hijos antes de terminar el año",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/reniec-abre-seis-sedes-este-domingo-20-de-diciembre-para-tramitar-el-dni-de-menores-conoce-donde-atenderan/",
+   "fecha": "2026-12-19T16:24:39Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "311ca91af366",
+   "titulo": "Cámara de Diputados envía a la PCM proyecto para que el Senamhi acceda a información meteorológica privada ante El Niño",
+   "resumen": "El decreto impulsado por el presidente de la Cámara de Diputados, Oscar Reto, limita el pedido de información técnica a emergencias climáticas declaradas y busca dar pronósticos más precisos a regiones y municipios.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/19/camara-de-diputados-envia-a-la-pcm-proyecto-para-que-el-senamhi-acceda-a-informacion-meteorologica-privada-ante-el-nino-hnews-417316",
+   "fecha": "2026-12-19T16:21:04Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "63ba218da426",
+   "titulo": "Jaime Delgado criticó la conducta de Heber López tras ser suspendido por la Comisión de Ética: \"Que no baje el nivel de desprestigio\"",
+   "resumen": "El senador de Ahora Naciónal señaló a RPP que el diputado Heber López tendrá problemas no solo en el Congreso, sino también en la vía judicial.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/politica/congreso/jaime-delgado-critico-la-conducta-de-heber-lopez-tras-ser-suspendido-por-la-comision-de-etica-que-no-baje-el-nivel-de-desprestigio-noticia-1723539",
+   "fecha": "2026-12-19T16:20:56Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "b6b398cc65a3",
+   "titulo": "Aiko Harumi: Capturan al presunto feminicida y confiesa por qué mató a la exreina de belleza y cómo ocultó el crimen",
+   "resumen": "El principal investigado habría confesado el asesinato y señalado a quienes lo ayudaron después del ataque. La necropsia del cuerpo hallado en un basural determinó que Aiko Harumi murió por asfixia por estrangulamiento.",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/aiko-harumi-capturan-al-presunto-feminicida-y-confiesa-por-que-mato-a-la-exreina-de-belleza-y-como-oculto-el-crimen/",
+   "fecha": "2026-12-19T16:20:01Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "5597e0e34ac1",
+   "titulo": "Heber López: Cámara de Diputados convoca a pleno el 21 de diciembre para debatir suspensión de 120 días",
+   "resumen": "La Oficialía Mayor de la Cámara de Diputados citó a los legisladores para una sesión del Pleno programada para el lunes 21 de diciembre al mediodía. El único punto en la agenda del día será el informe final de la Comisión de Ética Parlamentaria que solicita suspender por 120 días al diputado Heber…",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/politica/congreso/heber-lopez-camara-de-diputados-convoca-a-pleno-el-21-de-diciembre-para-debatir-suspension-de-120-dias-ultimas-noticia/",
+   "fecha": "2026-12-19T16:10:44Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "12560cb31429",
+   "titulo": "Julio Velarde destaca al sol peruano: Se depreció menos en la región frente a la volatilidad del dólar",
+   "resumen": "En el último reporte de inflación del año Julio Velarde resaltó la estabilidad del sol peruano, en un año en que el dólar ha sufrido mayor volatilidad",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/julio-velarde-destaca-al-sol-peruano-se-deprecio-menos-en-la-region-frente-a-la-volatilidad-del-dolar/",
+   "fecha": "2026-12-19T16:09:41Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "2c0378ecfd87",
+   "titulo": "Heber López: convocan pleno para el lunes 21 donde evaluarán informe final sobre diputado",
+   "resumen": "La Presidencia de la Cámara de Diputados convocó a un pleno para este lunes 21 de diciembre, a las 12:00 horas, para debatir y votar el informe de la Comisión de Ética respecto al caso del diputado Heber López. Como se recuerda, la tarde de ayer, la Comisión de Ética de la Cámara de Diputados…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/19/heber-lopez-convocan-pleno-para-el-lunes-21-donde-evaluaran-informe-final-sobre-diputado/",
+   "fecha": "2026-12-19T16:00:11Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "4e31af8ded7d",
+   "titulo": "¿Tienes un perro en casa? EsSalud explica cómo prevenir la leptospirosis y evitar el contagio a la familia",
+   "resumen": "Aunque muchas familias consideran a sus perros parte del hogar, no siempre conocen los riesgos de enfermedades que pueden transmitirse entre animales y personas. EsSalud brinda recomendaciones para cuidar a las mascotas y evitar la exposición a la bacteria que causa la leptospirosis.",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/tienes-un-perro-en-casa-essalud-explica-como-prevenir-la-leptospirosis-y-evitar-el-contagio-a-la-familia/",
+   "fecha": "2026-12-19T15:59:12Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "78a600102b8f",
+   "titulo": "Pulso Micsterioso. Poesía escolar que late",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/cultura/pulso-micsterioso-poesia-escolar-que-late-la-libertad-peru-noticia/",
+   "fecha": "2026-12-19T15:40:09Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "d13325132f78",
+   "titulo": "Alimentos y bebidas para combatir el dengue y evitar cuágulos sanguinios, según EsSalud",
+   "resumen": "La hidratación es fundamental durante la enfermedad, pero también importa qué alimentos se incorporan a la dieta",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/19/alimentos-y-bebidas-para-combatir-el-dengue-y-evitar-cuagulos-sanguinios-segun-essalud/",
+   "fecha": "2026-12-19T15:37:40Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": []
+  },
+  {
    "id": "1187e2973719",
    "titulo": "Brasil protege otras 44 mil hectáreas para conservar al jaguar en el Pantanal, el humedal con la mayor densidad de estos felinos en el mundo",
    "resumen": "El estado brasileño de Mato Grosso creó dos nuevos refugios de vida silvestre para proteger al jaguar (Panthera onca) en el Pantanal, el humedal que alberga la mayor densidad de estos felinos en el mundo. Las áreas protegidas cubren alrededor de 44 200 hectáreas y completan el último tramo de un…",
@@ -342,6 +1168,19 @@
    "lugares": []
   },
   {
+   "id": "dff3cc4752ee",
+   "titulo": "Falleció José Mendoza, pareja de Carla García desde hace casi diez años",
+   "resumen": "El médico oftalmólogo José Antonio Mendoza Arredondo, pareja de Carla García, falleció, según informó la clínica Oftalmosalud a través de un comunicado difundido en sus redes sociales. El anuncio fue compartido por el periodista Beto Ortiz en Instagram y generó mensajes de condolencias dirigidos a…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/19/fallecio-jose-mendoza-pareja-de-carla-garcia-desde-hace-casi-diez-anos/",
+   "fecha": "2026-12-19T14:10:52Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
    "id": "2a0f1c113c44",
    "titulo": "Corte de agua para este lunes 21 de diciembre por más de 10 horas: conoce cuáles son las zonas afectadas",
    "resumen": "La suspensión responde a trabajos de mantenimiento y mejoramiento de las redes de distribución del servicio. La interrupción no afectará necesariamente a todos los vecinos de los distritos incluidos en el cronograma, sino a zonas específicas",
@@ -443,6 +1282,19 @@
    "fecha": "2026-12-19T13:20:12Z",
    "temas": [
     "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "43d9506079d0",
+   "titulo": "Ranking Disco Onda Azul 2026 conectó con miles de oyentes por radio y plataformas digitales",
+   "resumen": "La jornada musical reunió a los programas de Edu Entretenimiento, entregó reconocimientos a artistas destacados y contó con regalos y una activa participación del público Con música, alegría, regalos y una activa participación de los oyentes, se desarrolló el Ranking Disco Onda Azul 2026, una…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/ranking-disco-onda-azul-2026-conecto-con-miles-de-oyentes-por-radio-y-plataformas-digitales/",
+   "fecha": "2026-12-19T13:09:21Z",
+   "temas": [
+    "otros"
    ],
    "lugares": []
   },
@@ -865,6 +1717,19 @@
    "lugares": []
   },
   {
+   "id": "69f032d88465",
+   "titulo": "La Navidad mueve la economía, pero El Niño pasará factura",
+   "resumen": "COMERCIANTES ESPERAN MEJOREN LAS VENTAS La Navidad es mucho más que una temporada de celebraciones",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/19/la-navidad-mueve-la-economia-pero-el-nino-pasara-factura/",
+   "fecha": "2026-12-19T05:11:00Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
    "id": "31a40e7a6724",
    "titulo": "Balance de fin de año: el Gobierno frente a un Niño extremo y la delincuencia",
    "resumen": "En su columna de balance de fin de año, Enrique Castillo sostiene que el Gobierno debe prepararse con un equipo de especialistas para enfrentar un Fenómeno de El Niño extremo, la delincuencia y la corrupción en estados de emergencia.",
@@ -892,6 +1757,19 @@
    "lugares": []
   },
   {
+   "id": "fee910bfcd98",
+   "titulo": "MPA cede ambientes al CENEPRED para reforzar prevención de desastres",
+   "resumen": "El acuerdo tendrá una vigencia de cinco años y permitirá fortalecer la coordinación técnica y",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/19/mpa-cede-ambientes-al-cenepred-para-reforzar-prevencion-de-desastres/",
+   "fecha": "2026-12-19T05:10:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
    "id": "d0659381ba57",
    "titulo": "Mininter: Sucamec destruye más de 65 toneladas de pirotécnicos ilegales a nivel nacional",
    "resumen": "Sucamec destruyó más de 65 toneladas de pirotécnicos ilegales en 2026 y decomisó 2,6 toneladas entre noviembre y diciembre.",
@@ -899,6 +1777,19 @@
    "medio_id": "elcomercio",
    "url": "https://elcomercio.pe/lima/sucesos/mininter-sucamec-destruye-mas-de-65-toneladas-de-pirotecnicos-ilegales-a-nivel-nacional-ultimas-noticia/",
    "fecha": "2026-12-19T05:09:53Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "7900a960a628",
+   "titulo": "MIRÓ QUESADA, BRILLANTE FILÓSOFO DEL PERÚ",
+   "resumen": "Por Julio Lopera Quintanilla. (*) Francisco Miró Quesada Cantuarias, es una de las figuras más",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/19/miro-quesada-brillante-filosofo-del-peru/",
+   "fecha": "2026-12-19T05:08:00Z",
    "temas": [
     "otros"
    ],
@@ -914,6 +1805,19 @@
    "fecha": "2026-12-19T05:05:07Z",
    "temas": [
     "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "d70815bd51c8",
+   "titulo": "FBC Melgar lanza descuentos para su temporada 2027",
+   "resumen": "El FBC Melgar soltó los abonos para los hinchas que deseen asistir al estadio Monumental",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/19/fbc-melgar-lanza-descuentos-para-su-temporada-2027/",
+   "fecha": "2026-12-19T05:04:00Z",
+   "temas": [
+    "otros"
    ],
    "lugares": []
   },
