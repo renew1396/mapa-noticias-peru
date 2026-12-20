@@ -2,6 +2,860 @@
  "fecha": "2026-12-19",
  "noticias": [
   {
+   "id": "3e0f93e4b844",
+   "titulo": "Lima Metropolitana registra lluvias por desplazamiento de nubosidad de la sierra a la costa y reportan actividad eléctrica en Huarochirí",
+   "resumen": "El Senamhi informó que las precipitaciones, registradas la noche del 19 de diciembre en zonas del este, norte y sur de la capital, estuvieron asociadas al avance de nubosidad desde la sierra central",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/20/lima-metropolitana-registra-lluvias-por-desplazamiento-de-nubosidad-de-la-sierra-a-la-costa-y-reportan-actividad-electrica-en-huarochiri/",
+   "fecha": "2026-12-20T01:45:30Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "eba77469144b",
+   "titulo": "Lambayeque: Jorge Pérez y compañía en la mira por gastos",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-jorge-perez-y-compania-en-la-mira-por-gastos-noticia/",
+   "fecha": "2026-12-20T01:38:02Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140301",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.89526,
+     "lat": -6.70698,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "5130d4c05c80",
+   "titulo": "Huancavelica: deslizamiento en Ascensión deja 22 fallecidos y continúa búsqueda de desaparecidos",
+   "resumen": "El Gobierno Regional mantiene las labores de rescate con apoyo de 17 maquinarias pesadas y equipos especializados. Indeci reportó daños en 65 viviendas y 250 metros de una vía vecinal.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huancavelica/huancavelica-deslizamiento-en-ascension-deja-22-fallecidos-y-continua-busqueda-de-desaparecidos-noticia/",
+   "fecha": "2026-12-20T01:36:04Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ascensión",
+     "ubigeo": "090118",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97692,
+     "lat": -12.78526,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ],
+   "grupo": "9de04fc1c2a5"
+  },
+  {
+   "id": "ed9991ec7027",
+   "titulo": "En pésimo estado se encuentra la carretera Llata-Monzón a la altura del sector San Andrés",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/en-pesimo-estado-se-encuentra-la-carretera-llata-monzon-a-la-altura-del-sector-san-andres-noticia/",
+   "fecha": "2026-12-20T01:24:56Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Andrés",
+     "ubigeo": "110506",
+     "precision": "distrito",
+     "provincia": "Pisco",
+     "departamento": "Ica",
+     "lon": -76.22334,
+     "lat": -13.73136,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f254dce038be",
+   "titulo": "Guardián del Titicaca: El héroe silencioso que recupera cuerpos cuando todos se rinden",
+   "resumen": "Néstor Quello recuperó al segundo escolar en el río Azángaro y suma 65 cuerpos rescatados de ahogados en su trayectoria como buzo",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/guardian-del-titicaca-el-heroe-silencioso-que-recupera-cuerpos-cuando-todos-se-rinden/",
+   "fecha": "2026-12-20T01:16:43Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Azángaro",
+     "ubigeo": "210201",
+     "precision": "distrito",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.19543,
+     "lat": -14.90818,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e2b0f2be2ea3",
+   "titulo": "Huancavelica: suben a 22 los fallecidos por el deslizamiento en el distrito de Ascensión",
+   "resumen": "De acuerdo con Indeci, el deslizamiento ha dejado hasta el momento 65 viviendas afectadas, 34 destruidas, cinco inhabitables y 250 metros de vía vecinal afectados.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/huancavelica-suben-a-22-los-fallecidos-por-el-deslizamiento-en-el-distrito-de-ascension-noticia-1723605",
+   "fecha": "2026-12-20T01:07:46Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ascensión",
+     "ubigeo": "090118",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97692,
+     "lat": -12.78526,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "1c02b04ba782",
+   "titulo": "Hallan sin vida al segundo escolar desaparecido en el río Azángaro; familiares cuestionan ausencia del colegio y la UGEL",
+   "resumen": "Buzo Néstor Quello recupera el cuerpo de Ronaldinho, estudiante de 16 años del colegio Pedro Vilcapaza, tras desaparecer en el río Azángaro",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/hallan-sin-vida-al-segundo-escolar-desaparecido-en-el-rio-azangaro-familiares-cuestionan-ausencia-del-colegio-y-la-ugel/",
+   "fecha": "2026-12-20T01:07:33Z",
+   "temas": [
+    "educacion",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Azángaro",
+     "ubigeo": "210201",
+     "precision": "distrito",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.19543,
+     "lat": -14.90818,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "c474bbddc231",
+   "titulo": "Desembolsan S/ 4.3 millones en créditos para mipyme exportadoras en 2026",
+   "resumen": "Las micro, pequeñas y medianas empresas (mipyme) exportadoras accedieron a S/ 4,3 millones en créditos para financiar sus operaciones de comercio exterior entre enero y noviembre de 2026, mediante un convenio entre el Ministerio de Comercio Exterior y Turismo (Mincetur) y Caja Huancayo.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/politica/desembolsan-s-43-millones-en-creditos-para-mipyme-exportadoras-en-2026-noticia/",
+   "fecha": "2026-12-20T01:01:26Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Caja",
+     "ubigeo": "090204",
+     "precision": "distrito",
+     "provincia": "Acobamba",
+     "departamento": "Huancavelica",
+     "lon": -74.46576,
+     "lat": -12.91735,
+     "confianza": 0.63,
+     "principal": true
+    },
+    {
+     "nombre": "Huancayo",
+     "ubigeo": "120101",
+     "precision": "distrito",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "grupo": "ad08597f03ea"
+  },
+  {
+   "id": "aac0e96d4e2f",
+   "titulo": "Buzo Néstor Quello Apaza rescató en tiempo récord el cuerpo del escolar en el río Azángaro",
+   "resumen": "El profesional viajó desde Puno y ubicó el cuerpo en tiempo récord, pese a que la comunicación para atender la emergencia fue tardía",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/buzo-nestor-quello-apaza-rescato-en-tiempo-record-el-cuerpo-del-escolar-en-el-rio-azangaro/",
+   "fecha": "2026-12-20T00:59:52Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Azángaro",
+     "ubigeo": "210200",
+     "precision": "provincia",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.19543,
+     "lat": -14.90818,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "c156320137e2",
+   "titulo": "Chiclayo: sala anula fallo que rechazó embargo de fábrica de Pucalá",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/chiclayo-sala-anula-fallo-que-rechazo-embargo-de-fabrica-de-pucala-noticia/",
+   "fecha": "2026-12-20T00:50:33Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pucalá",
+     "ubigeo": "140119",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.61213,
+     "lat": -6.78186,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140100",
+     "precision": "provincia",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "4fe5a93cd05d",
+   "titulo": "El Niño: tercer buque de la Marina zarpa hacia Piura con más de 25.000 litros de agua y ayuda humanitaria",
+   "resumen": "Con capacidad para 1,360 toneladas, el B.A.P. Pisco ofrece atención médica y puede operar helicópteros. Incluye desalinización de agua y brigadas de búsqueda y rescate para emergencias.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/19/el-nino-tercer-buque-de-la-marina-zarpa-hacia-piura-con-mas-de-25000-litros-de-agua-y-ayuda-humanitaria-1021174",
+   "fecha": "2026-12-20T00:47:52Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "04146021dd90",
+   "titulo": "Autoridades continúan labores de búsqueda y rescate tras deslizamiento en Huancavelica",
+   "resumen": "El Instituto Nacional de Defensa Civil (Indeci), a través del Centro de Operaciones de Emergencia Nacional (COEN), informa que las autoridades competentes continúan las labores de búsqueda y rescate de personas, con unidades especializadas, tras el deslizamiento ocurrido el 16 de diciembre en el…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-autoridades-continuan-labores-busqueda-y-rescate-tras-deslizamiento-huancavelica-1104424.aspx",
+   "fecha": "2026-12-20T00:46:57Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090101",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "3cdc2aa3a011",
+   "titulo": "El Agustino: hombres disparan contra fachada de vivienda y propietario habría recibido mensaje extorsivo",
+   "resumen": "Personal policial halló cinco casquillos de bala tras el ataque.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/policiales/el-agustino-presuntos-extorsionadores-disparan-cinco-veces-contra-fachada-de-una-vivienda-noticia-1723597",
+   "fecha": "2026-12-20T00:38:38Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "El Agustino",
+     "ubigeo": "150111",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.00056,
+     "lat": -12.04822,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "3a330c2563cb",
+   "titulo": "Junín: Gobierno entrega viviendas temporales a familias afectadas por los sismos",
+   "resumen": "El Ministerio de Vivienda implementa módulos habitacionales en 15 distritos de las provincias de Huancayo y Chupaca. Las unidades cuentan con dos dormitorios, aislamiento térmico y capacidad para albergar hasta cinco personas.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/peru/junin-gobierno-entrega-viviendas-temporales-a-familias-afectadas-por-los-sismos-noticia/",
+   "fecha": "2026-12-20T00:25:20Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancayo",
+     "ubigeo": "120100",
+     "precision": "provincia",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Junín",
+     "ubigeo": "120000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Chupaca",
+     "ubigeo": "120900",
+     "precision": "provincia",
+     "provincia": "Chupaca",
+     "departamento": "Junín",
+     "lon": -75.28955,
+     "lat": -12.05779,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d84b11c3bbd0",
+   "titulo": "Desaparecen 216 granadas y 10 mil municiones de un fuerte militar en Moquegua: Ejército investiga el caso",
+   "resumen": "La irregularidad fue detectada durante una inspección de los almacenes del Fuerte Los Ángeles, en el distrito de Samegua. El Ejército activó sus protocolos de seguridad y facilitó las investigaciones del Ministerio Público y la Policía Nacional",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/20/desaparecen-216-granadas-y-10-mil-municiones-de-un-fuerte-militar-en-moquegua-ejercito-investiga-el-caso/",
+   "fecha": "2026-12-20T00:22:30Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Samegua",
+     "ubigeo": "180104",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.90025,
+     "lat": -17.18218,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a8c784e310dd",
+   "titulo": "Exjuez capturado pide su libertad a juzgado de Chiclayo",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/exjuez-capturado-pide-su-libertad-a-juzgado-de-chiclayo-noticia/",
+   "fecha": "2026-12-20T00:17:06Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "197160187461",
+   "titulo": "SJL: PNP rescata a empresario secuestrado en un hostal y detiene a cuatro presuntos captores",
+   "resumen": "La víctima fue ubicada amordazada y maniatada en un hostal de San Juan de Lurigancho. La Policía incautó un arma abastecida con 15 municiones durante el operativo",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/20/sjl-pnp-rescata-a-empresario-secuestrado-en-un-hostal-y-detiene-a-cuatro-presuntos-captores/",
+   "fecha": "2026-12-20T00:11:33Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Juan de Lurigancho",
+     "ubigeo": "150132",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.01003,
+     "lat": -12.02963,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "752ef8f76ccd",
+   "titulo": "Fenómeno El Niño: B.A.P. Pisco parte al norte con 18 toneladas de arroz, agua potable y brigadas de rescate",
+   "resumen": "El B.A.P. Pisco zarpó del Callao rumbo a Paita, Piura, con ayuda humanitaria y equipos de rescate ante el fenómeno El Niño. Conoce su cargamento y capacidades.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/fenomeno-el-nino-bap-pisco-parte-al-norte-con-18-toneladas-de-arroz-agua-potable-y-brigadas-de-rescate-ultimas-noticia/",
+   "fecha": "2026-12-20T00:09:16Z",
+   "temas": [
+    "desastres",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Paita",
+     "ubigeo": "200500",
+     "precision": "provincia",
+     "provincia": "Paita",
+     "departamento": "Piura",
+     "lon": -81.09949,
+     "lat": -5.09319,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "fddf4faf95a4",
+   "titulo": "SMP: familia busca a adolescente de 14 años que desapareció tras salir de su vivienda rumbo a la casa de una amiga",
+   "resumen": "Rotafono de RPP | El progenitor señaló que sospechan que su hija podría estar en la vivienda de un joven de 17 años. Según indica, ya cuentan con la dirección del inmueble; sin embargo, asegura que la Policía de la Comisaría de Sol de Oro no les ha facilitado un patrullero para acudir a la zona.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/rotafono/servicios-a-la-comunidad/smp-familia-busca-a-adolescente-de-14-anos-que-desaparecio-tras-salir-de-su-vivienda-rumbo-a-la-casa-de-una-amiga-noticia-1723599",
+   "fecha": "2026-12-20T00:05:05Z",
+   "temas": [
+    "mineria",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Martín de Porres",
+     "ubigeo": "150135",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.05763,
+     "lat": -12.03005,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Sol De Oro",
+     "ubigeo": "090202",
+     "ccpp": "0902020034",
+     "precision": "centro_poblado",
+     "provincia": "Acobamba",
+     "departamento": "Huancavelica",
+     "lon": -74.65156,
+     "lat": -12.69845,
+     "confianza": 0.5,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "01f27e405689",
+   "titulo": "Deterioro y salitre en paredes intervenidas por el GORE en estadio Elías Aguirre de Chiclayo",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/deterioro-y-salitre-en-paredes-intervenidas-por-el-gore-en-estadio-elias-aguirre-de-chiclayo-noticia/",
+   "fecha": "2026-12-20T00:05:03Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "b1d63d855ed7",
+   "titulo": "Municipalidad de Lima cambia el nombre de la avenida Garcilaso de la Vega por Mario Vargas Llosa",
+   "resumen": "El Concejo Metropolitano aprobó la nueva denominación de la vía ubicada en el Centro Histórico, conocida popularmente como Wilson.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/municipalidad-de-lima-cambia-el-nombre-de-la-avenida-garcilaso-de-la-vega-por-mario-vargas-llosa-noticia/",
+   "fecha": "2026-12-20T00:01:54Z",
+   "temas": [
+    "politica_local",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ],
+   "grupo": "184b5b03aaba"
+  },
+  {
+   "id": "d2287df990ae",
+   "titulo": "Piura: reportan desabastecimiento de alimentos para cinco ollas comunes",
+   "resumen": "Rotafono de RPP | Nelly Mariñas afirma que hace 20 días no se entregan almuerzos en el Sector de San Antonio.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/rotafono/servicios-publicos/piura-reportan-desabastecimiento-de-alimentos-para-cinco-ollas-comunes-noticia-1723572",
+   "fecha": "2026-12-19T23:42:02Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Antonio",
+     "ubigeo": "200202",
+     "ccpp": "2002020054",
+     "precision": "centro_poblado",
+     "provincia": "Ayabaca",
+     "departamento": "Piura",
+     "lon": -79.96729,
+     "lat": -4.93725,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "8e7f54a9dff2",
+   "titulo": "Gobierno entrega 138 módulos temporales de vivienda a damnificados por sismo en Junín",
+   "resumen": "El ministro de Vivienda, Construcción y Saneamiento, Mauricio Arnillas, entregó los primeros 138 módulos temporales de vivienda (MTV) implementados mediante el mecanismo de Obras por Impuestos (OxI Exprés) a los damnificados por los sismos registrados en Junín.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-gobierno-entrega-138-modulos-temporales-vivienda-a-damnificados-sismo-junin-1104418.aspx",
+   "fecha": "2026-12-19T23:37:58Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Junín",
+     "ubigeo": "120501",
+     "precision": "distrito",
+     "provincia": "Junín",
+     "departamento": "Junín",
+     "lon": -75.99844,
+     "lat": -11.16152,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1d4245c6b3d3",
+   "titulo": "Midis entrega ayuda a familias damnificadas por deslizamiento en Huancavelica",
+   "resumen": "La ministra Martha Moyano supervisó la distribución de alimentos y kits de cocina, además de visitar un albergue donde reciben atención 45 familias. La emergencia en el distrito de Ascensión deja 21 fallecidos, siete desaparecidos y más de 300 damnificados.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huancavelica/midis-entrega-ayuda-a-familias-damnificadas-por-deslizamiento-en-huancavelica-noticia/",
+   "fecha": "2026-12-19T23:37:49Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ascensión",
+     "ubigeo": "090118",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97692,
+     "lat": -12.78526,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "79e37e706ad1",
+   "titulo": "Sentenciados realizan labores de prevención contra el dengue en Carabayllo",
+   "resumen": "Los participantes eliminaron criaderos del zancudo Aedes aegypti como parte de las acciones preventivas frente al Fenómeno El Niño",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/sentenciados-realizan-labores-de-prevencion-contra-el-dengue-en-carabayllo-noticia/",
+   "fecha": "2026-12-19T23:34:47Z",
+   "temas": [
+    "salud",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Carabayllo",
+     "ubigeo": "150106",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02695,
+     "lat": -11.89017,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "02483ad3f3c9",
+   "titulo": "Defensoría del Pueblo se presenta como amicus curiae en demanda competencial de la Municipalidad de Lima",
+   "resumen": "La Defensoría del Pueblo intervino ante el TC por la demanda de la MML contra el JNE y cuestionó el impedimento a primeros regidores. Conoce los argumentos y el alcance nacional.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/politica/defensoria-del-pueblo-se-presenta-como-amicus-curiae-en-demanda-competencial-de-la-municipalidad-de-lima-ultimas-noticia/",
+   "fecha": "2026-12-19T23:18:53Z",
+   "temas": [
+    "conflicto_social",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "19446e2ad56c",
+   "titulo": "Zósimo Cárdenas deja el Gobierno Regional: ‘Orihuela, Unchupaico y Cerrón no tienen moral para criticar mi gestión’",
+   "resumen": "A pocos días de dejar el Gobierno Regional de Junín, Zósimo Cárdenas Muje defendió los resultados de sus cuatro años de gestión y lanzó críticas contra sus tres antecesores: Fernando Orihuela, Ángel Unchupaico y Vladimir Cerrón. Los calificó de inoperantes y sostuvo que no tienen moral para…",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/12/zosimo-cardenas-deja-el-gobierno-regional-orihuela-unchupaico-y-cerron-no-tienen-moral-para-criticar-mi-gestion/",
+   "fecha": "2026-12-19T23:14:43Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Junín",
+     "ubigeo": "120000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "1b47725ddc87",
    "titulo": "Huancavelica: Midis lleva ayuda a población damnificada por deslizamiento",
    "resumen": "La ministra de Desarrollo e Inclusión Social, Martha Moyano Delgado, llevó ayuda a la población damnificada por el deslizamiento del 16 de diciembre en el distrito de Ascensión (Huancavelica), y dialogó con las familias afectadas en su primera actividad al frente del sector.",
@@ -62,6 +916,31 @@
     }
    ],
    "grupo": "272c1b1bb94f"
+  },
+  {
+   "id": "40e8f27058b6",
+   "titulo": "Velarde rechaza el noveno retiro previsional y defiende las cuentas individuales",
+   "resumen": "Tres noticias económicas ponen cifras y fechas sobre la mesa: Sunat prepara una subasta inmobiliaria en Lima, el cemento apunta a crecer y el calendario de pagos estatales de diciembre ya genera preguntas. Inmuebles en subasta desde S/20.984 Sunat realizará en Lima el último remate del año. La…",
+   "medio": "Diario Satélite",
+   "medio_id": "satelite",
+   "url": "https://satelite.pe/velarde-rechaza-el-noveno-retiro-previsional-y-defiende-las-cuentas-individuales",
+   "fecha": "2026-12-19T23:05:23Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
   },
   {
    "id": "0f7b81be1043",
