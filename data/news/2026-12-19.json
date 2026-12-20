@@ -2,6 +2,410 @@
  "fecha": "2026-12-19",
  "noticias": [
   {
+   "id": "d52d59f27f7d",
+   "titulo": "Ayacucho: Senamhi advierte sobre lluvias de moderada intensidad en diferentes provincias de la región",
+   "resumen": "Según la institución, una de las provincias de Ayacucho más afectadas sería Lucanas, al sur de la región.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/ayacucho/ayacucho-senamhi-advierte-sobre-lluvias-de-moderada-intensidad-en-diferentes-provincias-de-la-region-noticia-1723622",
+   "fecha": "2026-12-20T04:32:22Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lucanas",
+     "ubigeo": "050600",
+     "precision": "provincia",
+     "provincia": "Lucanas",
+     "departamento": "Ayacucho",
+     "lon": -74.12447,
+     "lat": -14.69412,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "bc6cd39a9139",
+   "titulo": "Comando Unificado PUMA y la Policía Nacional destruyen megalaboratorio de cocaína en Loreto",
+   "resumen": "Durante la operación Centauro, realizada en la provincia de Mariscal Ramon Castilla, se incineraron más de 2,6 toneladas de sulfato de cocaína y se destruyeron cerca de 25 toneladas de insumos químicos.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/comando-unificado-puma-y-la-policia-nacional-destruyen-megalaboratorio-de-cocaina-en-loreto-noticia-1723623",
+   "fecha": "2026-12-20T04:10:50Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "946d986cba29",
+   "titulo": "Huancavelica: aumentan a 22 los fallecidos y hay decenas de viviendas dañadas en Ascensión",
+   "resumen": "El Gobierno Regional de Huancavelica actualizó la cifra de fallecidos y ya son 22 víctimas mortales, mientras que siguen los reportes de viviendas destruidas y afectadas.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/19/huancavelica-aumentan-a-22-los-fallecidos-y-hay-decenas-de-viviendas-danadas-en-ascension-249869",
+   "fecha": "2026-12-20T03:39:46Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ascensión",
+     "ubigeo": "090118",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97692,
+     "lat": -12.78526,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "6b632d873ad9",
+   "titulo": "Sismo de magnitud 3.5 se registró frente a la costa de Lima",
+   "resumen": "El movimiento telúrico tuvo su epicentro a 46 kilómetros al oeste de Ancón y alcanzó una profundidad de 59 kilómetros.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/sismo-de-magnitud-35-se-registro-frente-a-la-costa-de-lima-noticia/",
+   "fecha": "2026-12-20T03:33:50Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ancón",
+     "ubigeo": "150102",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.17625,
+     "lat": -11.77376,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "7e0f17c71dd5",
+   "titulo": "Lima registró esta noche un temblor de magnitud 3.5",
+   "resumen": "Un sismo de magnitud 3.5 se registró esta noche en Lima, de acuerdo con el Instituto Geofísico del Perú (IGP).",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-lima-registro-esta-noche-un-temblor-magnitud-35-1104426.aspx",
+   "fecha": "2026-12-20T03:21:37Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7656c3a126ce",
+   "titulo": "Cajamarca: varios ronderos resultaron heridos tras agresión de presuntos mineros informales en San Ignacio",
+   "resumen": "Los ronderos denunciaron también que los presuntos mineros informales incendiaron el camión en el que se desplazaban. Por su parte, la senadora Mirtha Vásquez solicitó al Ministerio del Interior investigar lo ocurrido y esclarecer los supuestos vínculos entre mineros ilegales y efectivos policiales.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/cajamarca-varios-ronderos-resultaron-heridos-tras-agresion-de-presuntos-mineros-informales-en-san-ignacio-noticia-1723614",
+   "fecha": "2026-12-20T03:08:04Z",
+   "temas": [
+    "mineria",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Ignacio",
+     "ubigeo": "060900",
+     "precision": "provincia",
+     "provincia": "San Ignacio",
+     "departamento": "Cajamarca",
+     "lon": -79.00466,
+     "lat": -5.14607,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Cajamarca",
+     "ubigeo": "060000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cajamarca",
+     "lon": -78.5107,
+     "lat": -7.1546,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "9f3c4ea2e4b9",
+   "titulo": "Aluvión en Huancavelica eleva a 22 la cifra de fallecidos: Midis lleva ayuda alimentaria a las familias damnificadas",
+   "resumen": "Como parte de las acciones de atención a los damnificados, la ministra Martha Moyano supervisó la entrega de alimentos y kits de cocina, además de visitar los albergues donde permanecen las familias que perdieron sus viviendas",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/20/aluvion-en-huancavelica-eleva-a-22-la-cifra-de-fallecidos-midis-lleva-ayuda-alimentaria-a-las-familias-damnificadas/",
+   "fecha": "2026-12-20T02:59:35Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancavelica",
+     "ubigeo": "090101",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -74.97132,
+     "lat": -12.78703,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "0e491e696f9d",
+   "titulo": "Lima: Lluvias dispersas en distritos del este, norte y sur tras nubosidad y actividad eléctrica en la sierra",
+   "resumen": "El fenómeno se reportó la noche de este sábado 19 de diciembre, tras la formación de nubes y actividad eléctrica en las provincias de Huarochirí y Canta.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/lima-lluvias-dispersas-en-distritos-del-este-norte-y-sur-tras-nubosidad-y-actividad-electrica-en-la-sierra-truenos-ultimas-noticia/",
+   "fecha": "2026-12-20T02:52:09Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Canta",
+     "ubigeo": "150400",
+     "precision": "provincia",
+     "provincia": "Canta",
+     "departamento": "Lima",
+     "lon": -76.62447,
+     "lat": -11.46718,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "2af5f55dec08",
+   "titulo": "Sicarios asesinan a prestamista de 70 años en el Callao: PNP captura a uno de los presuntos implicados",
+   "resumen": "Una mujer que prestaba dinero a comerciantes del Terminal Pesquero fue atacada cuando desayunaba. La Policía Nacional investiga si el crimen estuvo vinculado con esa actividad",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/20/sicarios-asesinan-a-prestamista-de-70-anos-en-el-callao-pnp-captura-a-uno-de-los-presuntos-implicados/",
+   "fecha": "2026-12-20T02:37:23Z",
+   "temas": [
+    "seguridad",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "3d8b683bfc97",
+   "titulo": "Huánuco: anciano queda gravemente herido tras ser atropellado por camión mezclador de concreto",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/huanuco-anciano-queda-gravemente-herido-tras-ser-atropellado-por-camion-mezclador-de-concreto-noticia/",
+   "fecha": "2026-12-20T02:16:05Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100101",
+     "precision": "distrito",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "4c45bf9ca322",
+   "titulo": "Un sismo de magnitud 3.5 se sintió esta noche en Lima",
+   "resumen": "El Instituto Geofísico del Perú informó que el epicentro del sismo se localizó a 46 kilómetros al oeste de Ancón.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/actualidad/un-sismo-de-magnitud-35-se-sintio-esta-noche-en-lima-noticia-1723609",
+   "fecha": "2026-12-20T02:15:05Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ancón",
+     "ubigeo": "150102",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.17625,
+     "lat": -11.77376,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "56ef89caf4c4",
+   "titulo": "MTC intensifica controles de seguridad en el aeropuerto Jorge Chávez por fiestas de fin de año",
+   "resumen": "La supervisión se realiza durante las 24 horas ante el incremento de pasajeros y operaciones aéreas. El 18 de diciembre se registró el mayor movimiento aeroportuario del 2026, con cerca de 40 vuelos por hora.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/mtc-intensifica-controles-de-seguridad-en-el-aeropuerto-jorge-chavez-por-fiestas-de-fin-de-ano-noticia/",
+   "fecha": "2026-12-20T02:12:58Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Jorge Chávez",
+     "ubigeo": "060305",
+     "precision": "distrito",
+     "provincia": "Celendín",
+     "departamento": "Cajamarca",
+     "lon": -78.0918,
+     "lat": -6.94107,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "07ee612285a9",
+   "titulo": "Interdictan cinco excavadoras y bienes por más de S/ 8,6 millones en Yuyapichis",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/interdictan-cinco-excavadoras-y-bienes-por-mas-de-s-86-millones-en-yuyapichis-noticia/",
+   "fecha": "2026-12-20T02:04:49Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Yuyapichis",
+     "ubigeo": "100905",
+     "precision": "distrito",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -74.97469,
+     "lat": -9.6283,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "3e0f93e4b844",
    "titulo": "Lima Metropolitana registra lluvias por desplazamiento de nubosidad de la sierra a la costa y reportan actividad eléctrica en Huarochirí",
    "resumen": "El Senamhi informó que las precipitaciones, registradas la noche del 19 de diciembre en zonas del este, norte y sur de la capital, estuvieron asociadas al avance de nubosidad desde la sierra central",
@@ -1712,6 +2116,67 @@
    ]
   },
   {
+   "id": "bb51c43c9ff7",
+   "titulo": "Navidad en Arequipa: kilo de pavo se vende desde S/16.80 en mercado Nueva Esperanza",
+   "resumen": "El kilo de pavo se comercializa desde S/ 16.80 en el mercado Nueva Esperanza de Arequipa. A pocos días de Navidad, los comerciantes de este centro de abastos, ubicado en el distrito de José Luis Bustamante y Rivero, dieron a conocer los precios de las principales carnes y productos utilizados en…",
+   "medio": "Los Andes",
+   "medio_id": "losandes",
+   "url": "https://losandes.com.pe/navidad-en-arequipa-kilo-de-pavo-se-vende-desde-s-16-80-en-mercado-nueva-esperanza/",
+   "fecha": "2026-12-19T21:28:43Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "José Luis Bustamante y Rivero",
+     "ubigeo": "040129",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52403,
+     "lat": -16.42672,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "74a046b4e1e8",
+   "titulo": "Marco Valencia descarta su salida de FBC Melgar y niega ruptura con la dirigencia",
+   "resumen": "Marco Antonio Valencia descartó dejar la jefatura de la Unidad Técnica de Menores (UTM) de FBC Melgar, luego de que circularan versiones sobre una supuesta ruptura con la administración del club arequipeño. El entrenador aseguró que no ha puesto su cargo a disposición y que tampoco tiene previsto…",
+   "medio": "Los Andes",
+   "medio_id": "losandes",
+   "url": "https://losandes.com.pe/marco-valencia-descarta-su-salida-de-fbc-melgar-y-niega-ruptura-con-la-dirigencia/",
+   "fecha": "2026-12-19T21:19:34Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Marco",
+     "ubigeo": "120415",
+     "precision": "distrito",
+     "provincia": "Jauja",
+     "departamento": "Junín",
+     "lon": -75.5611,
+     "lat": -11.74055,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "801aca3332fc",
    "titulo": "Adulta mayor fue asesinada a balazos en el Callao: investigan presunta venganza por negocio de préstamos",
    "resumen": "La víctima se dedicaba a prestar dinero en el Terminal Pesquero del Callao. La Policía capturó a uno de los presuntos implicados en el crimen e investiga si el ataque estaría relacionado con una disputa por el control de este negocio.",
@@ -2106,6 +2571,32 @@
      "principal": false
     }
    ]
+  },
+  {
+   "id": "d8ff0c908b4c",
+   "titulo": "UNSA retrasa certificación de su pista atlética por falta de trabajos en el estadio",
+   "resumen": "La Universidad Nacional de San Agustín (UNSA) enfrenta observaciones por la demora en los trabajos complementarios necesarios para obtener la certificación internacional de su pista atlética. La Contraloría General de la República advirtió que la falta de una ficha técnica para adecuar y nivelar…",
+   "medio": "Los Andes",
+   "medio_id": "losandes",
+   "url": "https://losandes.com.pe/unsa-retrasa-certificacion-de-su-pista-atletica-por-falta-de-trabajos-en-el-estadio/",
+   "fecha": "2026-12-19T20:19:03Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Agustín",
+     "ubigeo": "120129",
+     "precision": "distrito",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.24418,
+     "lat": -11.9897,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
   },
   {
    "id": "f06a77ead3d1",
