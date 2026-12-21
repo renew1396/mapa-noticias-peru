@@ -433,6 +433,55 @@
    "lugares": []
   },
   {
+   "id": "57f289666514",
+   "titulo": "Bomberos de Juliaca alertan sobre riesgo de incendios y exigen respetar rutas de emergencia en Navidad y Año Nuevo",
+   "resumen": "Tras recordar los siniestros registrados en los mercados San José y Túpac Amaru, exhortan a comerciantes y conductores a mantener libres los accesos y facilitar el paso de las unidades de emergencia Lui Edgar Frisancho Aroco, comandante de la Compañía de Bomberos Voluntarios San Román N.° 53 de…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/bomberos-de-juliaca-alertan-sobre-riesgo-de-incendios-y-exigen-respetar-rutas-de-emergencia-en-navidad-y-ano-nuevo/",
+   "fecha": "2026-12-21T00:54:25Z",
+   "temas": [
+    "desastres",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.27,
+     "principal": true
+    },
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Túpac Amaru",
+     "ubigeo": "080508",
+     "precision": "distrito",
+     "provincia": "Canas",
+     "departamento": "Cusco",
+     "lon": -71.47599,
+     "lat": -14.16379,
+     "confianza": 0.5,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "1f6393370912",
    "titulo": "Mónica Cabrejos cuestiona a ‘Melcochita’ por convertirse en padre a los 90 años y él responde: “Me critican por envidia”",
    "resumen": "Pablo Villanueva respondió a los cuestionamientos por su nuevo hijo y aseguró que conserva la energía necesaria para trabajar, mientras celebra esta etapa junto a Heydi Amado y su familia.",
