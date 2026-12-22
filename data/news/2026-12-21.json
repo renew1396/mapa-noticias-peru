@@ -2,6 +2,225 @@
  "fecha": "2026-12-21",
  "noticias": [
   {
+   "id": "684d0d3144ad",
+   "titulo": "Gore La Libertad adjudica proyecto para reconstruir icónico muelle de Huanchaco",
+   "resumen": "El muelle artesanal del distrito de Huanchaco, uno de los espacios turísticos, históricos y emblemáticos de la provincia de Trujillo, pronto volverá a recuperar su majestuosidad. El Gobierno Regional de La Libertad adjudicó la buena pro del proyecto de recuperación total mediante la modalidad…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-gore-libertad-adjudica-proyecto-para-reconstruir-iconico-muelle-huanchaco-1104625.aspx",
+   "fecha": "2026-12-22T04:58:36Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huanchaco",
+     "ubigeo": "130104",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.12169,
+     "lat": -8.07987,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130100",
+     "precision": "provincia",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ef601b7a2208",
+   "titulo": "Lluvias del 22 al 26 de diciembre en Lima: ¿de qué magnitud se esperan?",
+   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) informó que entre el martes 22 y el sábado 26 de diciembre se registrarían episodios de lluvia y llovizna en diversos sectores de la costa central y sur del país, incluidas Lima Metropolitana. ¿En qué momento ocurrirán y de qué magnitud…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-lluvias-del-22-al-26-diciembre-lima-de-magnitud-se-esperan-1104626.aspx",
+   "fecha": "2026-12-22T04:55:32Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "896c47d1140c",
+   "titulo": "Cusco: fuerte granizada en Ocongate genera alarma y pone en riesgo campaña agrícola",
+   "resumen": "Una fuerte granizada en Ocongate (Quispicanchi, Cusco) dejó daños en viviendas y terrenos agrícolas el 20 de diciembre. Conoce el reporte del COEN y el impacto en la campaña local.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/cusco/cusco-fuerte-granizada-en-ocongate-genera-alarma-y-pone-en-riesgo-campana-agricola-ultimas-noticia/",
+   "fecha": "2026-12-22T04:29:07Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ocongate",
+     "ubigeo": "081210",
+     "precision": "distrito",
+     "provincia": "Quispicanchi",
+     "departamento": "Cusco",
+     "lon": -71.3883,
+     "lat": -13.62676,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Quispicanchi",
+     "ubigeo": "081200",
+     "precision": "provincia",
+     "provincia": "Quispicanchi",
+     "departamento": "Cusco",
+     "lon": -71.62517,
+     "lat": -13.68791,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a0be46b0b391",
+   "titulo": "PNP desmantela fábrica clandestina de licores en Trujillo y detiene a seis malhechores",
+   "resumen": "Próximos a celebrar Navidad y Año Nuevo, la Policía Nacional del Perú (PNP) desmanteló una fábrica clandestina donde se elaboraban y envasaban bebidas alcohólicas en condiciones insalubres, que presuntamente serían comercializadas durante las fiestas de fin de año. La intervención permitió…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-pnp-desmantela-fabrica-clandestina-licores-trujillo-y-detiene-a-seis-malhechores-1104622.aspx",
+   "fecha": "2026-12-22T04:09:43Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130101",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7cc8a76c6679",
+   "titulo": "Jeanette Alonzo pide declarar al Perú en estado de catástrofe por el fenómeno El Niño",
+   "resumen": "La alcaldesa electa de Lima, Jeanette Alonzo, pidió al Gobierno central declarar al país en estado de catástrofe nacional de nivel cinco ante el impacto del fenómeno El Niño. Durante una conferencia de prensa realizada en la sede de Renovación Popular, junto al líder de dicha agrupación, Rafael…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/21/jeanette-alonzo-pide-declarar-al-peru-en-estado-de-catastrofe-por-el-fenomeno-el-nino/",
+   "fecha": "2026-12-22T04:07:20Z",
+   "temas": [
+    "desastres",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ],
+   "grupo": "79d2ac7842c2"
+  },
+  {
+   "id": "ef0f6e5e4f87",
+   "titulo": "Dengue: vacunación gratuita comenzará este 24 de diciembre en todos los distritos de Lima y Callao",
+   "resumen": "La campaña estará dirigida a niños y adolescentes de 6 a 20 años y se iniciará desde las 8:00 a. m. El Minsa anunció la llegada de 350 mil dosis para ampliar la inmunización en la capital.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/dengue-vacunacion-gratuita-comenzara-este-24-de-diciembre-en-todos-los-distritos-de-lima-y-callao-noticia/",
+   "fecha": "2026-12-22T03:57:01Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.59,
+     "principal": true
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
    "id": "336ea4164645",
    "titulo": "La Victoria: incendio de código 2 interrumpe velorio, quema documentos de cremación y obliga a sacar féretro a la calle",
    "resumen": "El siniestro se inició alrededor de las 7:00 p. m. en la cuadra 7 de la calle Humboldt, cerca de un local de la empresa Marvisur. Más de diez unidades de bomberos trabajan para evitar que el fuego se extienda a los inmuebles aledaños",
@@ -88,6 +307,32 @@
     }
    ],
    "revisar": true
+  },
+  {
+   "id": "2f4019432e49",
+   "titulo": "Vinelli sobre estado de catástrofe: “Todas las medidas están en evaluación”",
+   "resumen": "El ministro de Desarrollo Agrario y Riego explicó los criterios para activar el nivel 5 de emergencia y advirtió que las precipitaciones en Lima podrían afectar a dos millones de personas.",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/vinelli-sobre-estado-catastrofe-todas-medidas-estan-evaluacion-n497001",
+   "fecha": "2026-12-22T03:26:33Z",
+   "temas": [
+    "agua",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
   },
   {
    "id": "63d0e43ee8a5",
@@ -607,6 +852,54 @@
    ]
   },
   {
+   "id": "b1143a2f57d5",
+   "titulo": "Trinquetes Políticos: Año aciago para Perú Primero",
+   "resumen": "POR: RONY FLOR COAYLA La Tercera Sala de Apelaciones confirmó la condena de 14 años de prisión contra el expresidente Martín Vizcarra por el caso Lomas de Ilo y Hospital de Moquegua. El tribunal declaró infundados los recursos de nulidad y revocatoria presentados por su defensa. Con esa mala…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/trinquetes-politicos-ano-aciago-para-peru-primero/",
+   "fecha": "2026-12-22T01:28:58Z",
+   "temas": [
+    "salud",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lomas",
+     "ubigeo": "040311",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -74.85136,
+     "lat": -15.56971,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "9cd27121ac3c",
    "titulo": "Vocero del Senamhi: Este verano Lima alcanzaría 36 grados Celsius",
    "resumen": "Yury Escajadillo , vocero del Senamhi, advirtió que se esperan lluvias moderadas entre mañana y el sábado en Lima",
@@ -691,6 +984,31 @@
      "lat": -17.19418,
      "confianza": 0.6,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "2ec03213ef45",
+   "titulo": "Solo mil hogares de Puno accederían al gas natural en 2027, pese a que el proyecto busca beneficiar a 77 mil familias",
+   "resumen": "Proyecto de gas natural llegará a más de 77 mil familias de Puno, pero solo mil hogares accederían al servicio en la etapa piloto de 2027",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/solo-mil-hogares-de-puno-accederian-al-gas-natural-en-2027-pese-a-que-el-proyecto-busca-beneficiar-a-77-mil-familias/",
+   "fecha": "2026-12-22T01:10:44Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
     }
    ]
   },
@@ -783,6 +1101,31 @@
     }
    ],
    "revisar": true
+  },
+  {
+   "id": "51d2e5fe98af",
+   "titulo": "Contraloría observa árbol navideño de Puno mientras Municipalidad justifica gasto de S/ 34 mil",
+   "resumen": "Contraloría inspecciona árbol navideño de Puno, que costó S/ 34 mil y presenta observaciones pendientes de corrección por los proveedores",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/contraloria-observa-arbol-navideno-de-puno-mientras-municipalidad-justifica-gasto-de-s-34-mil/",
+   "fecha": "2026-12-22T01:00:26Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
   },
   {
    "id": "bf1aa2b8a695",
@@ -904,6 +1247,31 @@
      "lon": -71.3433,
      "lat": -17.62507,
      "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7786e5892ae3",
+   "titulo": "Trabajadores de Construcción Civil forman nuevo sindicato en Puno por falta de defensa de sus derechos laborales",
+   "resumen": "Obreros de construcción civil organizan un nuevo sindicato en Puno ante la falta de representación y el incumplimiento de acuerdos salariales",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/trabajadores-de-construccion-civil-forman-nuevo-sindicato-en-puno-por-falta-de-defensa-de-sus-derechos-laborales/",
+   "fecha": "2026-12-22T00:29:45Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
      "principal": true
     }
    ]
@@ -1188,6 +1556,31 @@
     }
    ],
    "revisar": true
+  },
+  {
+   "id": "364110ff0763",
+   "titulo": "Gobernador de Puno enfrenta denuncia penal por corrupción de funcionarios",
+   "resumen": "CAPECO presenta denuncia penal contra Richard Hancco y cuatro funcionarios regionales por cuatro presuntos delitos contra la administración pública",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/gobernador-de-puno-enfrenta-denuncia-penal-por-corrupcion-de-funcionarios/",
+   "fecha": "2026-12-21T23:27:58Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
   },
   {
    "id": "610271665e31",

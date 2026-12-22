@@ -2,6 +2,32 @@
  "fecha": "2026-12-21",
  "noticias": [
   {
+   "id": "d1a7c79c4b4d",
+   "titulo": "Senamhi alerta por crecidas de ríos e inundaciones en la costa norte durante el verano",
+   "resumen": "En el contexto del estado de alerta de El Niño Costero de magnitud extraordinaria, el Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi), organismo adscrito al Ministerio del Ambiente (Minam), presentó las perspectivas hidrológicas de 26 ríos del país para el periodo comprendido…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-senamhi-alerta-crecidas-rios-e-inundaciones-la-costa-norte-durante-verano-1104624.aspx",
+   "fecha": "2026-12-22T04:42:05Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "ebebc9367ade",
+   "titulo": "Luis Galarreta defiende el rol de Héctor Flores en el entorno presidencial: \"No hay nada turbio\"",
+   "resumen": "En Prueba de Fuego de RPP, el titular de la PCM defendió el rol y los viajes de Héctor Flores y negó presiones del Ejecutivo sobre el exjefe del INEI, Gaspar Morán.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/politica/gobierno/luis-galarreta-defiende-a-hector-flores-explica-su-relacion-con-keiko-fujimori-y-niega-presiones-en-el-inei-noticia-1723851",
+   "fecha": "2026-12-22T04:18:24Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
    "id": "59c48ca8b678",
    "titulo": "MEF recomienda activar alertas y revisar cuentas bancarias durante fiestas de fin de año",
    "resumen": "El Ministerio de Economía y Finanzas (MEF) recomendó a la ciudadanía adoptar medidas de prevención para detectar oportunamente consumos y movimientos bancarios no reconocidos, especialmente durante las fiestas de fin de año, cuando se incrementan las compras, los pagos y las transferencias.",
@@ -319,6 +345,20 @@
    "lugares": []
   },
   {
+   "id": "79657881e062",
+   "titulo": "Trinquetes Políticos: Cuando la contaminación paga",
+   "resumen": "POR: RONY FLOR COAYLA La empresa minera Anglo American ha ocasionado un episodio grave de contaminación de la cuenca del río Mapocho, en Santiago de Chile, procedente de su explotación minera Los Bronces. Las noticias hacen referencia a que lo preocupante es que no se trata simplemente de un…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/trinquetes-politicos-cuando-la-contaminacion-paga/",
+   "fecha": "2026-12-22T02:10:24Z",
+   "temas": [
+    "medio_ambiente",
+    "mineria"
+   ],
+   "lugares": []
+  },
+  {
    "id": "2379d1425d33",
    "titulo": "Hermano de Christian Cueva aclara que sus sobrinos están por encima de todo: “Aceptar que rehaga su vida no significa amar menos a mis sobrinos”",
    "resumen": "Marcial Cueva sostuvo que respaldar la nueva relación del futbolista no cambia el cariño hacia los tres hijos que tuvo con Pamela López.",
@@ -582,6 +622,20 @@
    "lugares": []
   },
   {
+   "id": "b0218f7e1667",
+   "titulo": "Richard Hancco reconoce falta de pago a trabajadores de la obra del centro de salud simón bolívar y exige cumplimiento a empresa",
+   "resumen": "Richard Hancco reconoce retrasos salariales en el centro de salud Simón Bolívar y exige a la contratista pagar a los trabajadores",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/richard-hancco-reconoce-falta-de-pago-a-trabajadores-de-la-obra-del-centro-de-salud-simon-bolivar-y-exige-cumplimiento-a-empresa/",
+   "fecha": "2026-12-22T00:36:07Z",
+   "temas": [
+    "salud",
+    "infraestructura"
+   ],
+   "lugares": []
+  },
+  {
    "id": "dba20ffc5a72",
    "titulo": "Temblor en Perú, hoy 21 de diciembre: magnitud y epicentro del sismo según IGP",
    "resumen": "Actualización EN VIVO del último sismo en Perú hoy, lunes 21 de diciembre según las últimas actualizaciones del Instituto Geofísico del Perú IGP",
@@ -632,6 +686,53 @@
     "otros"
    ],
    "lugares": []
+  },
+  {
+   "id": "e08b0cabe3ed",
+   "titulo": "Más espacio, más equipos y tecnología: la estrategia de Terminal Puerto Arica para crecer",
+   "resumen": "Con nuevos espacios de almacenamiento, más equipos y tecnología para planificar el patio, el terminal se prepara para atender el crecimiento de la demanda de importadores y exportadores de Tacna, Moquegua y Arequipa. Terminal Puerto Arica (TPA) está ejecutando una estrategia para ampliar su…",
+   "medio": "Rumbo Minero",
+   "medio_id": "rumbominero",
+   "url": "https://www.rumbominero.com/peru/noticias/actualidad-empresarial/terminal-puerto-arica-4/",
+   "fecha": "2026-12-21T23:45:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.18,
+     "principal": true
+    },
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180101",
+     "precision": "distrito",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
   },
   {
    "id": "bf2b75f0436b",
