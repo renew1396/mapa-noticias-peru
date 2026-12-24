@@ -2,6 +2,615 @@
  "fecha": "2026-12-23",
  "noticias": [
   {
+   "id": "2b481863d153",
+   "titulo": "Trujillo: corte intempestivo de energía afecta a urbanizaciones de la ciudad por falla en alimentador",
+   "resumen": "La empresa Hidrandina, que administra el servicio de energía eléctrica en la región La Libertad, informó que personal técnico realiza inspecciones para solucionar el problema lo más pronto posible.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/la-libertad/trujillo-corte-intempestivo-de-energia-afecta-a-urbanizaciones-de-la-ciudad-por-falla-en-alimentador-noticia-1724187",
+   "fecha": "2026-12-24T04:43:29Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130101",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "227c982c4eb8",
+   "titulo": "Ministerio de Vivienda trabaja en cinco puntos críticos de Lima ante el FEN ¿Cuáles son?",
+   "resumen": "Más de 11 700 habitantes de la región Lima estarán mejor protegidos frente a posibles desbordes e inundaciones asociados al fenómeno El Niño. Para reducir estos riesgos, el Ministerio de Vivienda, Construcción y Saneamiento (MVCS) ejecuta trabajos de prevención en cinco puntos críticos con…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ministerio-vivienda-trabaja-cinco-puntos-criticos-lima-ante-fen-cuales-son-1104926.aspx",
+   "fecha": "2026-12-24T04:38:44Z",
+   "temas": [
+    "desastres",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "4ef8fb75a6e4",
+   "titulo": "Lambayeque: intensas lluvias durante dos horas inundaron calles y dejaron casas afectadas",
+   "resumen": "Intensas lluvias inundaron calles y pusieron en riesgo viviendas en Oyotún, Zaña, Cayaltí, Olmos, Motupe y Túcume. Conoce el pronóstico del Senamhi para Lambayeque.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/lambayeque/lambayeque-intensas-lluvias-durante-dos-horas-inundo-calles-y-dejo-casas-afectadas-ultimas-noticia/",
+   "fecha": "2026-12-24T04:35:36Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Oyotún",
+     "ubigeo": "140110",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.3063,
+     "lat": -6.85434,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Cayaltí",
+     "ubigeo": "140116",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.56229,
+     "lat": -6.89164,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Olmos",
+     "ubigeo": "140308",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.74748,
+     "lat": -5.98787,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Motupe",
+     "ubigeo": "140307",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.7143,
+     "lat": -6.1509,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Túcume",
+     "ubigeo": "140312",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.85904,
+     "lat": -6.50991,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b8d9931ada73",
+   "titulo": "Suman 12 los casos confirmados de dengue importado en la región de Tacna",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/tacna/suman-12-los-casos-confirmados-de-dengue-importado-en-la-region-de-tacna-noticia/",
+   "fecha": "2026-12-24T04:13:39Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f10a7437b0bf",
+   "titulo": "Puno: titular del sector Transportes supervisó atención de emergencia en San Gabán",
+   "resumen": "El ministro de Transportes y Comunicaciones, Angello Tangherlini, supervisó en la zona de emergencia en el distrito de San Gabán, región Puno, las acciones de atención y los trabajos que se ejecutan tras la caída del huaico que afectó la carretera.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-puno-titular-del-sector-transportes-superviso-atencion-emergencia-san-gaban-1104923.aspx",
+   "fecha": "2026-12-24T04:02:02Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ee84fdd3924a",
+   "titulo": "Apurímac: Minem autoriza inicio de actividades a asociación de mineros artesanales",
+   "resumen": "El Ministerio de Energía y Minas (Minem) otorgó la autorización de inicio y reinicio de actividades mineras a favor de la Asociación de Mineros Artesanales Pepas de Oro de Pampamarca, ubicada en la provincia de Aymaraes, región Apurímac, con lo cual culminó su proceso de formalización minera.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-apurimac-minem-autoriza-inicio-actividades-a-asociacion-mineros-artesanales-1104908.aspx",
+   "fecha": "2026-12-24T04:00:00Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pampamarca",
+     "ubigeo": "030406",
+     "ccpp": "0304060011",
+     "precision": "centro_poblado",
+     "provincia": "Aymaraes",
+     "departamento": "Apurímac",
+     "lon": -73.20693,
+     "lat": -14.4276,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Apurímac",
+     "ubigeo": "030000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Apurímac",
+     "lon": -72.88598,
+     "lat": -13.62888,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Aymaraes",
+     "ubigeo": "030400",
+     "precision": "provincia",
+     "provincia": "Aymaraes",
+     "departamento": "Apurímac",
+     "lon": -73.24464,
+     "lat": -14.2944,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ],
+   "grupo": "463da0258a0a"
+  },
+  {
+   "id": "d9616684d597",
+   "titulo": "Ministro de Defensa coordina con alcaldes de Tumbes acciones ante el fenómeno El Niño",
+   "resumen": "Un inventario de maquinaria, equipos y recursos disponibles en cada municipio permitirá organizar la respuesta ante las emergencias que podría generar el fenómeno El Niño en Tumbes.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/tumbes/ministro-de-defensa-coordina-con-alcaldes-de-tumbes-acciones-ante-el-fenomeno-el-nino-noticia/",
+   "fecha": "2026-12-24T03:57:11Z",
+   "temas": [
+    "desastres",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "4a06ad6a17a4",
+   "titulo": "Asamblea Universitaria de la UNAJ vacó a vicerrector académico Lucio Ticona con 24 votos y 2 abstenciones",
+   "resumen": "La Asamblea Universitaria de la Universidad Nacional de Juliaca (UNAJ) acordó declarar la vacancia del doctor Lucio Ticona Carrizales en el cargo de vicerrector académico, durante la sesión extraordinaria desarrollada el 23 de diciembre de 2026, a raíz de la solicitud presentada por el asambleísta…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/23/asamblea-universitaria-de-la-unaj-vaco-a-vicerrector-academico-lucio-ticona-con-24-votos-y-2-abstenciones/",
+   "fecha": "2026-12-24T03:54:47Z",
+   "temas": [
+    "educacion",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e8e810c837a0",
+   "titulo": "Dengue golpea con fuerza a Lambayeque: reportan 122 fallecidos y miles de personas contagiadas",
+   "resumen": "La epidemia de dengue en Lambayeque genera preocupación por el elevado número de fallecidos y contagios. La enfermedad también ha alcanzado a trabajadores del sector salud.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/23/dengue-golpea-con-fuerza-a-lambayeque-reportan-122-fallecidos-y-miles-de-personas-contagiadas-934398",
+   "fecha": "2026-12-24T03:51:16Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140301",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.89526,
+     "lat": -6.70698,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "c33fb7ea5934",
+   "titulo": "Arequipa inicia veda del camarón de río: extracción y comercialización estarán prohibidas hasta el 31 de marzo",
+   "resumen": "La medida alcanza a pescadores artesanales, comerciantes, restaurantes y consumidores, según la Resolución Ministerial N.° 312-2006-PRODUCE. El incumplimiento puede generar sanciones administrativas y penales.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/23/arequipa-inicia-veda-del-camaron-de-rio-extraccion-y-comercializacion-estaran-prohibidas-hasta-el-31-de-marzo-1188548",
+   "fecha": "2026-12-24T03:33:51Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "9b5544a17f91",
+   "titulo": "Trujillo: PNP incauta en Moche material pirotécnico por más un millón de soles",
+   "resumen": "Agentes del Grupo Terna de la Policía Nacional del Perú (PNP) intervinieron un local clandestino, situado en el distrito de Moche, provincia de Trujillo, región La Libertad, donde se incautó material pirotécnico por un valor de un millón de soles.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-trujillo-pnp-incauta-moche-material-pirotecnico-mas-un-millon-soles-1104918.aspx",
+   "fecha": "2026-12-24T03:31:12Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moche",
+     "ubigeo": "130107",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.00918,
+     "lat": -8.17129,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130100",
+     "precision": "provincia",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a007c1a95bcc",
+   "titulo": "Senamhi: ola de calor en Lima y Callao alcanza los 201 días y 224 noches consecutivas",
+   "resumen": "Lima y Callao registran temperaturas excepcionalmente altas y nuevos récords para diciembre de 2026 por el Fenómeno El Niño Costero de magnitud extraordinaria, informó el Servicio Nacional de Meteorología e Hidrología del Perú (SENAMHI), organismo adscrito al Ministerio del Ambiente (MINAM).",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-senamhi-ola-calor-lima-y-callao-alcanza-los-201-dias-y-224-noches-consecutivas-1104922.aspx",
+   "fecha": "2026-12-24T03:28:01Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "9460d993b2b4",
+   "titulo": "Ministro de Defensa coordina con autoridades electas de Tumbes ante El Niño",
+   "resumen": "El ministro de Defensa, Rafael Belaunde, sostuvo una reunión de coordinación con autoridades municipales electas de Tumbes, con el objetivo de articular capacidades y establecer mecanismos de respuesta rápida y eficiente frente a las emergencias asociadas al fenómeno El Niño.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ministro-defensa-coordina-autoridades-electas-tumbes-ante-nino-1104921.aspx",
+   "fecha": "2026-12-24T03:22:06Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e9beecb71940",
+   "titulo": "Grinch es detenido tras intentar robar regalos a Papá Noel, en Argentina",
+   "resumen": "Un Grinch fue reducido en el suelo y enmarrocado por agentes policiales tras intentar arrebatar los regalos de un Papá Noel bombero en Río Grande, Argentina. La escena formó parte de una recreación navideña en la que participaron bomberos y la policía, con un vehículo que recorría las calles…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/23/grinch-es-detenido-tras-intentar-robar-regalos-a-papa-noel-en-argentina/",
+   "fecha": "2026-12-24T03:16:04Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Río Grande",
+     "ubigeo": "040606",
+     "precision": "distrito",
+     "provincia": "Condesuyos",
+     "departamento": "Arequipa",
+     "lon": -73.13124,
+     "lat": -15.93993,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "57897dc8d77d",
+   "titulo": "Fuertes vientos y oleajes anómalos afectan zonas costeras de Tumbes",
+   "resumen": "Los fuertes vientos lograron que el mar saliera con fuerza a las playas de Tumbes, afectando desde Acapulco, Zorritos, Los Pinos y Caleta Grau.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-fuertes-vientos-y-oleajes-anomalos-afectan-zonas-costeras-tumbes-1104920.aspx",
+   "fecha": "2026-12-24T03:09:32Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Zorritos",
+     "ubigeo": "240201",
+     "precision": "distrito",
+     "provincia": "Contralmirante Villar",
+     "departamento": "Tumbes",
+     "lon": -80.66814,
+     "lat": -3.67761,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Acapulco",
+     "ubigeo": "240201",
+     "ccpp": "2402010008",
+     "precision": "centro_poblado",
+     "provincia": "Contralmirante Villar",
+     "departamento": "Tumbes",
+     "lon": -80.76866,
+     "lat": -3.73856,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0232d24fa0d6",
+   "titulo": "Lambayeque registra 122 muertos por dengue y más de 20 mil infectados: epidemia también golpea a trabajadores de salud",
+   "resumen": "El coordinador regional de Inmunizaciones, José Antonio Enríquez, advirtió que entre las víctimas mortales figuran nueve niños de hasta 11 años y 64 adultos mayores, los grupos más afectados por la enfermedad",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/24/lambayeque-registra-122-muertos-por-dengue-y-mas-de-20-mil-infectados-epidemia-tambien-golpea-a-trabajadores-de-salud/",
+   "fecha": "2026-12-24T03:02:33Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "2a4f2df2e5d2",
+   "titulo": "Mincetur fiscaliza taxis en el aeropuerto Jorge Chávez para proteger a turistas",
+   "resumen": "El Ministerio de Comercio Exterior y Turismo (Mincetur), en coordinación con la Autoridad de Transporte Urbano para Lima y Callao (ATU), la Policía Nacional del Perú (PNP) y el Ministerio Público, realizó un operativo de fiscalización del servicio de taxi en el Aeropuerto Internacional Jorge Chávez.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-mincetur-fiscaliza-taxis-el-aeropuerto-jorge-chavez-para-proteger-a-turistas-1104919.aspx",
+   "fecha": "2026-12-24T03:00:12Z",
+   "temas": [
+    "transporte",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Jorge Chávez",
+     "ubigeo": "060305",
+     "precision": "distrito",
+     "provincia": "Celendín",
+     "departamento": "Cajamarca",
+     "lon": -78.0918,
+     "lat": -6.94107,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "6fc547647a49",
    "titulo": "¿Cuánto gana un ingeniero meteorólogo en Perú? La carrera que la inteligencia artificial no puede reemplazar",
    "resumen": "La Universidad Nacional Agraria de La Molina es la única casa de estudios del Perú que forma profesionales en esta especialidad, reconocida por la Organización Meteorológica Mundial",
@@ -1007,6 +1616,67 @@
    ]
   },
   {
+   "id": "65c61f3a5f17",
+   "titulo": "Carabaya: César Tito exige trabajar con maquinaria desde ambos extremos para encontrar a las víctimas",
+   "resumen": "Huaico en San Gabán moviliza pedido de César Tito Rojas para operar maquinaria desde ambos extremos y encontrar a desaparecidos",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/carabaya-cesar-tito-exige-trabajar-con-maquinaria-desde-ambos-extremos-para-encontrar-a-las-victimas/",
+   "fecha": "2026-12-24T00:13:32Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Carabaya",
+     "ubigeo": "210300",
+     "precision": "provincia",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "92c9d18179c6",
+   "titulo": "Autoridades regionales elegidas para el periodo 2027-2030 reciben sus credenciales",
+   "resumen": "Credenciales electorales recibieron gobernadores y vicegobernadores de cinco regiones; Puno integra las 15 jurisdicciones de la segunda vuelta",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/autoridades-regionales-elegidas-para-el-periodo-2027-2030-reciben-sus-credenciales/",
+   "fecha": "2026-12-24T00:11:12Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "223289aedb51",
    "titulo": "ATU: El Metropolitano tendrá horario especial el jueves 24 y viernes 25 de diciembre",
    "resumen": "Este 25 de diciembre, miles de personas se movilizarán en Lima y Callao para visitar a sus familiares y amigos. Por ello, el Ministerio de Transportes y Comunicaciones (MTC), a través de la Autoridad de Transporte Urbano para Lima y Callao (ATU), informa los horarios que tendrán los servicios de…",
@@ -1154,6 +1824,32 @@
    ]
   },
   {
+   "id": "fafb58913f8d",
+   "titulo": "Más de 50 heridos del huaico en San Gabán fueron evacuados con apoyo de helicópteros",
+   "resumen": "Huaico en San Gabán deja más de 50 heridos evacuados por vía aérea y 15 pacientes críticos trasladados a hospitales especializados",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/mas-de-50-heridos-del-huaico-en-san-gaban-fueron-evacuados-con-apoyo-de-helicopteros/",
+   "fecha": "2026-12-24T00:00:44Z",
+   "temas": [
+    "desastres",
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "463da0258a0a",
    "titulo": "Minem autoriza a mineros artesanales de Apurímac",
    "resumen": "En una jornada calificada como histórica para el desarrollo productivo de la región Apurímac, el Ministerio de Energía y Minas (Minem) formalizó el inicio de actividades de operaciones mineras pertenecientes a la comunidad originaria quechua de Pampamarca, reafirmando que el tránsito hacia la…",
@@ -1187,6 +1883,31 @@
      "lat": -13.62888,
      "confianza": 0.85,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "338af1b645a3",
+   "titulo": "Lluvias, granizo y fuertes vientos pondrán en riesgo a 11 provincias de Puno hasta el sábado",
+   "resumen": "Lluvias en Puno afectarán a 11 provincias del 24 al 26 de diciembre, con tormentas eléctricas, granizo y vientos de hasta 45 km/h",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/lluvias-granizo-y-fuertes-vientos-pondran-en-riesgo-a-11-provincias-de-puno-hasta-el-sabado/",
+   "fecha": "2026-12-23T23:56:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210100",
+     "precision": "provincia",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.85,
+     "principal": true
     }
    ]
   },
@@ -1269,6 +1990,43 @@
      "lon": -77.9609,
      "lat": -6.42881,
      "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "4c3a8f3ff273",
+   "titulo": "Dos jóvenes heridas por el huaico de San Gabán reciben atención en el hospital de Macusani",
+   "resumen": "Huaico en San Gabán deja dos jóvenes heridas, de 34 y 18 años, evacuadas al Hospital San Martín de Porres de Macusani",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/dos-jovenes-heridas-por-el-huaico-de-san-gaban-reciben-atencion-en-el-hospital-de-macusani/",
+   "fecha": "2026-12-23T23:52:35Z",
+   "temas": [
+    "salud",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Macusani",
+     "ubigeo": "210301",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
      "principal": false
     }
    ]
@@ -1514,6 +2272,90 @@
      "lon": -77.03092,
      "lat": -12.04533,
      "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b0d04ee9563d",
+   "titulo": "Carabaya: heridos serán evacuados a pie ante la imposibilidad de trasladarlos en helicóptero",
+   "resumen": "Huaico en San Gabán obliga a trasladar heridos a pie; tres pacientes con posibles fracturas serán atendidos en el hospital de Macusani",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/carabaya-heridos-seran-evacuados-a-pie-ante-la-imposibilidad-de-trasladarlos-en-helicoptero/",
+   "fecha": "2026-12-23T23:41:53Z",
+   "temas": [
+    "salud",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Carabaya",
+     "ubigeo": "210300",
+     "precision": "provincia",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Macusani",
+     "ubigeo": "210301",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "3f83dddc2d59",
+   "titulo": "Huaico en San Gabán: cifra de fallecidos sube a 56 y trasladan otros 14 cuerpos a Macusani",
+   "resumen": "Huaico en San Gabán deja 56 fallecidos y 60 desaparecidos; Fiscalía coordina el traslado de 14 cuerpos a Macusani",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/huaico-en-san-gaban-cifra-de-fallecidos-sube-a-56-y-trasladan-otros-14-cuerpos-a-macusani/",
+   "fecha": "2026-12-23T23:37:17Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Macusani",
+     "ubigeo": "210301",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
      "principal": false
     }
    ]
@@ -2166,6 +3008,44 @@
    ]
   },
   {
+   "id": "5111bb82c5b2",
+   "titulo": "CIP Lima reconoce a María del Pilar Benavides por su trayectoria y aporte al sector minero",
+   "resumen": "La presidenta fundadora de OMA Perú recibió una distinción institucional en reconocimiento a su trayectoria profesional y contribución al desarrollo de la minería y la educación en el país. El Capítulo de Ingeniería de Minas del Colegio de Ingenieros del Perú – Consejo Departamental de Lima (CIP…",
+   "medio": "Rumbo Minero",
+   "medio_id": "rumbominero",
+   "url": "https://www.rumbominero.com/peru/noticias/mineria/cip-lima-maria-del-pilar-benavides-trayectoria-sector-minero/",
+   "fecha": "2026-12-23T22:36:51Z",
+   "temas": [
+    "mineria",
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.49,
+     "principal": true
+    },
+    {
+     "nombre": "María",
+     "ubigeo": "010511",
+     "precision": "distrito",
+     "provincia": "Luya",
+     "departamento": "Amazonas",
+     "lon": -77.9609,
+     "lat": -6.42881,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
    "id": "76d63f62ffb7",
    "titulo": "Ángel Tipe transforma la piedra de Huamanga en nacimientos y piezas decorativas para Navidad",
    "resumen": "El maestro artesano Ángel Tipe Gomez presenta una colección de nacimientos tallados en piedra de Huamanga, además de joyeros, aretes y piezas decorativas que resaltan la variedad de tonalidades naturales de este material emblemático de Ayacucho. Cada nacimiento requiere un proceso de talla y…",
@@ -2789,6 +3669,31 @@
    ]
   },
   {
+   "id": "b3214a0fe7de",
+   "titulo": "Cillóniz: Ica no está preparada para afrontar lluvias torrenciales",
+   "resumen": "El exgobernador regional advirtió sobre la vulnerabilidad de los centros poblados en Ica frente al fenómeno de El Niño. El impacto anticipado del fenómeno de El Niño y la posibilidad de que las precipitaciones se intensifiquen durante los primeros meses de 2027 generan preocupación por la…",
+   "medio": "Rumbo Minero",
+   "medio_id": "rumbominero",
+   "url": "https://www.rumbominero.com/actualidad/cilloniz-ica-no-esta-preparada-para-afrontar-lluvias-torrenciales/",
+   "fecha": "2026-12-23T22:00:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "a835df09fa6f",
    "titulo": "Prohíben extraer, vender y transportar camarón de río en Arequipa hasta marzo de 2027",
    "resumen": "El incumplimiento de la veda del camarón puede causar una denuncia penal",
@@ -2887,6 +3792,43 @@
    ]
   },
   {
+   "id": "85a306c505bf",
+   "titulo": "Minem entrega resoluciones de autorización a mineros artesanales de Apurímac",
+   "resumen": "Se formaliza operaciones de la Asociación de Mineros Artesanales Pepas de Oro de Pampamarca tras acreditar el cumplimiento de los requisitos técnicos, legales y ambientales. En una jornada calificada como histórica para el desarrollo productivo de la región Apurímac, el Ministerio de Energía y…",
+   "medio": "Rumbo Minero",
+   "medio_id": "rumbominero",
+   "url": "https://www.rumbominero.com/portada2/minem-mineros-artesanales-de-apurimac/",
+   "fecha": "2026-12-23T21:54:37Z",
+   "temas": [
+    "mineria"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pampamarca",
+     "ubigeo": "030205",
+     "ccpp": "0302050014",
+     "precision": "centro_poblado",
+     "provincia": "Andahuaylas",
+     "departamento": "Apurímac",
+     "lon": -73.52891,
+     "lat": -13.74513,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Apurímac",
+     "ubigeo": "030000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Apurímac",
+     "lon": -72.88598,
+     "lat": -13.62888,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "e690f9a2a453",
    "titulo": "Contraloría advierte riesgo de colapso en bajada de Armendáriz",
    "resumen": "La entidad advirtió que las precipitaciones asociadas al fenómeno El Niño podrían generar nuevos desprendimientos de tierra en el acantilado y afectar la plataforma del Parque Bicentenario, en Miraflores.",
@@ -2947,6 +3889,31 @@
      "lat": -13.16032,
      "confianza": 0.9,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "89063e35705c",
+   "titulo": "Ferias de fin de año en Juliaca reunirán a comerciantes de distintos rubros y vendedores de otras localidades",
+   "resumen": "Comerciantes de Juliaca registran a 2,500 afiliados de Sucmmma para identificarlos ante la llegada de vendedores por Navidad y Año Nuevo",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/ferias-de-fin-de-ano-en-juliaca-reuniran-a-comerciantes-de-distintos-rubros-y-vendedores-de-otras-localidades/",
+   "fecha": "2026-12-23T21:51:48Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
     }
    ]
   },
@@ -3025,6 +3992,31 @@
    ]
   },
   {
+   "id": "98d84d03b884",
+   "titulo": "Dictan nueve meses de prisión preventiva en Juliaca para investigado por presunta agresión sexual",
+   "resumen": "Prisión preventiva en Juliaca alcanza a Oriel Huamán por nueve meses tras intervención con una adolescente de 14 años en un videocine",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/dictan-nueve-meses-de-prision-preventiva-en-juliaca-para-investigado-por-presunta-agresion-sexual/",
+   "fecha": "2026-12-23T21:46:35Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "3080a567bbe6",
    "titulo": "San Gabán expone ante ministros las fallas en atención de emergencia",
    "resumen": "Ministro de Transportes llega a San Gabán para evaluar daños por huaico, mientras autoridades exigen maquinaria, combustible y atención sanitaria para los afectados El ministro de Transportes y Comunicaciones, José Angello Tangherlini Casal, llegó en un helicóptero del Ejército Peruano a San…",
@@ -3093,6 +4085,56 @@
      "lat": -12.04533,
      "confianza": 0.6,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "8f71837b76a4",
+   "titulo": "Regidor califica de improvisada instalación del árbol navideño en Puno y cuestiona resultado pese a gasto de S/ 34 mil",
+   "resumen": "Árbol navideño de Puno costó S/ 34 mil y el regidor Lizardo Rojas cuestionó su instalación y la falta de planificación municipal",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/regidor-califica-de-improvisada-instalacion-del-arbol-navideno-en-puno-y-cuestiona-resultado-pese-a-gasto-de-s-34-mil/",
+   "fecha": "2026-12-23T21:44:25Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "04c53f158f34",
+   "titulo": "Puno se queda sin Plan de Desarrollo Urbano: gestión municipal no lograría aprobarlo antes de dejar el cargo",
+   "resumen": "PDU de Puno sigue en Asesoría Legal y Edgar Mamani advierte que su aprobación quedaría para la próxima gestión municipal",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/puno-se-queda-sin-plan-de-desarrollo-urbano-gestion-municipal-no-lograria-aprobarlo-antes-de-dejar-el-cargo/",
+   "fecha": "2026-12-23T21:41:07Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
     }
    ]
   },
