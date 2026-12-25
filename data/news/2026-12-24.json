@@ -2,6 +2,290 @@
  "fecha": "2026-12-24",
  "noticias": [
   {
+   "id": "39524762836b",
+   "titulo": "Lluvias en Perú según el Senamhi: últimas noticias, zonas afectadas y pronóstico del clima hoy",
+   "resumen": "Lluvias en Lima HOY 22 de diciembre EN VIVO",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-ultimas-noticias-zonas-afectadas-y-pronostico-del-clima-hoy-segun-el-senamhi-coen-indeci-piura-tumbes-indeci-lbposting-noticia/",
+   "fecha": "2026-12-25T04:57:07Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a38bd814a94f",
+   "titulo": "Año Escolar 2027: DRELM inicia plan de monitoreo a instituciones educativas de Lima",
+   "resumen": "Con el propósito de verificar las condiciones en las que se preparan las instituciones educativas públicas para el Año Escolar 2027, la Dirección Regional de Educación de Lima Metropolitana (DRELM) inició un plan de monitoreo que comprenderá a 28 colegios de las siete UGEL de Lima Metropolitana.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ano-escolar-2027-drelm-inicia-plan-monitoreo-a-instituciones-educativas-lima-1105050.aspx",
+   "fecha": "2026-12-25T04:30:00Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "38a76c6f583d",
+   "titulo": "Produce entrega motobombas a Piura y La Libertad para proteger mercados ante El Niño",
+   "resumen": "El Ministerio de la Producción (Produce), a través del Programa Nacional de Diversificación Productiva (PNDP), entregó motobombas a las municipalidades de Sechura y Vice, en Piura, y Pacasmayo, en La Libertad, como parte de las acciones de protección de los mercados de abastos públicos ubicados en…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-produce-entrega-motobombas-a-piura-y-libertad-para-proteger-mercados-ante-nino-1105056.aspx",
+   "fecha": "2026-12-25T04:00:01Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Vice",
+     "ubigeo": "200805",
+     "precision": "distrito",
+     "provincia": "Sechura",
+     "departamento": "Piura",
+     "lon": -80.77625,
+     "lat": -5.42219,
+     "confianza": 0.63,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.5,
+     "principal": false
+    },
+    {
+     "nombre": "Sechura",
+     "ubigeo": "200800",
+     "precision": "provincia",
+     "provincia": "Sechura",
+     "departamento": "Piura",
+     "lon": -80.82224,
+     "lat": -5.55723,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Pacasmayo",
+     "ubigeo": "130700",
+     "precision": "provincia",
+     "provincia": "Pacasmayo",
+     "departamento": "La Libertad",
+     "lon": -79.51469,
+     "lat": -7.41841,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d91e6f653119",
+   "titulo": "Ola de calor: Río de Janeiro “arde” en Navidad con cinco grados más de lo normal",
+   "resumen": "Río de Janeiro está que arde con el intenso calor que azota a la ciudad y que este jueves alcanzó los 43 °C , debido a las altas temperaturas ocasionadas por una ola de calor que tiene a las autoridades en alerta máxima para proteger a la población.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ola-calor-rio-janeiro-arde-navidad-cinco-grados-mas-de-normal-1105043.aspx",
+   "fecha": "2026-12-25T04:00:01Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e04f5c14f118",
+   "titulo": "Senamhi advierte que los pirotécnicos deteriorarían el aire en Lima esta Navidad: estos son los distritos en mayor riesgo",
+   "resumen": "En Navidad de 2025, siete zonas de Lima registraron las mayores concentraciones de material particulado fino: Puente Piedra, San Martín de Porres, San Juan de Lurigancho, Santa Anita, Villa María del Triunfo, Campo de Marte y Pariachi.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/24/senamhi-advierte-que-los-pirotecnicos-deteriorarian-el-aire-en-lima-esta-navidad-estos-son-los-distritos-en-mayor-riesgo-435384",
+   "fecha": "2026-12-25T03:46:37Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puente Piedra",
+     "ubigeo": "150125",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.07702,
+     "lat": -11.86669,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "San Martín de Porres",
+     "ubigeo": "150135",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.05763,
+     "lat": -12.03005,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "San Juan de Lurigancho",
+     "ubigeo": "150132",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.01003,
+     "lat": -12.02963,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Santa Anita",
+     "ubigeo": "150137",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.97137,
+     "lat": -12.04378,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Villa María del Triunfo",
+     "ubigeo": "150143",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.94361,
+     "lat": -12.16248,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "fae026a020b1",
+   "titulo": "Temblor en Lima: sismo de magnitud 3,7 remeció Huacho, según IGP",
+   "resumen": "El sismo de hoy registró a 60 kilómetros al suroeste de Lomas y se produjo a una profundidad de 30 km, según informó el Instituto Geofísico del Perú (IGP).",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/24/temblor-en-lima-sismo-de-magnitud-37-remecio-huacho-segun-igp-1248120",
+   "fecha": "2026-12-25T03:39:02Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huacho",
+     "ubigeo": "150801",
+     "precision": "distrito",
+     "provincia": "Huaura",
+     "departamento": "Lima",
+     "lon": -77.61039,
+     "lat": -11.10813,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Lomas",
+     "ubigeo": "040311",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -74.85136,
+     "lat": -15.56971,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ],
+   "grupo": "955ddeae08a5"
+  },
+  {
    "id": "ac31cf4a92bd",
    "titulo": "Huancavelica: MIMP entrega kits de abrigo a personas afectadas por deslizamiento",
    "resumen": "Con la finalidad de proteger de las bajas temperaturas a la población víctima de los deslizamientos en el distrito de Ascensión, región Huancavelica, el Ministerio de la Mujer y Poblaciones Vulnerables (MIMP) entregó más de 900 kits de abrigo a niños de 0 a 5 años y adultos mayores damnificados.",
@@ -196,6 +480,53 @@
      "lat": -8.10012,
      "confianza": 0.7,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "654ec04b3fb3",
+   "titulo": "Loreto: un sismo de magnitud 4.6 se registró en la provincia de Datem del Marañón este 24 de diciembre",
+   "resumen": "Un sismo de magnitud 4.6 se registró en Barranca, Datem del Marañón (Loreto), hoy 24 de diciembre a las 19:50 horas. Revisa el reporte oficial del IGP y su intensidad.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/loreto/loreto-un-sismo-de-magnitud-46-se-la-provincia-de-datem-del-maranon-loreto-este-24-de-diciembre-ultimas-noticia/",
+   "fecha": "2026-12-25T01:37:43Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Barranca",
+     "ubigeo": "160701",
+     "precision": "distrito",
+     "provincia": "Datem del Marañón",
+     "departamento": "Loreto",
+     "lon": -76.55492,
+     "lat": -4.83111,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Datem del Marañón",
+     "ubigeo": "160700",
+     "precision": "provincia",
+     "provincia": "Datem del Marañón",
+     "departamento": "Loreto",
+     "lon": -76.55492,
+     "lat": -4.83111,
+     "confianza": 0.9,
+     "principal": false
     }
    ]
   },
@@ -521,6 +852,76 @@
      "lat": -12.16349,
      "confianza": 0.85,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "aff9c8231b6a",
+   "titulo": "Alerta por lluvias y tormentas eléctricas en Catacaos, Chulucanas, Sullana y Piura",
+   "resumen": "Diversas zonas de Piura, entre ellas Sullana, Catacaos y Chulucanas, registran intensas lluvias y tormentas eléctricas en vísperas de Navidad. Revisa el reporte.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/piura/fenomeno-el-nino-alerta-por-lluvias-y-tormentas-electricas-en-catacaos-chulucanas-y-piura-ultimas-noticia/",
+   "fecha": "2026-12-25T00:35:22Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Catacaos",
+     "ubigeo": "200105",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.67242,
+     "lat": -5.26727,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Alerta",
+     "ubigeo": "170303",
+     "ccpp": "1703030004",
+     "precision": "centro_poblado",
+     "provincia": "Tahuamanu",
+     "departamento": "Madre de Dios",
+     "lon": -69.23503,
+     "lat": -11.65636,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Chulucanas",
+     "ubigeo": "200401",
+     "precision": "distrito",
+     "provincia": "Morropón",
+     "departamento": "Piura",
+     "lon": -80.16034,
+     "lat": -5.09719,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Sullana",
+     "ubigeo": "200601",
+     "precision": "distrito",
+     "provincia": "Sullana",
+     "departamento": "Piura",
+     "lon": -80.68788,
+     "lat": -4.89044,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.9,
+     "principal": false
     }
    ]
   },
@@ -1962,6 +2363,31 @@
      "lat": -11.05667,
      "confianza": 0.9,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "90883ded838c",
+   "titulo": "Clima en Tarapoto: el estado del tiempo de mañana",
+   "resumen": "Tarapoto es una de las ciudades más visitadas de Perú por sus múltiples atractivos turísticos naturales",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/24/clima-en-tarapoto-el-estado-del-tiempo-de-manana/",
+   "fecha": "2026-12-24T22:16:24Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tarapoto",
+     "ubigeo": "220901",
+     "precision": "distrito",
+     "provincia": "San Martín",
+     "departamento": "San Martín",
+     "lon": -76.3602,
+     "lat": -6.48943,
+     "confianza": 0.7,
+     "principal": true
     }
    ]
   },
