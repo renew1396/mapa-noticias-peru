@@ -2,6 +2,3865 @@
  "fecha": "2026-12-25",
  "noticias": [
   {
+   "id": "b90ada0cbfa9",
+   "titulo": "Supermercados de Lima y horarios de Metro, Tottus y Plaza Vea",
+   "resumen": "Wong abriría desde las 7:00 a. m. y Makro desde las 7:30 a. m. en la mayoría de sus locales. L’article Supermercados de Lima y horarios de Metro, Tottus y Plaza Vea est apparu en premier sur Diario Satélite .",
+   "medio": "Diario Satélite",
+   "medio_id": "satelite",
+   "url": "https://satelite.pe/supermercados-lima-horarios-metro-tottus",
+   "fecha": "2026-12-25T22:59:03Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "80758f12da17",
+   "titulo": "Gobierno prepara puente aéreo para evacuar a pasajeros varados en Arequipa",
+   "resumen": "El Gobierno prepara un puente aéreo con dos helicópteros para evacuar a las personas que permanecen varadas en la Panamericana Sur, entre los sectores de Ático y Ocoña, en Arequipa.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/mindef-gobierno-prepara-puente-aereo-para-evacuar-a-pasajeros-varados-en-arequipa-noticia/",
+   "fecha": "2026-12-25T22:56:27Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "1c32c63c24d6",
+   "titulo": "Lurín: hallan numerosos peces muertos en la orilla de la playa Conchán",
+   "resumen": "La presencia de peces de diversas especies y aves marinas muertas en los alrededores de la refinería de Petroperú fue advertida por residentes de la zona.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/lurin-hallan-numerosos-peces-muertos-en-la-orilla-de-la-playa-conchan-noticia/",
+   "fecha": "2026-12-25T22:55:12Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lurín",
+     "ubigeo": "150119",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.87037,
+     "lat": -12.27466,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Conchán",
+     "ubigeo": "060408",
+     "precision": "distrito",
+     "provincia": "Chota",
+     "departamento": "Cajamarca",
+     "lon": -78.65577,
+     "lat": -6.44459,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a113545e4464",
+   "titulo": "Huaico en San Mateo bloquea la Carretera Central y deja varados a viajeros",
+   "resumen": "Un huaico en el kilómetro 95 de la Carretera Central, en San Mateo de Huanchor, bloqueó la vía durante la Navidad y dejó varados a cientos de viajeros con destino a Huánuco, Huancayo y Pasco. La concesionaria Deviandes despliega maquinaria pesada, pero las lluvias y deslizamientos dificultan las…",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/huaico-carretera-central-san-mateo-huanuco",
+   "fecha": "2026-12-25T22:50:05Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "100509",
+     "ccpp": "1005090075",
+     "precision": "centro_poblado",
+     "provincia": "Huamalíes",
+     "departamento": "Huánuco",
+     "lon": -76.80515,
+     "lat": -9.51184,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Huancayo",
+     "ubigeo": "100802",
+     "ccpp": "1008020094",
+     "precision": "centro_poblado",
+     "provincia": "Pachitea",
+     "departamento": "Huánuco",
+     "lon": -75.90343,
+     "lat": -9.8477,
+     "confianza": 0.5,
+     "principal": false
+    },
+    {
+     "nombre": "Pasco",
+     "ubigeo": "190000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Pasco",
+     "lon": -76.25691,
+     "lat": -10.68258,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ],
+   "grupo": "87dc65e30c02"
+  },
+  {
+   "id": "cae6df765ec8",
+   "titulo": "Fuegos artificiales deterioraron la calidad del aire en Lima durante Navidad: estas fueron las zonas más contaminadas",
+   "resumen": "El humo generado por los fuegos artificiales elevó la presencia de partículas contaminantes en el ambiente. Senamhi identificó las zonas más afectadas y recomendó evitar la exposición al aire libre durante los episodios de mala calidad del aire",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/fuegos-artificiales-deterioraron-la-calidad-del-aire-en-lima-durante-navidad-estas-fueron-las-zonas-mas-contaminadas/",
+   "fecha": "2026-12-25T22:37:22Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "0c4b8fd1f7ba",
+   "titulo": "Una niña de 3,3 kilos fue la primera bebé de Navidad en la Maternidad de Lima: EsSalud reportó otros siete nacimientos",
+   "resumen": "Los nacimientos se registraron durante la madrugada del 25 de diciembre. Entre los recién nacidos figura un bebé prematuro en Tarapoto, que permanece estable bajo cuidados especializados",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/una-nina-de-33-kilos-fue-la-primera-bebe-de-navidad-en-la-maternidad-de-lima-essalud-reporto-otros-siete-nacimientos/",
+   "fecha": "2026-12-25T22:37:02Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Tarapoto",
+     "ubigeo": "220901",
+     "precision": "distrito",
+     "provincia": "San Martín",
+     "departamento": "San Martín",
+     "lon": -76.3602,
+     "lat": -6.48943,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d2750982ddb0",
+   "titulo": "Arequipa: Joven de 20 años muere tras choque tras choque entre motocicleta y tráiler en Camaná",
+   "resumen": "Un joven de aproximadamente 20 años perdió la vida en un accidente de tránsito registrado en la carretera Panamericana Sur, a la altura del sector La Pampa, distrito de Samuel Pastor, en la provincia de Camaná.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-joven-de-20-anos-muere-tras-choque-tras-choque-entre-motocicleta-y-trailer-en-camana-noticia/",
+   "fecha": "2026-12-25T22:36:28Z",
+   "temas": [
+    "transporte",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Pampa",
+     "ubigeo": "040208",
+     "ccpp": "0402080001",
+     "precision": "centro_poblado",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.69912,
+     "lat": -16.61361,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Camaná",
+     "ubigeo": "040200",
+     "precision": "provincia",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.71149,
+     "lat": -16.62466,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Samuel Pastor",
+     "ubigeo": "040208",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.69912,
+     "lat": -16.61361,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "4e2115dd8f2b",
+   "titulo": "“Descansa en paz, mi vida”: padre da el último adiós a sus dos hijas fallecidas tras derrumbe de pared en Piura",
+   "resumen": "La tragedia ocurrió la noche del 22 de diciembre en el distrito de La Unión. Familiares, amigos y pobladores acompañaron el sepelio de las niñas, cuya familia esperaba compartir la Navidad.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/25/descansa-en-paz-mi-vida-padre-da-el-ultimo-adios-a-sus-dos-hijas-fallecidas-tras-derrumbe-de-pared-en-piura-1800625",
+   "fecha": "2026-12-25T22:34:11Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Unión",
+     "ubigeo": "200110",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.73733,
+     "lat": -5.38821,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "95693cd67f63",
+   "titulo": "Alfredo Benavides sorprendió a Giacomo y sus hermanos al disfrazarse de Grinch en Navidad",
+   "resumen": "El humorista llegó vestido de verde y con el rostro pintado a la casa de Giacomo, donde estaban reunidos sus hijos Rafaella, Stefano Tosso, Doménico y su expareja María Fernanda Ubierna",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/alfredo-benavides-sorprendio-a-giacomo-y-sus-hermanos-al-disfrazarse-de-grinch-en-navidad/",
+   "fecha": "2026-12-25T22:23:39Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "6a9ac51f1cc1",
+   "titulo": "Calor de 35 °C en Ica y lluvias en la selva: atención para cultivos de exportación",
+   "resumen": "Ica alcanzará 35 °C este viernes 25 de diciembre, mientras Piura y Chiclayo superarán los 30 °C, según el reporte de RPP. En la selva se esperan chubascos y en Tumbes tormentas eléctricas. El calor exige mayor atención en el riego y la sanidad de cultivos de exportación como uva de mesa, mango y…",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/calor-35-grados-ica-lluvias-selva-atencion-cultivos",
+   "fecha": "2026-12-25T22:20:08Z",
+   "temas": [
+    "economia",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110101",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "46de3a32b4f3",
+   "titulo": "Defensoría del Pueblo pide intervención inmediata por huaico en Huarochirí",
+   "resumen": "La Defensoría del Pueblo exhortó a las autoridades a intervenir de inmediato en Huarochirí ante la interrupción de la Carretera Central por un huaico ocurrido la noche del 24 de diciembre. El deslizamiento bloqueó ambos carriles entre los kilómetros 95 y 96 y dejó varados a cientos de pasajeros.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/defensoria-pide-intervencion-inmediata-huaico-huarochiri",
+   "fecha": "2026-12-25T22:20:07Z",
+   "temas": [
+    "conflicto_social",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a23dbdc0e996",
+   "titulo": "Navidad en Lima 2026: contaminación del aire aumentó por uso de pirotécnicos en varios distritos",
+   "resumen": "El uso de productos pirotécnicos durante las celebraciones de Navidad provocó un incremento de contaminantes en el aire de varios distritos de Lima durante las primeras horas del 25 de diciembre.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/navidad-en-lima-2026-contaminacion-del-aire-aumento-por-uso-de-pirotecnicos-en-varios-distritos-noticia/",
+   "fecha": "2026-12-25T22:17:29Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "2737c44b21f4",
+   "titulo": "Navidad en Lima: miles de personas acuden a la playa Agua Dulce para disfrutar del feriado (FOTOS)",
+   "resumen": "Familias y grupos de amigos llegaron desde tempranas horas al concurrido balneario de Chorrillos para pasar el día junto al mar durante las celebraciones navideñas.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/navidad-en-lima-miles-de-personas-acuden-a-la-playa-agua-dulce-para-disfrutar-del-feriado-fotos-noticia/",
+   "fecha": "2026-12-25T22:16:52Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Agua Dulce",
+     "ubigeo": "150501",
+     "ccpp": "1505010007",
+     "precision": "centro_poblado",
+     "provincia": "Cañete",
+     "departamento": "Lima",
+     "lon": -76.42553,
+     "lat": -13.08955,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Chorrillos",
+     "ubigeo": "150108",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.01647,
+     "lat": -12.1769,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "03787d2c364e",
+   "titulo": "Huaico en Arequipa dañó 60 kilómetros de la Panamericana Sur: Autoridades preparan evacuaciones aéreas para afectados",
+   "resumen": "El Ministerio de Defensa alista un puente aéreo para rescatar a pasajeros varados entre Ático y Ocoña. Las operaciones dependerán de que mejoren las condiciones meteorológicas en la zona",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/huaico-en-arequipa-dano-60-kilometros-de-la-panamericana-sur-autoridades-preparan-evacuaciones-aereas-para-afectados/",
+   "fecha": "2026-12-25T22:16:25Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "3fb6c08a6887",
+   "titulo": "Lurín: reportan gran cantidad de peces muertos en orillas de playa Conchán",
+   "resumen": "Ciudadanos denunciaron al Rotafono la aparición de diversas especies de peces y aves marinas en esta playa del sur. Según indicaron, pese a la situación, las autoridades del distrito no han llegado para retirarlas.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/actualidad/lurin-reportan-gran-cantidad-de-peces-muertos-en-orillas-de-playa-conchan-noticia-1724403",
+   "fecha": "2026-12-25T22:07:16Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lurín",
+     "ubigeo": "150119",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.87037,
+     "lat": -12.27466,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Conchán",
+     "ubigeo": "060408",
+     "precision": "distrito",
+     "provincia": "Chota",
+     "departamento": "Cajamarca",
+     "lon": -78.65577,
+     "lat": -6.44459,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "748a505bf873",
+   "titulo": "Fotos y videos del huaico que bloqueó la Carretera Central en Navidad: pasajeros cruzan por puentes improvisados en San Mate",
+   "resumen": "La emergencia comenzó durante la Nochebuena en la provincia de Huarochirí y afectó a buses interprovinciales, camiones y vehículos particulares. Los trabajos para recuperar la circulación enfrentan dificultades por las condiciones del terreno",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/fotos-y-videos-del-huaico-que-bloqueo-la-carretera-central-en-navidad-pasajeros-cruzan-por-puentes-improvisados-en-san-mate/",
+   "fecha": "2026-12-25T22:06:54Z",
+   "temas": [
+    "desastres",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "659297d880d0",
+   "titulo": "Defensoría del Pueblo exhorta intervención inmediata para atender emergencia en Huarochirí",
+   "resumen": "La Defensoría del Pueblo exhortó a las autoridades competentes a intervenir de manera inmediata para atender la emergencia generada en la provincia de Huarochirí (Lima) ante la interrupción de la Carretera Central a causa de las intensas lluvias producidas en la víspera.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-defensoria-del-pueblo-exhorta-intervencion-inmediata-para-atender-emergencia-huarochiri-1105110.aspx",
+   "fecha": "2026-12-25T22:00:01Z",
+   "temas": [
+    "conflicto_social",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e06600c7b5d6",
+   "titulo": "Desde la medianoche del 25 de diciembre: más de 300 operarios retiran 900 toneladas de residuos en el Cercado de Lima",
+   "resumen": "El operativo comenzó a las 00.00 horas del 25 de diciembre y abarcó seis zonas del Cercado. Más de 300 trabajadores participaron en las labores de limpieza.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/25/desde-la-medianoche-del-25-de-diciembre-mas-de-300-operarios-retiran-900-toneladas-de-residuos-en-el-cercado-de-lima-1945150",
+   "fecha": "2026-12-25T21:55:29Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "4ce41f104a92",
+   "titulo": "Arequipa: Habilitan dos refugios temporales en Camaná ante riesgos de nuevos huaicos",
+   "resumen": "Ante las intensas lluvias y el riesgo de nuevos huaicos, la Municipalidad Distrital de Samuel Pastor, en la provincia de Camaná, región Arequipa, habilitó dos refugios temporales para albergar a las familias que podrían resultar afectadas por las precipitaciones.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-habilitan-dos-refugios-temporales-en-camana-ante-riesgos-de-nuevos-huaicos-noticia/",
+   "fecha": "2026-12-25T21:53:25Z",
+   "temas": [
+    "desastres",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Samuel Pastor",
+     "ubigeo": "040208",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.69912,
+     "lat": -16.61361,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Camaná",
+     "ubigeo": "040200",
+     "precision": "provincia",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.71149,
+     "lat": -16.62466,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "73ccfb0c1436",
+   "titulo": "Comando Unificado: PNP captura a dos personas investigadas por extorsión en La Libertad",
+   "resumen": "Como parte de las acciones del Comando Unificado para combatir la extorsión en La Libertad, la Policía Nacional del Perú (PNP) ejecutó intervenciones que permitieron detener a dos personas investigadas por este delito en las provincias de Trujillo y Pacasmayo.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-comando-unificado-pnp-captura-a-dos-personas-investigadas-extorsion-la-libertad-1105111.aspx",
+   "fecha": "2026-12-25T21:48:34Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130100",
+     "precision": "provincia",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Pacasmayo",
+     "ubigeo": "130700",
+     "precision": "provincia",
+     "provincia": "Pacasmayo",
+     "departamento": "La Libertad",
+     "lon": -79.51469,
+     "lat": -7.41841,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e745f43ce485",
+   "titulo": "Arequipa: pasajeros varados por deslizamientos en la carretera Panamericana Sur piden auxilio",
+   "resumen": "Rotafono de RPP | Ciudadanos y conductores, varados hace dos días, claman por maquinarias para limpiar vía nacional a fin de llegar a sus destinos en Arequipa o Lima.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/rotafono/emergencias/arequipa-pasajeros-varados-por-deslizamientos-en-la-carretera-panamericana-sur-piden-auxilio-noticia-1724400",
+   "fecha": "2026-12-25T21:45:59Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d1e56d9fd600",
+   "titulo": "Vecinos de la salida a Lampa aseguran que fiscalizaran desde el primer día de gestión del alcalde electo de la provincia de San Román",
+   "resumen": "Dirigentes de 65 urbanizaciones de la salida a Lampa anuncian que fiscalizarán la gestión del alcalde electo de San Román, Máximo Ramón Lanza Umiña, para exigir el cumplimiento de sus compromisos de campaña, entre ellos el asfaltado de vías, construcción de veredas y un estadio en Unocolla, además…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/vecinos-de-la-salida-a-lampa-aseguran-que-fiscalizaran-desde-el-primer-dia-de-gestion-del-alcalde-electo-de-la-provincia-de-san-roman/",
+   "fecha": "2026-12-25T21:41:24Z",
+   "temas": [
+    "politica_local",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Unocolla",
+     "ubigeo": "211101",
+     "ccpp": "2111010016",
+     "precision": "centro_poblado",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.19239,
+     "lat": -15.44157,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lampa",
+     "ubigeo": "210700",
+     "precision": "provincia",
+     "provincia": "Lampa",
+     "departamento": "Puno",
+     "lon": -70.36782,
+     "lat": -15.36469,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "San Román",
+     "ubigeo": "211100",
+     "precision": "provincia",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "353f2deb22fb",
+   "titulo": "Puno: huaico en San Gabán deja 72 fallecidos y mantiene interrumpida la vía Interoceánica",
+   "resumen": "El desastre también dejó 57 heridos y 31 personas desaparecidas. El COER reportó la destrucción de 19 viviendas y daños en otras 54, además de pérdidas en terrenos agrícolas.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/puno/puno-huaico-en-san-gaban-deja-72-fallecidos-y-mantiene-interrumpida-la-via-interoceanica-noticia/",
+   "fecha": "2026-12-25T21:40:35Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e53e836eed6a",
+   "titulo": "Minem inicia masificación del gas natural en Ayacucho con proyecto que beneficiará inicialmente a más de 62 mil habitantes",
+   "resumen": "El Ministerio de Energía y Minas (Minem) dio inicio formal al proyecto de masificación del gas natural en Ayacucho, con la puesta de la primera piedra en el centro poblado de Uchuypampa, distrito de Tambillo, provincia de Huamanga, en una ceremonia encabezada por el titular del sector, Guillermo…",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/economia/peru/minem-inicia-masificacion-del-gas-natural-en-ayacucho-con-proyecto-que-beneficiara-inicialmente-a-mas-de-62-mil-habitantes-l-ultimas-noticia/",
+   "fecha": "2026-12-25T21:33:56Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050101",
+     "precision": "distrito",
+     "provincia": "Huamanga",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Uchuypampa",
+     "ubigeo": "050113",
+     "ccpp": "0501130020",
+     "precision": "centro_poblado",
+     "provincia": "Huamanga",
+     "departamento": "Ayacucho",
+     "lon": -74.17199,
+     "lat": -13.20274,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Tambillo",
+     "ubigeo": "050113",
+     "precision": "distrito",
+     "provincia": "Huamanga",
+     "departamento": "Ayacucho",
+     "lon": -74.11057,
+     "lat": -13.19477,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Huamanga",
+     "ubigeo": "050100",
+     "precision": "provincia",
+     "provincia": "Huamanga",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "8826e0647ab8",
+   "titulo": "Cajamarca: sismo de magnitud 3.5 se registró en Jaén este 25 de diciembre",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/cajamarca/cajamarca-sismo-de-magnitud-35-se-registro-en-jaen-este-25-de-diciembre-ultimas-noticia/",
+   "fecha": "2026-12-25T21:33:52Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Jaén",
+     "ubigeo": "060801",
+     "precision": "distrito",
+     "provincia": "Jaén",
+     "departamento": "Cajamarca",
+     "lon": -78.8091,
+     "lat": -5.70892,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Cajamarca",
+     "ubigeo": "060000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cajamarca",
+     "lon": -78.5107,
+     "lat": -7.1546,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e3e1b3512413",
+   "titulo": "Beneficencia de San Román garantiza atención en los cementerios de Juliaca durante las fiestas de fin de año",
+   "resumen": "Los cuatro cementerios administrados por la Beneficencia San Román atenderán de 8:00 a. m. a 5:00 p. m. durante las fiestas de fin de año. Se reforzarán los controles de ingreso y estará prohibido llevar bebidas alcohólicas, alimentos, bancas, sombrillas y mascotas para garantizar el orden y la…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/beneficencia-de-san-roman-garantiza-atencion-en-los-cementerios-de-juliaca-durante-las-fiestas-de-fin-de-ano/",
+   "fecha": "2026-12-25T21:32:36Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "San Román",
+     "ubigeo": "211100",
+     "precision": "provincia",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0e48cc45576f",
+   "titulo": "Navidad en Lima: municipio recoge más de 900 toneladas de basura tras la Nochebuena",
+   "resumen": "El operativo de limpieza se inició a la medianoche del 25 de diciembre con la intervención de más de 300 trabajadores municipales. Las mayores cantidades de basura fueron retiradas de Mirones Bajo y Barrios Altos.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/navidad-en-lima-municipio-recoge-mas-de-900-toneladas-de-basura-tras-la-nochebuena-noticia/",
+   "fecha": "2026-12-25T21:27:06Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8c4d239df4b3",
+   "titulo": "Navidad 2026: siete bebés nacieron en hospitales de EsSalud durante la madrugada del 25 de diciembre",
+   "resumen": "Siete familias recibieron la Navidad con la llegada de un nuevo integrante. Durante la madrugada del 25 de diciembre, cuatro niñas y tres niños nacieron en hospitales del Seguro Social de Salud (EsSalud) ubicados en Lima, Lambayeque, Arequipa y San Martín, informó la institución.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/navidad-2026-siete-bebes-nacieron-en-hospitales-de-essalud-durante-la-madrugada-del-25-de-diciembre-noticia/",
+   "fecha": "2026-12-25T21:18:05Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220303",
+     "precision": "distrito",
+     "provincia": "El Dorado",
+     "departamento": "San Martín",
+     "lon": -76.7405,
+     "lat": -6.51441,
+     "confianza": 0.5,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "9f7f983f872e",
+   "titulo": "¡Contaminación en Navidad! Uso de pirotécnicos deterioró la calidad del aire en Lima",
+   "resumen": "¡Contaminación en Navidad! En las primeras horas de hoy, 25 de diciembre, se incrementaron las concentraciones de material particulado con diámetro menor a 2.5 micras (PM2.5) en diferentes distritos de Lima “debido al uso de productos pirotécnicos en el contexto de las celebraciones navideñas”.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-contaminacion-navidad-uso-pirotecnicos-deterioro-calidad-del-aire-lima-1105109.aspx",
+   "fecha": "2026-12-25T21:17:09Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.63,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "f11ca7363a82",
+   "titulo": "Incautan más de 200 kilos de pirotécnicos ilegales en el centro de la ciudad de Ica",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/incautan-mas-de-200-kilos-de-pirotecnicos-ilegales-en-el-centro-de-la-ciudad-de-ica-noticia/",
+   "fecha": "2026-12-25T21:12:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110101",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "4345802a8e21",
+   "titulo": "Rusia asegura que los 3 helicópteros del Ejército peruano que reparó están 100% operativos",
+   "resumen": "La Embajada de la Federación Rusa en el Perú comunicó que envió a Lima a un ingeniero de la empresa fabricante para verificar si era cierto que la aeronave con matrícula EP-669 sufrió un problema de pérdida de potencia, pero que encontró todo dentro de lo normal.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/25/rusia-asegura-que-los-3-helicopteros-del-ejercito-peruano-que-reparo-estan-100-operativos-milenium-veladi-hnews-280450",
+   "fecha": "2026-12-25T21:09:45Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f25ccc97068a",
+   "titulo": "Huaicos y derrumbes destrozan tramo Atico-Ocoña en Arequipa: piden suspender venta de pasajes entre Lima y el sur",
+   "resumen": "Provías Nacional restringió el paso en el peaje de Atico y el puente Ocoña. El Gobierno Regional pidió suspender la venta de pasajes entre Lima y Arequipa y evitar desplazamientos hacia la zona afectada.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/25/huaicos-y-derrumbes-destrozan-tramo-aticoocona-en-arequipa-piden-suspender-venta-de-pasajes-entre-lima-y-el-sur-2462950",
+   "fecha": "2026-12-25T21:08:04Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.63,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "38f38f7b8813",
+   "titulo": "Tragedia en Puno: huaico en San Gabán deja hasta el momento 72 fallecidos, 57 heridos y 31 desaparecidos",
+   "resumen": "La magnitud del impacto del fenómeno se evidencia también en la destrucción de 19 viviendas, mientras que otras 10 han quedado inhabitables y 44 resultaron afectadas. Además, el tránsito en la carretera Interoceánica PE-34B permanece interrumpido a causa de la afectación de aproximadamente dos…",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/tragedia-en-puno-huaico-en-san-gaban-deja-hasta-el-momento-72-fallecidos-57-heridos-y-31-desaparecidos-noticia-1724395",
+   "fecha": "2026-12-25T21:07:21Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "grupo": "b3422d067106"
+  },
+  {
+   "id": "ed2be4239220",
+   "titulo": "Huaico destruyó parte de la Carretera Central: Ositrán advierte que el desbloqueo demorará",
+   "resumen": "El deslizamiento afectó la plataforma de la vía en San Mateo. Mientras continúan las labores de limpieza y reparación, el Ministerio de Transportes recomendó usar cinco rutas alternas",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/huaico-destruyo-parte-de-la-carretera-central-ositran-advierte-que-el-desbloqueo-demorara/",
+   "fecha": "2026-12-25T21:04:20Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "150722",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.30063,
+     "lat": -11.75927,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "7b11a1ac4305",
+   "titulo": "¿Lluvia en Chiclayo?: el pronóstico del clima del viernes 25 de diciembre",
+   "resumen": "La ciudad experimenta un clima desértico con escasas precipitaciones, aunque la cercanía al mar le da cierta humedad",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/lluvia-en-chiclayo-el-pronostico-del-clima-del-viernes-25-de-diciembre/",
+   "fecha": "2026-12-25T21:01:17Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f278c7656951",
+   "titulo": "Chiclayo: municipio responde con motobombas ante inundaciones por lluvias intensas",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/peru/chiclayo-municipio-responde-con-motobombas-ante-inundaciones-por-lluvias-intensas-noticia/",
+   "fecha": "2026-12-25T21:00:27Z",
+   "temas": [
+    "desastres",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f0c771104243",
+   "titulo": "Gobierno despliega helicópteros y maquinaria para atender a varados en la Carretera Central y la Panamericana Sur",
+   "resumen": "El Gobierno informó que implementa acciones para atender a los pasajeros varados por huaicos en la Carretera Central (Huarochirí) y la Panamericana Sur (Arequipa). Transportes detalló trabajos de drenaje y cinco rutas alternativas; Defensa anunció un puente aéreo con dos helicópteros.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/huaicos-carretera-central-panamericana-sur-varados",
+   "fecha": "2026-12-25T21:00:14Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.42,
+     "principal": true
+    },
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "1469c1ba3877",
+   "titulo": "Huaico en Huarochirí daña gravemente Carretera Central y IIRSA Centro",
+   "resumen": "Un huaico en el kilómetro 95 de la Carretera Central, en Huarochirí, causó daños graves en la calzada y en la IIRSA Centro. Ositrán recomienda rutas alternas por Canta o Pisco mientras continúan las labores de limpieza.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/huaico-huarochiri-carretera-central-iirsa-centro",
+   "fecha": "2026-12-25T21:00:12Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Canta",
+     "ubigeo": "150400",
+     "precision": "provincia",
+     "provincia": "Canta",
+     "departamento": "Lima",
+     "lon": -76.62447,
+     "lat": -11.46718,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "26a34b33919b",
+   "titulo": "Ica: denuncian que tesorera desapareció con 20 mil soles de la fiesta de promoción",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/ica-denuncian-que-tesorera-desaparecio-con-20-mil-soles-de-la-fiesta-de-promocion-noticia/",
+   "fecha": "2026-12-25T21:00:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110101",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a8456e23f42b",
+   "titulo": "Ministro de Defensa anuncia puente aéreo en Atico y Ocoña, en Arequipa",
+   "resumen": "El ministro de Defensa, Rafael Belaunde, anunció hoy un puente aéreo para el traslado de personas que se encuentran atrapadas por causa de los derrumbes en las zonas de Atico y Ocoña, en la región Arequipa.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ministro-defensa-anuncia-puente-aereo-atico-y-ocona-arequipa-1105107.aspx",
+   "fecha": "2026-12-25T21:00:00Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0645ad74c1c0",
+   "titulo": "MML recoge más de 900 toneladas de residuos tras las celebraciones navideñas",
+   "resumen": "La Municipalidad Metropolitana de Lima (MML), a través de la Gerencia de Servicios a la Ciudad y Gestión Ambiental, recogió más de 900 toneladas de residuos sólidos en el Cercado de Lima, como resultado de las labores de limpieza y mantenimiento integral realizadas tras las celebraciones navideñas.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-mml-recoge-mas-900-toneladas-residuos-tras-las-celebraciones-navidenas-1105100.aspx",
+   "fecha": "2026-12-25T21:00:00Z",
+   "temas": [
+    "medio_ambiente",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0fa512d2224b",
+   "titulo": "Incendio de grandes proporciones se registra en Alto Molino, Río Grande",
+   "resumen": "Un incendio de grandes proporciones se reporta en el sector de Alto Molino, en Río Grande, Arequipa. Según los primeros reportes, las llamas se expanden rápidamente debido a los fuertes vientos que se registran en la zona. La emergencia genera preocupación entre los pobladores. Se espera la…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/25/incendio-de-grandes-proporciones-se-registra-en-alto-molino-rio-grande/",
+   "fecha": "2026-12-25T20:54:05Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Alto Molino",
+     "ubigeo": "040606",
+     "ccpp": "0406060021",
+     "precision": "centro_poblado",
+     "provincia": "Condesuyos",
+     "departamento": "Arequipa",
+     "lon": -73.13074,
+     "lat": -15.93272,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Río Grande",
+     "ubigeo": "040606",
+     "precision": "distrito",
+     "provincia": "Condesuyos",
+     "departamento": "Arequipa",
+     "lon": -73.13124,
+     "lat": -15.93993,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "4b18b2ae0b4a",
+   "titulo": "Huaico en la Carretera Central bloqueó el kilómetro 95 en Huarochirí y decenas arriesgaron su vida cruzando un puente improvisado",
+   "resumen": "Un viajero construyó la única salida disponible con tablas y fierros mientras niños, ancianos y personas con bultos se aferraban a una soga sobre el caudal activo, sin presencia de autoridades durante 15 horas",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/huaico-en-la-carretera-central-bloqueo-el-kilometro-95-en-huarochiri-y-decenas-arriesgaron-su-vida-cruzando-un-puente-improvisado/",
+   "fecha": "2026-12-25T20:54:01Z",
+   "temas": [
+    "infraestructura",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "11712bf3b4e1",
+   "titulo": "Chiclayo: hallan muerto a obrero de 40 años dentro de vivienda y sospechan de un homicidio",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/chiclayo-hallan-muerto-a-obrero-de-40-anos-dentro-de-vivienda-y-sospechan-de-un-homicidio-noticia/",
+   "fecha": "2026-12-25T20:52:19Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "eac298b49556",
+   "titulo": "Helian sería el segundo bebé nacido en Navidad en Arequipa",
+   "resumen": "La Navidad trajo una nueva alegría para una familia arequipeña con la llegada de Helian Mamani Chancavilcas, quien nació a las 3:58 de la madrugada de este 25 de diciembre en un establecimiento de EsSalud, ubicado en el distrito de Yanahuara.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/helian-seria-el-segundo-bebe-nacido-en-navidad-en-arequipa-noticia/",
+   "fecha": "2026-12-25T20:52:01Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Yanahuara",
+     "ubigeo": "040126",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.53625,
+     "lat": -16.38188,
+     "confianza": 0.59,
+     "principal": true
+    },
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "98b03462048e",
+   "titulo": "Lambayeque enfrenta una alerta sanitaria por lluvias: seis muertos por leptospirosis y más de 31 mil casos de dengue",
+   "resumen": "Las precipitaciones dejaron aniegos en Chiclayo, incluso cerca del área de emergencia del principal establecimiento de salud de la región",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/lambayeque-enfrenta-una-alerta-sanitaria-por-lluvias-seis-muertos-por-leptospirosis-y-mas-de-31-mil-casos-de-dengue/",
+   "fecha": "2026-12-25T20:50:13Z",
+   "temas": [
+    "salud",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "06f01b5170ce",
+   "titulo": "Huaico bloquea la Carretera Central en San Mateo y el MTC aún no fija fecha de reapertura",
+   "resumen": "Un huaico interrumpió el tránsito en ambos sentidos de la Carretera Central a la altura del kilómetro 95, en San Mateo, Huarochirí. El MTC desplegó maquinaria y coordina con Indeci la atención a los pasajeros varados, pero la reapertura depende de una evaluación técnica.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/huaico-bloquea-carretera-central-san-mateo-mtc-sin-fecha-reapertura",
+   "fecha": "2026-12-25T20:50:05Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "150722",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.30063,
+     "lat": -11.75927,
+     "confianza": 0.5,
+     "principal": true
+    },
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "d4e7d816ced0",
+   "titulo": "Chincha: hampones amenazan con arma de fuego a trabajadores para robar dinero de distribuidora",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/chincha-hampones-amenazan-a-trabajadores-para-robar-dinero-de-distribuidora-noticia/",
+   "fecha": "2026-12-25T20:50:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chincha",
+     "ubigeo": "110200",
+     "precision": "provincia",
+     "provincia": "Chincha",
+     "departamento": "Ica",
+     "lon": -76.13251,
+     "lat": -13.4182,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "07497eff2873",
+   "titulo": "Recomiendan a la próxima gestión municipal a continuar con los operativos a video cines en Juliaca",
+   "resumen": "DEMUNA exhorta a la próxima gestión municipal de San Román a continuar con los operativos en video cines, cabinas de internet y karaokes de Juliaca, tras detectar la presencia de escolares que faltaban a clases y presuntamente consumían bebidas alcohólicas Desde la Defensoría Municipal de la Niña…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/recomiendan-a-la-proxima-gestion-municipal-a-continuar-con-los-operativos-a-video-cines-en-juliaca/",
+   "fecha": "2026-12-25T20:49:43Z",
+   "temas": [
+    "educacion",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "San Román",
+     "ubigeo": "211100",
+     "precision": "provincia",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d82554fa4816",
+   "titulo": "BCR pone en circulación moneda de S/1 alusiva a la Cultura de Lima de la serie “Cerámica Precolombina Peruana”",
+   "resumen": "El Banco Central de Reserva (BCR) puso en circulación desde el 10 de diciembre de 2026, la sexta moneda de la Serie Numismática “Cerámica Precolombina Peruana”, correspondiente a la cultura Lima.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/economia/peru/bcr-pone-en-circulacion-moneda-de-s1-alusiva-a-la-cultura-de-lima-de-la-serie-ceramica-precolombina-peruana-l-ultimas-noticia/",
+   "fecha": "2026-12-25T20:49:28Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "adba4628812a",
+   "titulo": "“Toda la vida es lo mismo”: dos baipases de Lima Sur se anegaron tras la persistente llovizna que cayó en Navidad",
+   "resumen": "Un equipo de RPP recorrió este viernes Villa El Salvador y Villa María del Triunfo, dos de los distritos más afectados por la intensa garúa que cayó en la capital.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/actualidad/dos-baipases-de-lima-sur-se-anegaron-tras-la-persistente-llovizna-que-cayo-en-navidad-toda-la-vida-es-lo-mismo-noticia-1724393",
+   "fecha": "2026-12-25T20:45:37Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Villa María del Triunfo",
+     "ubigeo": "150143",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.94361,
+     "lat": -12.16248,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "614e10a04189",
+   "titulo": "La Libertad: Durante sepelio de víctima cae implicado en crimen",
+   "resumen": "El lunes 21 de diciembre, Walter Tantaleán Atalaya (32), conductor de una camioneta que prestaba servicio de colectivo en la ruta Chepén–Chiclayo, fue asesinado a balazos en la carretera Panamericana Norte, a pocos metros del peaje de Pacanguilla, en el distrito de Pacanga, provincia de Chepén.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/la-libertad-durante-sepelio-de-victima-cae-implicado-en-crimen-noticia/",
+   "fecha": "2026-12-25T20:42:35Z",
+   "temas": [
+    "infraestructura",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pacanguilla",
+     "ubigeo": "130402",
+     "ccpp": "1304020019",
+     "precision": "centro_poblado",
+     "provincia": "Chepén",
+     "departamento": "La Libertad",
+     "lon": -79.44389,
+     "lat": -7.1537,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Chepén",
+     "ubigeo": "130400",
+     "precision": "provincia",
+     "provincia": "Chepén",
+     "departamento": "La Libertad",
+     "lon": -79.42946,
+     "lat": -7.22764,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Pacanga",
+     "ubigeo": "130402",
+     "precision": "distrito",
+     "provincia": "Chepén",
+     "departamento": "La Libertad",
+     "lon": -79.48552,
+     "lat": -7.17152,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "34fa93ce66c7",
+   "titulo": "Hombre habría recibido descarga eléctrica cuando intentaba hurtar cables en Chiclayo",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/hombre-habria-recibido-descarga-electrica-cuando-intentaba-hurtar-cables-en-chiclayo-noticia/",
+   "fecha": "2026-12-25T20:33:33Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "eaf5057dca6e",
+   "titulo": "Huarochirí: huaico destruye tramos de la Carretera Central y obliga a utilizar rutas alternas",
+   "resumen": "El colapso de la calzada en el kilómetro 95 mantiene interrumpido el tránsito vehicular y podría extender los trabajos de rehabilitación hasta el día siguiente.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/huarochiri-huaico-destruye-tramos-de-la-carretera-central-y-obliga-a-utilizar-rutas-alternas-noticia/",
+   "fecha": "2026-12-25T20:28:28Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1de5e2a199ff",
+   "titulo": "Ministro de Defensa anuncia puente aéreo para evacuar a personas varadas en la Panamericana Sur",
+   "resumen": "Más de 60 kilómetros de la Panamericana Sur resultaron severamente afectados por derrumbes en el tramo comprendido entre Ático y Ocoña, en Arequipa.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/politica/arequipa-mindef-prepara-puente-aereo-para-evacuar-a-personas-varadas-en-la-panamericana-sur-noticia/",
+   "fecha": "2026-12-25T20:23:20Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "7eb06e903a03",
+   "titulo": "Navidad en la carretera: pasajeros llevan más de 24 horas varados en Arequipa por caída de huaico",
+   "resumen": "La caída de un huaico en la carretera Panamericana Sur mantiene bloqueado el tránsito desde hace más de 24 horas entre los sectores de La Planchada y Ocoña, en la región Arequipa. La emergencia obligó a decenas de pasajeros y transportistas a pasar la Navidad varados en medio de la vía. Entre los…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/25/navidad-en-la-carretera-pasajeros-llevan-mas-de-24-horas-varados-en-arequipa-por-caida-de-huaico/",
+   "fecha": "2026-12-25T20:20:51Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Planchada",
+     "ubigeo": "040206",
+     "ccpp": "0402060012",
+     "precision": "centro_poblado",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.22325,
+     "lat": -16.40014,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "40ab84ec2ace",
+   "titulo": "Huaico bloquea la Carretera Central en San Mateo: MTC trabaja para recuperar la vía, pero aún no tiene fecha de reapertura",
+   "resumen": "Pasajeros varados, entre ellos menores y adultos mayores, esperan desde la noche anterior sin alimentos mientras el Indeci y la concesionaria coordinan asistencia en ambos extremos de la ruta",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/huaico-bloquea-la-carretera-central-en-san-mateo-mtc-trabaja-para-recuperar-la-via-pero-aun-no-tiene-fecha-de-reapertura/",
+   "fecha": "2026-12-25T20:19:11Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "150722",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.30063,
+     "lat": -11.75927,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "24d716da925d",
+   "titulo": "Vecinos de Chosica temen desborde del río Rímac en Cantagallo: denuncian tardía prevención y dos máquinas quedan atrapadas en el cauce",
+   "resumen": "El incremento del caudal dificulta los trabajos de descolmatación en la zona. Los residentes advierten que varias viviendas podrían quedar expuestas ante una eventual crecida del río",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/vecinos-de-chosica-temen-desborde-del-rio-rimac-en-cantagallo-denuncian-tardia-prevencion-y-dos-maquinas-quedan-atrapadas-en-el-cauce/",
+   "fecha": "2026-12-25T20:18:55Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cantagallo",
+     "ubigeo": "150204",
+     "ccpp": "1502040044",
+     "precision": "centro_poblado",
+     "provincia": "Barranca",
+     "departamento": "Lima",
+     "lon": -77.71675,
+     "lat": -10.81669,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Chosica",
+     "ubigeo": "150118",
+     "ccpp": "1501180001",
+     "precision": "centro_poblado",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.69709,
+     "lat": -11.93583,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Rímac",
+     "ubigeo": "150128",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02697,
+     "lat": -12.0422,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "9df045ca623e",
+   "titulo": "‘Taxidermia de un sueño’: artista Luis Miguel Portilla explora los sueños y la memoria",
+   "resumen": "Los sueños, los recuerdos y la imaginación son los protagonistas de ‘Taxidermia de un sueño’, exposición individual del artista Luis Miguel Portilla Tuesta que reúne 18 pinturas de mediano y gran formato en la galería Casa Tambo, en el Centro Histórico de Lima.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-taxidermia-un-sueno-artista-luis-miguel-portilla-explora-los-suenos-y-memoria-1105105.aspx",
+   "fecha": "2026-12-25T20:17:14Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "6d25c6a5a9c6",
+   "titulo": "¿Supermercados de Lima atenderán este sábado 26 de diciembre? Estos son los horarios de Metro, Tottus, Plaza Vea, Makro y otros",
+   "resumen": "Tras las restricciones aplicadas por Navidad, las principales cadenas comerciales retomarán sus jornadas habituales. Sin embargo, algunos establecimientos tendrán variaciones en sus horas de apertura y cierre, según su ubicación",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/supermercados-de-lima-atenderan-este-sabado-26-de-diciembre-estos-son-los-horarios-de-metro-tottus-plaza-vea-makro-y-otros/",
+   "fecha": "2026-12-25T20:16:24Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e0f7d8136713",
+   "titulo": "Conoce el pronóstico del clima de la ciudad de Ayacucho",
+   "resumen": "Conocer el pronóstico del clima puede ayudarte a prevenir contratiempos y tomar mejores decisiones en tu rutina diaria",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/conoce-el-pronostico-del-clima-de-la-ciudad-de-ayacucho/",
+   "fecha": "2026-12-25T20:16:12Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050101",
+     "precision": "distrito",
+     "provincia": "Huamanga",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ece1ad120807",
+   "titulo": "Arequipa: Incendio reduce a cenizas varias viviendas en Río Grande (VIDEO)",
+   "resumen": "Falta de agua dificulta el control del fuego en la provincia de Condesuyos",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-incendio-reduce-a-cenizas-varias-viviendas-en-rio-grande-video-noticia/",
+   "fecha": "2026-12-25T20:13:35Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Río Grande",
+     "ubigeo": "040606",
+     "precision": "distrito",
+     "provincia": "Condesuyos",
+     "departamento": "Arequipa",
+     "lon": -73.13124,
+     "lat": -15.93993,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Condesuyos",
+     "ubigeo": "040600",
+     "precision": "provincia",
+     "provincia": "Condesuyos",
+     "departamento": "Arequipa",
+     "lon": -72.65156,
+     "lat": -15.83956,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "76e291527592",
+   "titulo": "Navidad: EsSalud celebra el nacimiento de bebés en hospitales de diversas zonas del país",
+   "resumen": "La Navidad llegó con el regalo más hermoso para 7 familias: el nacimiento de sus bebés. Durante la madrugada del 25 de diciembre,4 niñas y 3 niños llegaron al mundo en establecimientos del Seguro Social de Salud (EsSalud) de Lima, Lambayeque, Arequipa y San Martín, llenando de alegría y esperanza…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-navidad-essalud-celebra-nacimiento-bebes-hospitales-diversas-zonas-del-pais-1105103.aspx",
+   "fecha": "2026-12-25T20:06:04Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220303",
+     "precision": "distrito",
+     "provincia": "El Dorado",
+     "departamento": "San Martín",
+     "lon": -76.7405,
+     "lat": -6.51441,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b49a736303f1",
+   "titulo": "Intensa llovizna provoca aniegos y desborde de desagües en Lima Sur",
+   "resumen": "Llovizna generó aniegos y desborde de desagües en Villa María del Triunfo y Villa El Salvador",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/llovizna-provoca-aniegos-y-desborde-de-desagues-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia/",
+   "fecha": "2026-12-25T20:05:45Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Villa María del Triunfo",
+     "ubigeo": "150143",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.94361,
+     "lat": -12.16248,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "58eab1b998e2",
+   "titulo": "Lurigancho-Chosica: dos excavadoras quedaron atrapadas por el aumento del caudal del río Rímac",
+   "resumen": "El alcalde de Lurigancho-Chosica, Oswaldo Vargas, indicó a RPP que le comunicaron a la empresa contratista que retiren su maquinaria ante los pronósticos de que se registrarían lluvias en Navidad.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/actualidad/lurigancho-chosica-dos-excavadoras-quedaron-atrapadas-por-el-aumento-del-caudal-del-rio-rimac-noticia-1724377",
+   "fecha": "2026-12-25T20:00:29Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Rímac",
+     "ubigeo": "150128",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02697,
+     "lat": -12.0422,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "c57b7f7532a4",
+   "titulo": "Carretera Central continúa afectada por huaico en Huarochirí: estas son las cinco vías alternas para evitar el bloqueo",
+   "resumen": "El deslizamiento de lodo y rocas en San Mateo de Huanchor interrumpió la circulación en ambos sentidos de la vía y dejó a numerosos viajeros sin poder continuar su recorrido",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/carretera-central-continua-afectada-por-huaico-en-huarochiri-estas-son-las-cinco-vias-alternas-para-evitar-el-bloqueo/",
+   "fecha": "2026-12-25T19:58:02Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "150722",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.30063,
+     "lat": -11.75927,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "de7894c373dd",
+   "titulo": "Huaico en Huarochirí: Daños graves en Carretera Central",
+   "resumen": "Ingeniero de Ositrán informó que la Carretera Central y la IIRSA Centro sufrieron daños graves y sugirió rutas alternas.",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/huaico-huarochiri-danos-graves-carretera-central-n497070",
+   "fecha": "2026-12-25T19:58:00Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "33351ce010af",
+   "titulo": "Huaico en Tiuni deja 73 fallecidos y continúa búsqueda",
+   "resumen": "La cifra de víctimas mortales por el devastador huaico que afectó al sector Tiuni, en el distrito de San Gabán, almenos alcanza las 73 personas. Así lo informó este viernes 25 de diciembre el alcalde distrital, Antonio Escobar, quien confirmó el incremento de fallecidos tras los trabajos de…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/25/huaico-en-tiuni-deja-73-fallecidos-y-continua-busqueda/",
+   "fecha": "2026-12-25T19:53:52Z",
+   "temas": [
+    "desastres",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "04a86d285d07",
+   "titulo": "Lima podrá anticipar lluvias y tormentas con dos horas de anticipación gracias a nuevo sistema del Senamhi",
+   "resumen": "El organismo habilitó una herramienta de predicción a muy corto plazo que seguirá el desplazamiento de las precipitaciones en la capital. Lima y Callao estarán en alerta amarilla entre el 26 y el 28 de diciembre",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/lima-podra-anticipar-lluvias-y-tormentas-con-dos-horas-de-anticipacion-gracias-a-nuevo-sistema-del-senamhi/",
+   "fecha": "2026-12-25T19:53:40Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "bf93dacf48e0",
+   "titulo": "Chiclayo: activan motobombas para evacuar agua de calles tras intensa lluvia en Navidad",
+   "resumen": "Una intensa lluvia sorprendió a los chiclayanos durante la Nochebuena y convirtió diversas calles y avenidas de la ciudad en lagunas, dificultando el tránsito vehicular y peatonal.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-chiclayo-activan-motobombas-para-evacuar-agua-calles-tras-intensa-lluvia-navidad-1105104.aspx",
+   "fecha": "2026-12-25T19:53:35Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.49,
+     "principal": true
+    },
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "81139f36062d",
+   "titulo": "Loreto: Hombres armados robaron fusiles y municiones de puesto de vigilancia",
+   "resumen": "De acuerdo con los primeros reportes, los presuntos atacantes, quienes serían de nacionalidad brasileña, redujeron a siete efectivos policiales, a quienes ataron y amordazaron antes de encerrarlos en el calabozo.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/peru/loreto-hombres-armados-robaron-fusiles-y-municiones-de-puesto-de-vigilancia-noticia/",
+   "fecha": "2026-12-25T19:52:59Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ],
+   "grupo": "584969e25583"
+  },
+  {
+   "id": "ac765fe4fd9f",
+   "titulo": "Recogen 30 toneladas de basura del Centro Histórico de Arequipa tras celebraciones de Navidad",
+   "resumen": "Un total de 30 toneladas de residuos sólidos fueron recogidas durante una jornada de limpieza realizada la madrugada de este viernes 25 de diciembre en las principales calles del Centro Histórico de Arequipa, tras las celebraciones por Navidad.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/recogen-30-toneladas-de-basura-del-centro-historico-de-arequipa-tras-celebraciones-de-navidad-noticia/",
+   "fecha": "2026-12-25T19:51:03Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "49d1769ed3bd",
+   "titulo": "MTC trabaja para restablecer el tránsito en la Carretera Central tras huaico en San Mateo",
+   "resumen": "El MTC despliega maquinaria en el kilómetro 95 de la Carretera Central, en San Mateo, para recuperar el drenaje y la plataforma vial tras el huaico. El ministro Angello Tangherlini informó que se coordina la atención a los pasajeros varados.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/mtc-trabaja-restablecer-transito-carretera-central-san-mateo",
+   "fecha": "2026-12-25T19:50:07Z",
+   "temas": [
+    "infraestructura",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "100509",
+     "ccpp": "1005090075",
+     "precision": "centro_poblado",
+     "provincia": "Huamalíes",
+     "departamento": "Huánuco",
+     "lon": -76.80515,
+     "lat": -9.51184,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "ce14d68845bb",
+   "titulo": "MTC habilita cinco rutas alternas tras huaico en el km 95 de la Carretera Central",
+   "resumen": "El MTC habilitó cinco rutas alternas para conductores varados por el huaico en el kilómetro 95 de la Carretera Central, en San Mateo, Huarochirí. El ministro Tangherlini informó que primero se restablecerá el drenaje y luego se recuperará la plataforma vial.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/mtc-rutas-alternas-huaico-carretera-central-san-mateo",
+   "fecha": "2026-12-25T19:50:06Z",
+   "temas": [
+    "infraestructura",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "150722",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.30063,
+     "lat": -11.75927,
+     "confianza": 0.5,
+     "principal": true
+    },
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "978509ab4350",
+   "titulo": "Atención Lima: río Rímac alcanza nivel preventivo con un caudal de unos 75 m³/s; Marina explica si podría desbordarse",
+   "resumen": "La Marina de Guerra del Perú mantiene bajo vigilancia el río Rímac, que alcanzó el nivel preventivo la mañana del 25 de diciembre y registra un caudal aproximado de 75 metros cúbicos por segundo.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/25/atencion-lima-rio-rimac-alcanza-nivel-preventivo-con-un-caudal-de-unos-75-ms-marina-explica-si-podria-desbordarse-1161575",
+   "fecha": "2026-12-25T19:49:30Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Rímac",
+     "ubigeo": "150128",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02697,
+     "lat": -12.0422,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "73150673fab0",
+   "titulo": "Trujillo: Esperan resolución para capturar y llevar a prisión a 2 efectivos por muerte de joven",
+   "resumen": "Ningún policía está por encima de la ley: Suboficiales PNP Freire Fritz Morales Alvarado y Carlomagno Cruz Baca, son investigados por el deceso de Eddy Fabricio Zavaleta Álvarez, ocurrido en la comisaría El Alambre. Cumplirán 12 meses de prisión preventiva.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/25/trujillo-esperan-resolucion-para-capturar-y-llevar-a-prision-a-2-efectivos-por-muerte-de-joven-homicidios-hnews-1402575",
+   "fecha": "2026-12-25T19:30:10Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130101",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "30ce71064208",
+   "titulo": "Huarochirí: MTC coordina rehabilitación de Carretera Central tras huaico en San Mateo",
+   "resumen": "El ministro de Transportes y Comunicaciones, Ángelo Tangherlini informó que su sector realiza trabajos permanentes junto a la concesionaria Deviandes para restablecer el tránsito en la Carretera Central, bloqueada a la altura de los kilómetros 95 y 96, en el distrito de San Mateo, de la provincia…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-huarochiri-mtc-coordina-rehabilitacion-carretera-central-tras-huaico-san-mateo-1105099.aspx",
+   "fecha": "2026-12-25T19:28:32Z",
+   "temas": [
+    "infraestructura",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "150722",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.30063,
+     "lat": -11.75927,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d6b94558c013",
+   "titulo": "Arequipa: lluvias de extrema intensidad por El Niño afectan a 100 distritos",
+   "resumen": "",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/lluvias-de-extrema-intensidad-afectan-a-100-distritos-de-arequipa-noticia/",
+   "fecha": "2026-12-25T19:27:45Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a09f6aa19857",
+   "titulo": "Arequipa: Rescatan a joven de 19 años arrastrado por corriente marina en Mollendo",
+   "resumen": "Un joven de 19 años fue rescatado por efectivos de la Unidad de Salvataje de la Policía, luego de ser arrastrado por una corriente de resaca a unos 200 metros mar adentro, en la Tercera Playa de Mollendo, provincia de Islay, región Arequipa.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-rescatan-a-joven-de-19-anos-arrastrado-por-corriente-marina-en-mollendo-noticia/",
+   "fecha": "2026-12-25T19:25:07Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mollendo",
+     "ubigeo": "040701",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Islay",
+     "ubigeo": "040700",
+     "precision": "provincia",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d31e3a36ff6d",
+   "titulo": "MTC habilita cinco rutas alternas ante bloqueo de la Carretera Central en San Mateo",
+   "resumen": "En La Rotativa del Aire, el ministro de Transportes y Comunicaciones, Angello Tangherlini, informó que la reactivación del huaico en el kilómetro 95 impidió los trabajos durante la madrugada. Detalló que el tramo afectado es de 200 metros y que primero se priorizará el restablecimiento del drenaje.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/lima/huarochiri-mtc-habilita-cinco-rutas-alternas-ante-bloqueo-de-la-carretera-central-en-san-mateo-noticia-1724388",
+   "fecha": "2026-12-25T19:15:22Z",
+   "temas": [
+    "conflicto_social",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "150722",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.30063,
+     "lat": -11.75927,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "101cbd20762a",
+   "titulo": "Mindef coordina puente aéreo para evacuar varados en Arequipa",
+   "resumen": "El ministro Rafael Belaúnde informó que más de 60 kilómetros de carretera resultaron afectados entre Ático y Ocoña. Precisó que el inicio de las evacuaciones aéreas dependerá de las condiciones climáticas.",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/mindef-coordina-puente-aereo-evacuar-varados-arequipa-n497069",
+   "fecha": "2026-12-25T19:11:01Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "7fc548e3a0f8",
+   "titulo": "Lurigancho-Chosica: Huaico arrastra dos excavadoras y las deja atrapadas en el río Rímac (FOTOS)",
+   "resumen": "La maquinaria pesada fue arrastrada por la fuerza del agua cerca del puente La Perla, en Lurigancho-Chosica, tras las intensas lluvias y la activación de quebradas",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/lurigancho-chosica-huaico-arrastra-dos-excavadoras-y-las-deja-atrapadas-en-el-rio-rimac-noticia/",
+   "fecha": "2026-12-25T19:06:55Z",
+   "temas": [
+    "desastres",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Rímac",
+     "ubigeo": "150128",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02697,
+     "lat": -12.0422,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "La Perla",
+     "ubigeo": "070104",
+     "precision": "distrito",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.108,
+     "lat": -12.06576,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "aeea8d53403f",
+   "titulo": "Lima amaneció con cientos de toneladas de basura tras Nochebuena: así fue el operativo de limpieza",
+   "resumen": "Más de 300 operarios de barrido participaron en el despliegue, que también contó con cisternas de lavado, compactadoras y cargadores frontales",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/lima-amanecio-con-cientos-de-toneladas-de-basura-tras-nochebuena-asi-fue-el-operativo-de-limpieza/",
+   "fecha": "2026-12-25T19:02:04Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "944c7b3a11c5",
+   "titulo": "Sobreviviente a la tragedia de Puno narra cómo ocurrió el huaico que terminó sepultando su bus y provocó la muerte de pasajeros",
+   "resumen": "Una pasajera narró los minutos en que el vehículo donde viajaba volcó por el impactoy terminó partido en tres secciones por la fuerza de la corriente en Puno",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/sobreviviente-a-la-tragedia-de-puno-narra-como-ocurrio-el-huaico-que-termino-sepultando-su-bus-y-provoco-la-muerte-de-pasajeros/",
+   "fecha": "2026-12-25T19:00:44Z",
+   "temas": [
+    "transporte",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "369a072de340",
+   "titulo": "Ica: incautan juguetes que no cumplían las exigencias sanitarias y eran vendidos por campaña navideña",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/ica-incautan-juguetes-que-no-cumplian-las-exigencias-sanitarias-y-eran-vendidos-por-campana-navidena-noticia/",
+   "fecha": "2026-12-25T18:59:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110101",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "0c99b9dff970",
+   "titulo": "Siguen los desprendimientos de rocas en Puno: dos nuevos huaicos derriban torre de alta tensión en San Gabán",
+   "resumen": "Dos nuevos huaicos se registraron a las 10:00 a.m. del 25 de diciembre en el sector de Chacaneque en el distrito de San Gabán. Los deslizamientos de lodo y rocas provocaron el colapso de una torre de alta tensión en la provincia de Carabaya, Puno, donde todavía persisten las labores de rescate de…",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/puno/siguen-los-desprendimientos-de-rocas-en-puno-dos-nuevos-huaicos-derriban-torre-de-alta-tension-en-san-gaban-ultimas-noticia/",
+   "fecha": "2026-12-25T18:56:29Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chacaneque",
+     "ubigeo": "210309",
+     "ccpp": "2103090031",
+     "precision": "centro_poblado",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.47933,
+     "lat": -13.65818,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Carabaya",
+     "ubigeo": "210300",
+     "precision": "provincia",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "7047d7588ffb",
+   "titulo": "Alertan sobre riesgo de proliferación de zancudos por huaicos e inundaciones en Camaná y Caravelí",
+   "resumen": "Exhortan a limpiar sus viviendas y evitar charcos de agua para prevenir el dengue",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/alertan-sobre-riesgo-de-proliferacion-de-zancudos-por-huaicos-e-inundaciones-en-camana-y-caraveli-noticia/",
+   "fecha": "2026-12-25T18:51:04Z",
+   "temas": [
+    "desastres",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Camaná",
+     "ubigeo": "040200",
+     "precision": "provincia",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.71149,
+     "lat": -16.62466,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Caravelí",
+     "ubigeo": "040300",
+     "precision": "provincia",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.36575,
+     "lat": -15.77255,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a264da64b6b4",
+   "titulo": "Huaicos y derrumbes abren forado en la Panamericana Sur y bloquean el tránsito en Atico-Ocoña",
+   "resumen": "Intensas lluvias provocaron huaicos y derrumbes en la Panamericana Sur, tramo Atico-Ocoña, donde se abrió un gran forado en La Planchada. El tránsito está interrumpido y el Gobierno Regional de Arequipa coordina un puente aéreo y marítimo.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/forado-panamericana-sur-atico-ocona",
+   "fecha": "2026-12-25T18:50:06Z",
+   "temas": [
+    "desastres",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Planchada",
+     "ubigeo": "040206",
+     "ccpp": "0402060012",
+     "precision": "centro_poblado",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.22325,
+     "lat": -16.40014,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "fbbb7a4212a4",
+   "titulo": "Dos nuevos huaicos en Puno ponen en alerta a pobladores de San Gabán tras tragedia que dejó 74 muertos",
+   "resumen": "Dos nuevos deslizamientos de lodo y piedras se registraron la mañana de Navidad en el sector de Chacaneque, a cinco minutos de la zona donde el huaico dejó 74 fallecidos. Además, una torre de alta tensión cayó y los pobladores alertan sobre el riesgo de nuevos derrumbes, la falta de alimentos y el…",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/dos-nuevos-huaicos-en-puno-ponen-en-alerta-a-pobladores-de-san-gaban-tras-tragedia-que-dejo-74-muertos/",
+   "fecha": "2026-12-25T18:45:12Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chacaneque",
+     "ubigeo": "210309",
+     "ccpp": "2103090031",
+     "precision": "centro_poblado",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.47933,
+     "lat": -13.65818,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "f4e8ac11616e",
+   "titulo": "Estos son los únicos tres distritos de Lima Metropolitana que recibirán bono de S/200 ante el FEN",
+   "resumen": "El bono preventivo FEN irá solo a los peruanos pobres y en pobreza extrema en 344 distritos priorizados. El gobierno de Keiko Fujimori solo considera a ciudadanos en tres en la capital",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/estos-son-los-unicos-tres-distritos-de-lima-metropolitana-que-recibiran-bono-de-s200-ante-el-fen/",
+   "fecha": "2026-12-25T18:37:02Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a9853dfdb16b",
+   "titulo": "Recuperan la visión en el mes navideño en Ica: realizan 16 cirugías de cataratas con nuevos equipos",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/recuperan-la-vision-en-el-mes-navideno-en-ica-realizan-16-cirugias-de-cataratas-con-nuevos-equipos-noticia/",
+   "fecha": "2026-12-25T18:35:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110101",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "fbeafff25dd4",
+   "titulo": "Nuevo huaico derriba torre de alta tensión y deja pueblos sin energía",
+   "resumen": "Un nuevo huaico registrado la noche del 23 de diciembre provocó la caída de una torre de alta tensión en el centro poblado de Chacaneque, distrito de San Gabán, provincia de Carabaya, dejando sin servicio eléctrico a varias localidades y afectando también la cobertura de comunicación celular. El…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/25/nuevo-huaico-derriba-torre-de-alta-tension-y-deja-pueblos-sin-energia/",
+   "fecha": "2026-12-25T18:34:00Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chacaneque",
+     "ubigeo": "210309",
+     "ccpp": "2103090031",
+     "precision": "centro_poblado",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.47933,
+     "lat": -13.65818,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Carabaya",
+     "ubigeo": "210300",
+     "precision": "provincia",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "79e66fcd4c8d",
+   "titulo": "Chilca: pareja a bordo de una moto lineal pierde la vida tras chocar contra la base de un puente",
+   "resumen": "El hecho ocurrió durante la mañana del 25 de diciembre, en el balneario de Salinas. Los jóvenes se encontraban a bordo del vehículo cuando habrían impactado contra la estructura.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/chilca-pareja-a-bordo-de-una-moto-lineal-pierde-la-vida-tras-chocar-contra-la-base-de-un-puente-ultimas-noticia/",
+   "fecha": "2026-12-25T18:31:54Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chilca",
+     "ubigeo": "120107",
+     "precision": "distrito",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.2083,
+     "lat": -12.08667,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "2bd272a1c2f1",
+   "titulo": "Chiclayo: Lluvias durante Nochebuena provocan aniegos",
+   "resumen": "Personal del Ejército desplegó motobombas proporcionadas por el Gobierno Regional para retirar el agua acumulada. El Senamhi prevé nuevas precipitaciones de moderada a fuerte intensidad.",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/peru/chiclayo-lluvias-durante-nochebuena-provocan-aniegos-n497067",
+   "fecha": "2026-12-25T18:31:32Z",
+   "temas": [
+    "agua",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "3766f711ce89",
+   "titulo": "Carretera Central sigue bloqueada por huaico en Huarochirí: fila de vehículos varados se extiende por varios kilómetros",
+   "resumen": "El deslizamiento de rocas y lodo se registró poco antes de la Navidad a la altura del kilómetro 95 de la Carretera Central, en el distrito de San Mateo.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/lima/carretera-central-sigue-bloqueada-por-huaico-en-huarochiri-fila-de-vehiculos-varados-se-extiende-por-varios-kilometros-noticia-1724375",
+   "fecha": "2026-12-25T18:30:38Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "150722",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.30063,
+     "lat": -11.75927,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "135689d29616",
+   "titulo": "Arequipa: Ministerio de Defensa despliega patrullera, helicóptero y camiones para atender emergencia por huaicos en Atico",
+   "resumen": "Ante el bloqueo de la carretera por los deslizamientos, se dispuso el traslado de una patrullera marítima desde Ilo, un helicóptero desde Madre de Dios y dos camiones todoterreno para reforzar las labores de apoyo.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-ministerio-de-defensa-despliega-patrullera-helicoptero-y-camiones-para-atender-emergencia-por-huaicos-en-atico-noticia/",
+   "fecha": "2026-12-25T18:22:47Z",
+   "temas": [
+    "desastres",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180301",
+     "precision": "distrito",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Madre de Dios",
+     "ubigeo": "170203",
+     "precision": "distrito",
+     "provincia": "Manu",
+     "departamento": "Madre de Dios",
+     "lon": -70.39422,
+     "lat": -12.61849,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "29c05d45f519",
+   "titulo": "Huaico arrastra tráiler en Arequipa: Reportan heridos y vehículos atrapados en la Panamericana Sur en Caravelí",
+   "resumen": "Un tráiler de la empresa de transporte, encomiendas y logística Marvisur fue arrastrado esta mañana por un huaico en el sector de Quebrada Honda, distrito de Atico, provincia de Caravelí, en Arequipa. El deslizamiento de lodo y piedras en la carretera Panamericana Sur se produjo a consecuencia de…",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/huaico-arrastra-trailer-en-arequipa-reportan-heridos-y-vehiculos-atrapados-en-la-panamericana-sur-en-caraveli-noticia/",
+   "fecha": "2026-12-25T18:20:03Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Caravelí",
+     "ubigeo": "040300",
+     "precision": "provincia",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.36575,
+     "lat": -15.77255,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Quebrada Honda",
+     "ubigeo": "040115",
+     "ccpp": "0401150002",
+     "precision": "centro_poblado",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.49143,
+     "lat": -16.52225,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "584969e25583",
+   "titulo": "Loreto: hombres armados asaltaron un puesto de vigilancia y robaron fusiles y municiones",
+   "resumen": "Según información preliminar, los atacantes, presuntamente de nacionalidad brasileña, ataron y amordazaron a siete efectivos policiales y los encerraron al interior del calabozo.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/loreto-15-hombres-armados-asaltaron-un-puesto-de-vigilancia-robaron-fusiles-y-municiones-noticia-1724370",
+   "fecha": "2026-12-25T18:13:25Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8d35d3fb5f90",
+   "titulo": "Arequipa: Huaico deja incomunicado y sin agua a pobladores de Toro, La Unión",
+   "resumen": "Pobladores limpian las zonas afectadas para rehabilitar el tránsito",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-huaico-deja-incomunicado-y-sin-agua-a-pobladores-de-toro-la-union-noticia/",
+   "fecha": "2026-12-25T18:13:10Z",
+   "temas": [
+    "agua",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Toro",
+     "ubigeo": "040811",
+     "precision": "distrito",
+     "provincia": "La Unión",
+     "departamento": "Arequipa",
+     "lon": -72.92847,
+     "lat": -15.26439,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "La Unión",
+     "ubigeo": "040800",
+     "precision": "provincia",
+     "provincia": "La Unión",
+     "departamento": "Arequipa",
+     "lon": -72.88931,
+     "lat": -15.2127,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e83126f01eb6",
+   "titulo": "Navidad bajo un calor sofocante en Lima: Temperaturas alcanzan 39.4 °C de sensación térmica y supera los 32 °C este 25 de diciembre",
+   "resumen": "La Navidad llegó acompañada de temperaturas inusualmente elevadas en Lima Metropolitana. Este 25 de diciembre, mientras miles de familias celebraban las fiestas, los termómetros superaron los 32 °C en varios distritos y la sensación térmica alcanzó los 39.4 °C en Carabayllo. El calor intenso se…",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/navidad-bajo-un-calor-sofocante-en-lima-temperaturas-alcanzan-394-c-de-sensacion-termica-y-supera-los-32-c-este-25-de-diciembre/",
+   "fecha": "2026-12-25T18:10:33Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Carabayllo",
+     "ubigeo": "150106",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02695,
+     "lat": -11.89017,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d80cca0547ba",
+   "titulo": "Corte de agua en Lima hoy, 25 de diciembre, hasta por casi 7 horas: distritos afectados y horarios, según Sedapal",
+   "resumen": "El corte de agua en Lima afectará a distintos sectores durante Navidad. Consulta el cronograma de Sedapal y los motivos de la suspensión.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/25/corte-de-agua-en-lima-hoy-25-de-diciembre-hasta-por-casi-7-horas-distritos-afectados-y-horarios-segun-sedapal-1817800",
+   "fecha": "2026-12-25T18:06:15Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "c69cf0ddc90e",
+   "titulo": "Puno: Un total de 63 cuerpos ya fueron identificados tras devastador huaico en San Gabán",
+   "resumen": "Por su parte, desde el Centro de Operaciones de Emergencia Regional de Puno (COER), detalló que 63 de las víctimas ya han sido plenamente identificadas y son entregadas a sus familiares para recibir cristiana sepultura.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/puno/puno-un-total-de-63-cuerpos-ya-fueron-identificados-tras-devastador-huaico-en-san-gaban-noticia/",
+   "fecha": "2026-12-25T17:59:40Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "grupo": "e434488ba585"
+  },
+  {
+   "id": "78d8ab8ea6d5",
+   "titulo": "Ica: SENAMHI logra aprobación para crear Mesa Técnica Agroclimática y anticipar riesgos agrícolas",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/ica-senamhi-logra-aprobacion-para-crear-mesa-tecnica-agroclimatica-y-anticipar-riesgos-agricolas-noticia/",
+   "fecha": "2026-12-25T17:59:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110101",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "182bb8cc1054",
+   "titulo": "Lima Metropolitana supera los 32 °C hoy 25 de diciembre: Puente Piedra registra la temperatura más alta durante Navidad",
+   "resumen": "El contexto de El Niño Costero extraordinario puede favorecer temperaturas por encima de los valores normales en la costa peruana",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/lima-metropolitana-supera-los-32-c-hoy-25-de-diciembre-puente-piedra-registra-la-temperatura-mas-alta-durante-navidad/",
+   "fecha": "2026-12-25T17:54:23Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puente Piedra",
+     "ubigeo": "150125",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.07702,
+     "lat": -11.86669,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "8592ad0656ba",
    "titulo": "Huaico bloquea la Carretera Central en San Mateo y deja cientos de pasajeros varados",
    "resumen": "Un huaico en el distrito de San Mateo, Huarochirí, bloqueó ambos carriles de la Carretera Central entre los kilómetros 95 y 96 durante la Nochebuena. Cientos de pasajeros permanecen varados y el Senamhi reportó lluvias de hasta 14,6 mm en Casapalca.",
@@ -387,6 +4246,42 @@
      "lat": -18.00181,
      "confianza": 0.6,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "0c2c0498774c",
+   "titulo": "Castilla: Detienen a dos jóvenes por presunto delito contra la libertad sexual en agravio de una adolescente",
+   "resumen": "Dos personas —un mayor de edad y un adolescente— fueron intervenidas por la Policía Nacional en el distrito de Castilla, Piura, durante la madrugada de este viernes 25 de diciembre, tras ser señalados como presuntos implicados en el delito contra la libertad sexual en agravio de una menor de 16…",
+   "medio": "El Tiempo",
+   "medio_id": "eltiempo",
+   "url": "https://eltiempo.pe/local/castilla-detienen-a-dos-jovenes-por-presunto-delito-contra-la-libertad-sexual-en-agravio-de-una-adolescente/",
+   "fecha": "2026-12-25T17:11:43Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Castilla",
+     "ubigeo": "200104",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.62279,
+     "lat": -5.20147,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.85,
+     "principal": false
     }
    ]
   },
