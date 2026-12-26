@@ -2,6 +2,939 @@
  "fecha": "2026-12-26",
  "noticias": [
   {
+   "id": "e854c5434d4a",
+   "titulo": "Un felino confundido con un gato doméstico, una «serpiente ciega» y una rana venenosa: seis especies descubiertas en Latinoamérica en 2026",
+   "resumen": "El descubrimiento de nuevas especies de animales silvestres en Latinoamérica durante 2026 revela cuánto desconocemos aún de la extraordinaria biodiversidad de la región. Desde las profundidades del océano hasta los bosques nublados y las sierras, estos hallazgos científicos también evidencian la…",
+   "medio": "Mongabay Latam",
+   "medio_id": "mongabay",
+   "url": "https://es.mongabay.com/2026/12/seis-nuevas-especies-descubiertas-latinoamerica-2026/",
+   "fecha": "2026-12-26T16:55:05Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "ef107fa5e67a",
+   "titulo": "Corte de luz en Lima y Callao afectó servicios en el aeropuerto Jorge Chávez: ¿qué lo provocó?",
+   "resumen": "La interrupción del suministro eléctrico perjudicó diversos servicios esenciales en el principal aeropuerto del país durante esta madrugada. LAP y Luz del Sur se pronunciaron sobre el origen de la suspensión eléctrica.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/26/corte-de-luz-en-lima-y-callao-afecto-servicios-en-el-aeropuerto-jorge-chavez-que-lo-provoco-1430936",
+   "fecha": "2026-12-26T16:49:33Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.21,
+     "principal": true
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Jorge Chávez",
+     "ubigeo": "060305",
+     "precision": "distrito",
+     "provincia": "Celendín",
+     "departamento": "Cajamarca",
+     "lon": -78.0918,
+     "lat": -6.94107,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "49e83ef25e52",
+   "titulo": "MTPE anuncia que Sunafil tendrá una ventanilla de denuncias por medidas laborales ante el Fenómeno El Niño",
+   "resumen": "Los trabajadores podrán denunciar ante Sunafil si hay irregularidades de parte de sus empleadores en la aplicación de licencias, vacaciones anticipadas o suspensión perfecta, que son medidas temporales contempladas por los estrago de El Niño.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/politica/gobierno/mtpe-anuncia-que-sunafil-tendra-una-ventanilla-de-denuncias-por-medidas-laborales-ante-el-fenomeno-el-nino-noticia-1724458",
+   "fecha": "2026-12-26T16:44:08Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "cb1a58312d9f",
+   "titulo": "Gobierno declarará en emergencia el sistema eléctrico nacional desde enero de 2027 por aumento de la demanda",
+   "resumen": "El Minem declarará en emergencia el sistema eléctrico desde enero de 2027 ante el aumento de la demanda de energía por las altas temperaturas",
+   "medio": "Diario Jornada",
+   "medio_id": "jornada",
+   "url": "https://jornada.com.pe/gobierno-declarara-en-emergencia-el-sistema-electrico-nacional-desde-enero-de-2027-por-aumento-de-la-demanda/",
+   "fecha": "2026-12-26T16:41:45Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "97f655627399",
+   "titulo": "EsSalud brindó una segunda oportunidad a cerca de 400 personas gracias a los trasplantes",
+   "resumen": "Volver a abrazar a sus hijos, compartir una cena familiar o simplemente despertar con la ilusión de un nuevo día son momentos que adquieren un significado especial para quienes han recibido un trasplante. Esta Navidad, cientos de pacientes del Seguro Social de Salud (EsSalud) tienen un motivo más…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-essalud-brindo-una-segunda-oportunidad-a-cerca-400-personas-gracias-a-los-trasplantes-1105151.aspx",
+   "fecha": "2026-12-26T16:31:34Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "d7bb2e6bf8d5",
+   "titulo": "Bengala Inmobiliaria con inversiones por US$ 15 millones: ¿en qué distritos hará nuevos proyectos?",
+   "resumen": "",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/economia/empresas/bengala-inmobiliaria-y-su-plan-por-us-15-millones-para-2026-los-distritos-en-la-mira-noticia/",
+   "fecha": "2026-12-26T16:10:25Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "6b24bd13153c",
+   "titulo": "Una sola operadora se está llevando todos los clientes de líneas móviles en Perú: Las demás pierden",
+   "resumen": "Portabilidad, según Osiptel. Todo apunta a que una empresa móvil tendrá su mejor año en lo que respecta a captación de clientes",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/26/una-sola-operadora-se-esta-llevando-todos-los-clientes-de-lineas-moviles-en-peru-las-demas-pierden/",
+   "fecha": "2026-12-26T16:09:59Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "11b2d1d4bc9a",
+   "titulo": "Sunafil supervisará medidas adoptadas por empresas ante fenómeno El Niño",
+   "resumen": "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, señaló hoy que la Superintendencia Nacional de Fiscalización Laboral (Sunafil) estará supervisando las medidas que adopten las empresas ante el fenómeno El Niño.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-sunafil-supervisara-medidas-adoptadas-empresas-ante-fenomeno-nino-1105147.aspx",
+   "fecha": "2026-12-26T16:05:40Z",
+   "temas": [
+    "desastres",
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "57072f88e600",
+   "titulo": "El Niño multiplica la inseguridad ciudadana: 5 expresiones de criminalidad bajo la lupa",
+   "resumen": "El Niño no crea delincuentes, pero puede ampliar sus oportunidades. Estos son los cinco riesgos criminales que enfrenta el Perú.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/economia/el-nino-multiplica-la-inseguridad-ciudadana-en-peru-5-expresiones-de-criminalidad-bajo-la-lupa-noticia/",
+   "fecha": "2026-12-26T15:54:09Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "07d24a60651a",
+   "titulo": "Jerarquía y calidad: Alianza Lima confirmó la renovación de Esteban Pavez por todo el 2027",
+   "resumen": "Alianza Lima hizo oficial la renovación del mediocampista Esteban Pavez por toda la temporada 2027. El futbolista chileno fue una pieza clave en el esquema de los íntimos para lograr el título nacional de la Liga 1 y ahora apunta a más para el próximo año.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-jerarquia-y-calidad-alianza-lima-confirmo-renovacion-esteban-pavez-todo-2027-1105146.aspx",
+   "fecha": "2026-12-26T15:53:32Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "5c11a7521919",
+   "titulo": "Congreso bicameral 2027: La recomposición del TC, la reconfiguración del bloque opositor y otros temas claves tras el receso parlamentario",
+   "resumen": "El Parlamento también deberá elegir a nuevas mesas directivas, donde el control del Congreso pasa a manos de Diputados. Además toca ver si el bloque opositor logra reconfigurarse en medio de pugnas internas.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/politica/congreso-bicameral-2027-la-recomposicion-del-tc-la-reconfiguracion-del-bloque-opositor-y-otros-temas-claves-tras-el-receso-parlamentario-senado-diputados-noticia/",
+   "fecha": "2026-12-26T15:52:40Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "c088adacd34c",
+   "titulo": "Chocolatería, restaurantes, peluquerías y supermercados: ¿En qué se habría gastado Susana Villarán parte del presunto dinero ilícito de OAS y Odebrecht?",
+   "resumen": "Susana Villarán habría usado el dinero ilícito que le quedó de los pagos que realizó OAS y Odebrecht en chocolates, restaurantes, peluquerías, supermercados, pagos de seguro y disposición en efectivo.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/politica/chocolateria-restaurantes-peluquerias-y-supermercados-en-que-se-habria-gastado-susana-villaran-el-presunto-dinero-ilicito-de-oas-y-odebrecht-con-el-que-se-hubo-quedado-noticia/",
+   "fecha": "2026-12-26T15:51:27Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "2f678022a61c",
+   "titulo": "Ministro Sheput anuncia ventanilla de denuncias por medidas laborales ante El Niño",
+   "resumen": "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, anunció la próxima apertura de una ventanilla en la Superintendencia Nacional de Fiscalización Laboral (Sunafil), para que los trabajadores puedan presentar denuncias anónimas por vulneración de sus derechos ante las medidas laborales…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ministro-sheput-anuncia-ventanilla-denuncias-medidas-laborales-ante-nino-1105140.aspx",
+   "fecha": "2026-12-26T15:50:07Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "e30aae5f8e33",
+   "titulo": "Rescatan a 16 bañistas en un solo día en balneario tacneño",
+   "resumen": "Una intensa jornada de emergencias afrontó el personal policial de salvataje el pasado 25 de diciembre, luego de la bravura del mar que generó 16 rescates de personas que eran arrastradas por el fuerte oleaje. Entre las intervenciones destacó la registrada en la playa Los Palos, donde fueron…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/291443/rescatan-a-16-banistas-en-un-solo-dia-en-balneario-tacneno/",
+   "fecha": "2026-12-26T15:49:44Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a65c821c6635",
+   "titulo": "¿Los bancos atenderán este sábado 26 de diciembre? Revisa los horarios de BBVA, Scotiabank y otras entidades",
+   "resumen": "Los horarios sabatinos de atención bancaria variarán entre las 12 del mediodía y la 1 p. m., dependiendo de la institución financiera",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/26/los-bancos-atenderan-este-sabado-26-de-diciembre-revisa-los-horarios-de-bbva-scotiabank-y-otras-entidades/",
+   "fecha": "2026-12-26T15:43:54Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "aa85ccd769b2",
+   "titulo": "León XIV critica la \"hipocresía\" de quienes piden la paz pero quieren la guerra",
+   "resumen": "El papa León XIV criticó este sábado la \"hipocresía\" de quienes piden paz pero en realidad quieren la guerra y animó a los cristianos perseguidos, durante su mensaje tras el rezo del Ángelus por la festividad de San Esteban.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-leon-xiv-critica-hipocresia-quienes-piden-paz-pero-quieren-guerra-1105145.aspx",
+   "fecha": "2026-12-26T15:32:30Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "0acf3d9b9eb9",
+   "titulo": "Rubén Blades envía mensaje de solidaridad a Perú y Ecuador en medio de las emergencias por El Niño",
+   "resumen": "A través de sus redes sociales, el intérprete de Pedro Navaja lamentó las pérdidas humanas en ambos países y manifestó su apoyo a las familias de las víctimas.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/famosos/celebridades/fenomeno-el-nino-ruben-blades-envia-mensaje-de-solidaridad-a-peru-y-ecuador-en-medio-de-emergencias-noticia-1724445",
+   "fecha": "2026-12-26T15:30:43Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "9c643188f2ca",
+   "titulo": "Elecciones Municipales 2026: ONPE fija plazo para declarar aportes y gastos de campaña",
+   "resumen": "La Oficina Nacional de Procesos Electorales (ONPE) estableció el 11 de enero de 2027 como fecha límite para que las organizaciones políticas y los candidatos obligados por ley presenten la segunda entrega de sus reportes financieros de las Elecciones Municipales 2026.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/elecciones-municipales-2026-onpe-fija-plazo-para-declarar-aportes-y-gastos-de-campana-noticia/",
+   "fecha": "2026-12-26T15:30:33Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "7588143a08d6",
+   "titulo": "Por El Niño: Reducción de la pobreza se habría detenido en 2026",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/economia/por-el-nino-reduccion-de-la-pobreza-se-habria-detenido-en-2026-noticia/",
+   "fecha": "2026-12-26T15:23:22Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "34ee1d7c599a",
+   "titulo": "Me erotiza la gente buena, por Irene Vallejo",
+   "resumen": "“A nuestro alrededor, mucha gente es buena a diario, sin que nadie parezca advertirlo o agradecerlo”, escribe la autora en su columna semanal.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/eldominical/columna/me-erotiza-la-gente-buena-por-irene-vallejo-noticia/",
+   "fecha": "2026-12-26T15:20:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "9da5fa4f1f2e",
+   "titulo": "Bono FEN: ¿cómo evitar estafas y páginas falsas que ofrecen consultar los subsidios?",
+   "resumen": "Dos bonos FEN están por pagarse. Uno de S/200 y otro de S/500. Conoce todo de ellos para evitar fraudes",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/26/bono-fen-como-evitar-estafas-y-paginas-falsas-que-ofrecen-consultar-los-subsidios/",
+   "fecha": "2026-12-26T15:18:48Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "be11796192e2",
+   "titulo": "¿Te proteges bien del sol? Aprende a utilizar correctamente el bloqueador",
+   "resumen": "Ante las altas temperaturas que se registran en el litoral peruano, la población busca protegerse de la radiación ultravioleta mediante el uso de bloqueador solar. Sin embargo, ¿sabemos cómo aplicarlo correctamente para garantizar su efectividad? Un especialista explica cuál es la forma adecuada…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-te-proteges-bien-del-sol-aprende-a-utilizar-correctamente-bloqueador-1105138.aspx",
+   "fecha": "2026-12-26T15:14:14Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "83ccd888504b",
+   "titulo": "La visita presidencial a Backus, en medio de un arbitraje internacional",
+   "resumen": "Keiko Fujimori participó en la inauguración de una línea de envasado de latas de Backus. Su relación con la compañía generó cuestionamientos por el arbitraje que mantiene la empresa con el Estado peruano. No es la primera vez que la mandataria prioriza este tipo de acercamientos. Ocurrió también…",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/26/la-visita-presidencial-a-backus-en-medio-de-un-arbitraje-internacional-hnews-1069799",
+   "fecha": "2026-12-26T15:13:47Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "4c687dca1384",
+   "titulo": "Ministerio del Ambiente aprueba guía para impulsar proyectos de créditos de biodiversidad",
+   "resumen": "El Ministerio del Ambiente (Minam) aprobó la “Guía para el diseño y desarrollo de los proyectos de créditos de biodiversidad de tipo contributivo”, un instrumento que busca impulsar mecanismos innovadores de financiamiento para la conservación y recuperación de la biodiversidad del país.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ministerio-del-ambiente-aprueba-guia-para-impulsar-proyectos-creditos-biodiversidad-1105128.aspx",
+   "fecha": "2026-12-26T15:11:17Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "61977b7ed0e3",
+   "titulo": "FIFA sanciona a Cienciano y pone en riesgo la inscripción de sus refuerzos para 2027",
+   "resumen": "Cienciano y Deportivo Garcilaso figuran con sanciones de la FIFA que restringen la inscripción de nuevos jugadores durante tres períodos",
+   "medio": "Diario Jornada",
+   "medio_id": "jornada",
+   "url": "https://jornada.com.pe/fifa-sanciona-a-cienciano-y-pone-en-riesgo-la-inscripcion-de-sus-refuerzos-para-2027/",
+   "fecha": "2026-12-26T15:10:05Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "5dbd310931e5",
+   "titulo": "Un encuentro de año nuevo, por Alonso Cueto",
+   "resumen": "“Cuando pensamos en la fiesta de fin de año, imaginamos la música preferida, mesas abundantes, buena conversación”, escribe Alonso Cueto en su columna de esta semana.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/eldominical/columna/un-encuentro-de-ano-nuevo-por-alonso-cueto-noticia/",
+   "fecha": "2026-12-26T15:10:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "fe12262ca9fe",
+   "titulo": "La Navidad distinta que viven adultos mayores y niños lejos de casa: \"No importa trabajando acá en la calle, pero juntos\"",
+   "resumen": "Los testimonios muestran distintas formas de vivir las fiestas y deseos marcados por la compañía familiar, el reencuentro y la esperanza. La visita recoge las experiencias de residentes de Canevaro y menores atendidos por el INABIF.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/26/la-navidad-distinta-que-viven-adultos-mayores-y-ninos-lejos-de-casa-no-importa-trabajando-aca-en-la-calle-pero-juntos-1963825",
+   "fecha": "2026-12-26T15:06:19Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "3b1cda726e12",
+   "titulo": "ATU confirma cuándo llegarán los nuevos buses del Metropolitano tras años de colas y saturación: \"La frecuencia y el aire acondicionado dependen de la renovación\"",
+   "resumen": "La renovación contempla 360 buses para la troncal, incluidas 60 unidades adicionales equipadas con aire acondicionado. La ATU también coordina financiamiento con el Banco Mundial para acelerar la llegada de los vehículos.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/26/atu-confirma-cuando-llegaran-los-nuevos-buses-del-metropolitano-tras-anos-de-colas-y-saturacion-la-frecuencia-y-el-aire-acondicionado-dependen-de-la-renovacion-1604358",
+   "fecha": "2026-12-26T15:05:50Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "5daae44d4dc4",
+   "titulo": "Balde y Roony, de vacaciones en Dubái entre chimpancés y leones",
+   "resumen": "Alejandro Balde y Roony Bardghji aprovechan sus vacaciones navideñas en Dubái, donde compartieron espacio con chimpancés y leones. Fermín López y Lamine Yamal también están en la ciudad. El FC Barcelona retomará los entrenamientos el 29 de diciembre para preparar el derbi ante el Espanyol del 2 de…",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/entretenimiento/balde-roony-vacaciones-dubai-barcelona",
+   "fecha": "2026-12-26T15:00:11Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "11956835032e",
+   "titulo": "Beingolea no debe continuar en cultura | Editorial",
+   "resumen": "Cuestionan el Decreto Legislativo 1759 por eliminar la vigilancia arqueológica previa y advierten sobre los riesgos para el patrimonio cultural del Perú",
+   "medio": "Diario Jornada",
+   "medio_id": "jornada",
+   "url": "https://jornada.com.pe/beingolea-no-debe-continuar-en-cultura-editorial/",
+   "fecha": "2026-12-26T14:59:28Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "655e75a77d5e",
+   "titulo": "Nuevos gobiernos regionales asumen entre retos, planes y controversias",
+   "resumen": "Las 25 autoridades regionales iniciarán sus gestiones el 1 de enero de 2027 para el periodo 2027-2030. Piura, Tumbes, Lambayeque y La Libertad figuran entre las regiones que deberán afrontar las lluvias intensas, inundaciones y huaicos. Algunos gobernadores electos también registran…",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/26/nuevos-gobiernos-regionales-asumen-entre-retos-planes-y-controversias-hnews-1016600",
+   "fecha": "2026-12-26T14:58:20Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.21,
+     "principal": true
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "94155f336f94",
+   "titulo": "Piura: Matan a tiros a un hombre y dejan herido a su amigo en Navidad",
+   "resumen": "Sicarios a bordo de una motocicleta los atacaron cuando conversaban en un paradero de mototaxis en Villa Primavera",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/piura/piura-matan-a-tiros-a-un-hombre-y-dejan-herido-a-su-amigo-en-navidad-noticia/",
+   "fecha": "2026-12-26T14:57:22Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.21,
+     "principal": true
+    },
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Villa Primavera",
+     "ubigeo": "170301",
+     "ccpp": "1703010004",
+     "precision": "centro_poblado",
+     "provincia": "Tahuamanu",
+     "departamento": "Madre de Dios",
+     "lon": -69.57375,
+     "lat": -11.04217,
+     "confianza": 0.5,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "55dc2b2f20e5",
+   "titulo": "Cinco propósitos para convivir mejor con la Inteligencia Artificial",
+   "resumen": "Citamos algunas recomendaciones tomadas de la guía de la Asociación Estadounidense de Psicología para actuar de manera más segura.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/eldominical/cinco-propositos-para-convivir-mejor-con-la-inteligencia-artificial-noticia/",
+   "fecha": "2026-12-26T14:54:35Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "8c82b1bc0ad4",
+   "titulo": "Traslado de feriados al lunes afectará a un grupo de trabajadores, ¿a quiénes?",
+   "resumen": "Hasta un total de seis feriados al año podrían trasladarse a los lunes, según el proyecto de ley presentado por el Gobierno.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/economia/management-empleo/traslado-de-feriados-al-lunes-afectara-a-un-grupo-de-trabajadores-a-quienes-noticia/",
+   "fecha": "2026-12-26T14:54:28Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "13342b928a73",
+   "titulo": "Gobierno autoriza viaje de Luis Galarreta a EE.UU. en plena emergencia por El Niño",
+   "resumen": "El premier irá a la cena convocada por Donald Trump en reemplazo de Keiko Fujimori. Pasaje y viáticos costarán US$2.284 a la PCM.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/26/gobierno-autoriza-viaje-de-luis-galarreta-a-eeuu-en-plena-emergencia-por-el-nino-hnews-1725750",
+   "fecha": "2026-12-26T14:42:47Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "b014ef76b569",
+   "titulo": "El Niño: Ejecutivo asumirá operación de los SARE y motobombas para acelerar respuesta",
+   "resumen": "El Ejecutivo informó que asumirá directamente la conducción técnica, la operación y la reparación de los Sistemas Alternativos de Recolección y Evacuación de Aguas de Lluvia (SARE), así como la administración de motobombas y equipos complementarios en los distritos declarados en estado de…",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/el-nino-ejecutivo-asumira-operacion-de-los-sare-y-motobombas-para-acelerar-respuesta-noticia/",
+   "fecha": "2026-12-26T14:40:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "dab9e1956993",
+   "titulo": "Sutran: conoce puntos de la Red Vial Nacional con tránsito interrumpido por deslizamientos",
+   "resumen": "La Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías (Sutran) informó que, al día de hoy, se registran varios puntos de la Red Vial Nacional con tránsito interrumpido debido a la ocurrencia de deslizamientos, huaicos y otros peligros asociados a las lluvias intensas que se…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-sutran-conoce-puntos-de-red-vial-nacional-transito-interrumpido-deslizamientos-1105139.aspx",
+   "fecha": "2026-12-26T14:32:06Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "b51ae471e59a",
+   "titulo": "Meta lanza Muse Network para conectar agentes de IA y fomentar la colaboración",
+   "resumen": "Meta presentó Muse Network, una función que permite conectar asistentes personales de inteligencia artificial (IA) para que colaboren en la organización de actividades, la coordinación de tareas y el desarrollo de proyectos entre familiares, amigos y compañeros de trabajo.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-meta-lanza-muse-network-para-conectar-agentes-ia-y-fomentar-colaboracion-1105121.aspx",
+   "fecha": "2026-12-26T14:27:48Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "d4805088f062",
+   "titulo": "Balance literario 2026 en el Perú: qué se leyó, quiénes dieron la sorpresa y por qué estalló la polémica con la I.A.",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/eldominical/actualidad/balance-literario-2026-en-el-peru-novelas-cuentos-poesia-y-no-ficcion-que-dividieron-a-la-critica-peruana-noticia/",
+   "fecha": "2026-12-26T14:22:48Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "697c2e60b181",
+   "titulo": "Tondero abre nueva etapa con ‘La Gran Sangre’ y ‘Cachín’ compra casi la mitad de productora",
+   "resumen": "Tras un periodo complejo por los efectos financieros que dejó el covid-19 sobre todo en el sector entretenimiento, la productora nacional Tondero se enrumba a encontrar estabilidad en los próximos dos años.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/economia/empresas/tondero-busca-dejar-atras-su-etapa-mas-dificil-y-remontar-numeros-al-2028-el-papel-de-cachin-noticia/",
+   "fecha": "2026-12-26T14:19:53Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "4398a7b2bdce",
+   "titulo": "Colapso parcial en Punta Roquitas prolonga cierres en Costa Verde",
+   "resumen": "El deterioro de muros, barandas y veredas se suma a restricciones vigentes desde el mes pasado en el litoral, sin plazo de rehabilitación",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/colapso-parcial-punta-roquitas-prolonga-cierres-costa-verde-n497072",
+   "fecha": "2026-12-26T13:49:41Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [],
+   "grupo": "316bfee96dd3"
+  },
+  {
+   "id": "09eeaeba28e0",
+   "titulo": "Chilahuito inicia nueva gestión con urgentes demandas de telefonía, agua potable y electrificación",
+   "resumen": "El alcalde electo, Patricio Cajia Mamani, anunció que priorizará proyectos para mejorar los servicios básicos y la conectividad, ante las dificultades que enfrenta la población Tras recibir su credencial luego de ganar las elecciones, el alcalde del centro poblado de Chilahuito, Patricio Cajia…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/chilahuito-inicia-nueva-gestion-con-urgentes-demandas-de-telefonia-agua-potable-y-electrificacion/",
+   "fecha": "2026-12-26T13:48:17Z",
+   "temas": [
+    "agua",
+    "politica_local"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "beb21d600827",
+   "titulo": "Bono FEN de S/500: ¿qué pasa si una familia perdió su vivienda por los huaicos o las lluvias?",
+   "resumen": "El otro bono que pagará el gobierno llegará luego, en enero de 2027. Quienes lo cobren serán familias damnificadas, impactadas por el Fenómeno El Niño",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/26/bono-fen-de-s500-que-pasa-si-una-familia-perdio-su-vivienda-por-los-huaicos-o-las-lluvias/",
+   "fecha": "2026-12-26T13:47:12Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a8429c7b986d",
+   "titulo": "Kim Jong-un ratifica su compromiso de fortalecer el potencial nuclear norcoreano",
+   "resumen": "Kim Jong-un volvió a dejar clara la prioridad de su gobierno: Corea del Norte seguirá reforzando su capacidad nuclear. El líder norcoreano reafirmó su compromiso con ese objetivo, según el mensaje difundido junto a imágenes del mandatario. L’article Kim Jong-un ratifica su compromiso de fortalecer…",
+   "medio": "Diario Satélite",
+   "medio_id": "satelite",
+   "url": "https://satelite.pe/kim-jong-un-ratifica-su-compromiso-de-fortalecer-el-potencial-nuclear-norcoreano",
+   "fecha": "2026-12-26T13:21:04Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "68a8eda0d34b",
+   "titulo": "Plantean nuevas reglas para el sistema de revisiones técnicas vehiculares tras denuncia de El Comercio",
+   "resumen": "",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/plantean-nuevas-reglas-para-el-sistema-de-revisiones-tecnicas-vehiculares-noticia/",
+   "fecha": "2026-12-26T13:01:07Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "5f6a7c8b0aec",
+   "titulo": "LUIS COLONNA, GRANDE JUGADOR",
+   "resumen": "*Jugó en CNI, José Pardo y Dos de Mayo. En todos dejó su sello personal de goleador y dribleador.",
+   "medio": "Pro & Contra",
+   "medio_id": "proycontra",
+   "url": "http://www.proycontra.com.pe/noticias/luis-colonna-grande-jugador",
+   "fecha": "2026-12-26T12:52:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "2ec2d4c7afde",
+   "titulo": "Adultos mayores del CIAM Pisco comparten encuentro navideño con alcalde provincial",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/adultos-mayores-del-ciam-pisco-comparten-encuentro-navideno-con-alcalde-provincial-noticia/",
+   "fecha": "2026-12-26T12:44:00Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "72e819859c20",
+   "titulo": "Bono FEN de S/200 y S/500: diferencias, requisitos y quiénes pueden recibir ambos beneficios",
+   "resumen": "El gobierno peruano pagará a través de Pensión 65 del Midis dos apoyos económicos por el fenómeno El Niño. Uno llega en los próximos días y el siguiente se pagará en enero de 2027",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/26/bono-fen-de-s200-y-s500-diferencias-requisitos-y-quienes-pueden-recibir-ambos-beneficios/",
+   "fecha": "2026-12-26T12:34:56Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "abfdbf4ecf67",
+   "titulo": "Huaicos en Lima, Arequipa y Puno: Qué acciones ha desplegado el Gobierno, cuáles son las cinco rutas alternas habilitadas",
+   "resumen": "Las autoridades movilizaron maquinaria, equipos de emergencia y medios de evacuación ante los deslizamientos que interrumpieron rutas nacionales y dejaron personas afectadas en Puno",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/26/huaicos-en-lima-arequipa-y-puno-que-acciones-ha-desplegado-el-gobierno-cuales-son-las-cinco-rutas-alternas-habilitadas/",
+   "fecha": "2026-12-26T12:18:06Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.18,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "80233b333f5e",
+   "titulo": "Emergencia eléctrica desde enero: ¿Por qué no habría alza en los recibos de luz desde el 1 de enero pese a la mayor demanda del sector energético?",
+   "resumen": "Desde el 1 de enero, las entidades estatales cambiarán sus horarios y las distribuidoras tendrán mecanismos adicionales para responder al alza prevista del consumo energético",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/26/emergencia-electrica-desde-enero-por-que-no-habria-alza-en-los-recibos-de-luz-desde-el-1-de-enero-pese-a-la-mayor-demanda-del-sector-energetico/",
+   "fecha": "2026-12-26T12:15:53Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "cba35027a532",
+   "titulo": "Efemérides del 26 de diciembre: ¿Por qué hoy está ligado con la memoria amazónica peruana?",
+   "resumen": "La fecha también remite a combates rituales en comunidades del sur y a la muerte del músico César Augusto Manrique",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/26/efemerides-del-26-de-diciembre-por-que-hoy-esta-ligado-con-la-memoria-amazonica-peruana/",
+   "fecha": "2026-12-26T12:15:18Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "8a3023628aeb",
+   "titulo": "La inteligencia artificial y el valor de pensar por cuenta propia",
+   "resumen": "La inteligencia artificial generativa facilita explicar conceptos, resumir textos y resolver ejercicios, pero plantea un dilema educativo de fondo: completar una actividad no equivale a aprender de ella. Frente al riesgo de delegar el trabajo intelectual central, el artículo publicado en…",
+   "medio": "El Búho",
+   "medio_id": "elbuho",
+   "url": "https://elbuho.pe/2026/12/la-inteligencia-artificial-y-el-valor-de-pensar-por-cuenta-propia/",
+   "fecha": "2026-12-26T12:08:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "c0692f190110",
+   "titulo": "JÓVENES DE BRETAÑA LEERÁN A ESCRITORES AMAZÓNICOS",
+   "resumen": "*Tierra Nueva entregó “Especies secretas” y “Distancias” a cada alumno del colegio secundario para que lo lean en su periodo vacacional y el próximo año se realizará un concurso con pruebas escritas sobre los personajes de los cuentos de Gerald Rodríguez Noriega y José Rodríguez Siguas.",
+   "medio": "Pro & Contra",
+   "medio_id": "proycontra",
+   "url": "http://www.proycontra.com.pe/noticias/jovenes-de-bretana-leeran-a-escritores-amazonicos",
+   "fecha": "2026-12-26T12:05:00Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "aecfca122ac8",
+   "titulo": "Cámara de Diputados acumula más de 1000 mociones de saludo",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/politica/camara-de-diputados-acumula-mas-de-1000-mociones-de-saludo-noticia/",
+   "fecha": "2026-12-26T12:00:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "f513297a00f1",
+   "titulo": "Gobierno podrá romper pistas y veredas",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/politica/gobierno-podra-romper-pistas-y-veredas-noticia/",
+   "fecha": "2026-12-26T12:00:00Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "89dbb9770479",
+   "titulo": "EXPORTACIONES MINERAS AYUDARÍAN A COMPENSAR EL IMPACTO DE EL NIÑO EN LA AGROEXPORTACIÓN Y LA PESCA",
+   "resumen": "RCR, 26 de diciembre de 2026.- El consultor internacional en competitividad y gestión social, Fernando Castillo Torres, sostuvo que el dinamismo de las exportaciones mineras contribuirá a amortiguar el impacto económico del fenómeno El Niño sobre actividades productivas como la agroexportación y…",
+   "medio": "RCR",
+   "medio_id": "rcr",
+   "url": "https://www.rcrperu.com/exportaciones-mineras-ayudarian-a-compensar-el-impacto-de-el-nino-en-la-agroexportacion-y-la-pesca/",
+   "fecha": "2026-12-26T12:00:00Z",
+   "temas": [
+    "economia",
+    "mineria"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "3a30f6c15003",
+   "titulo": "El Papa reivindica el valor absoluto de la persona en su homilía de Navidad: «No hay dimensión humana ajena a Dios»",
+   "resumen": "Durante la Misa del día de la Navidad del Señor en la Basílica de San Pedro, el Papa León XIV invitó a los fieles a acoger el nacimiento del Salvador con profunda alegría espiritual. El Santo Padre...",
+   "medio": "Diario de Chimbote",
+   "medio_id": "chimbote",
+   "url": "https://diariodechimbote.com/2026/12/26/el-papa-reivindica-el-valor-absoluto-de-la-persona-en-su-homilia-de-navidad-no-hay-dimension-humana-ajena-a-dios/",
+   "fecha": "2026-12-26T11:31:19Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "5e0addbbcf18",
+   "titulo": "Chazki ante El Niño: el plan B que ya activó para no frenar sus envíos en Perú",
+   "resumen": "Chazki creció más de 30% en el Perú en el 2026 y apunta a operar en 100 ciudades de la región en el 2027. Su CEO, Gonzalo Begazo, cuenta cómo se prepara ante El Niño y por qué se postergó la llegada de sus lockers al país.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/economia/chazki-se-adelanta-a-el-nino-su-plan-b-logistico-en-peru-y-sus-metas-para-el-2027-noticia/",
+   "fecha": "2026-12-26T11:28:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "443328e001bb",
+   "titulo": "Las autoridades juegan con la salud de los piuranos",
+   "resumen": "Una desgracia completa. Las autoridad edil pateó el tablero y dejó en abandono a los piuranos en el principal centro de abastos, donde las aguas acumuladas de las últimas lluvias, se mezclan con la podredumbre del colapso de los desagües.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/piura/las-autoridades-juegan-con-la-salud-de-los-piuranos-noticia/",
+   "fecha": "2026-12-26T11:06:47Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "98c456ed4bf0",
+   "titulo": "Fallo judicial destraba la presidencia de la Corte Superior Nacional",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/politica/fallo-judicial-destraba-la-presidencia-de-corte-superior-nacional-noticia/",
+   "fecha": "2026-12-26T11:00:01Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
    "id": "4faba9239151",
    "titulo": "“Municipalidades cuentan con saldos presupuestales para recojo de basura, por lo que deben aplicar su plan de contingencia”",
    "resumen": "*Expresó el Defensor del Pueblo Dr. Abel Chiroque, agregando que, de no aplicarlo pronto, los informes serían elevados a la fiscalía de turno. Y lo hizo delante de todos y cada uno de los representantes de las comunas ediles, quienes también expresaron su preocupación al no poder ejecutar un…",
