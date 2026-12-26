@@ -2,6 +2,79 @@
  "fecha": "2026-12-25",
  "noticias": [
   {
+   "id": "fc411cb674fd",
+   "titulo": "Alertan oleaje anómalo en la costa peruana hasta el 27 de diciembre",
+   "resumen": "La Dirección de Hidrografía y Navegación informó que las condiciones del mar se normalizarán de manera progresiva entre la tarde del domingo 27 y la mañana del lunes 28 de diciembre.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/alertan-oleaje-anomalo-en-la-costa-peruana-hasta-el-28-de-diciembre-ultimas-noticia/",
+   "fecha": "2026-12-26T04:59:47Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "1c8c6e6926c6",
+   "titulo": "Precio del dólar en Perú: consulta la cotización en compra y venta del sábado 26 de diciembre",
+   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, sábado 26 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-2026-a-cuanto-esta-el-dolar-este-sabado-26-de-diceimbre-tipo-de-cambio-segun-el-bcrp-comprar-y-venta-sbs-cotizacion-lbposting-noticia/",
+   "fecha": "2026-12-26T04:38:53Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "18ed3c68353e",
+   "titulo": "Colapsa botadero de Haquira y origina deslizamiento de toneladas de basura en Cusco",
+   "resumen": "El único botadero de la Ciudad Imperial colapsó hace bastante tiempo, sin que ninguna autoridad pueda hacer algo para remediar el problema de la disposición final de la gran cantidad de desechos que se producen a diario.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/cusco/colapsa-botadero-de-haquira-y-origina-deslizamiento-de-toneladas-de-basura-en-cusco-noticia/",
+   "fecha": "2026-12-26T03:12:31Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080101",
+     "precision": "distrito",
+     "provincia": "Cusco",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.18,
+     "principal": true
+    },
+    {
+     "nombre": "Haquira",
+     "ubigeo": "030504",
+     "precision": "distrito",
+     "provincia": "Cotabambas",
+     "departamento": "Apurímac",
+     "lon": -72.1889,
+     "lat": -14.21409,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Imperial",
+     "ubigeo": "150507",
+     "precision": "distrito",
+     "provincia": "Cañete",
+     "departamento": "Lima",
+     "lon": -76.35272,
+     "lat": -13.06069,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "f8861f1f1999",
    "titulo": "Piura, Tumbes y Lambayeque: lluvias de fuerte intensidad continuarán en las próximas horas",
    "resumen": "Las lluvias de fuerte intensidad continuarán en las próximas horas en las regiones Tumbes, Piura y Lambayeque, alertó este viernes el Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi), mediante una publicación en redes sociales.",
@@ -2254,6 +2327,59 @@
    "fecha": "2026-12-25T05:30:08Z",
    "temas": [
     "educacion"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "4d3797d390cb",
+   "titulo": "Modifican ley para que gobiernos regionales y municipios financien equipos y obras para PNP",
+   "resumen": "El Gobierno promulgó la Ley 32758, que modifica las disposiciones sobre colaboración de los gobiernos",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/25/modifican-ley-para-que-gobiernos-regionales-y-municipios-financien-equipos-y-obras-para-pnp/",
+   "fecha": "2026-12-25T05:29:00Z",
+   "temas": [
+    "seguridad",
+    "infraestructura"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "c652b301860a",
+   "titulo": "MINEM garantiza suministro eléctrico y descarta incremento de tarifas",
+   "resumen": "MINEM asegura no habrá crisis eléctrica en el país. El Ministerio de Energía y Minas",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/25/minem-garantiza-suministro-electrico-y-descarta-incremento-de-tarifas/",
+   "fecha": "2026-12-25T05:28:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "d9b02be50d6b",
+   "titulo": "Erradican más de 15 mil hectáreas de coca y evita producción de 140 toneladas de cocaína",
+   "resumen": "El Gobierno peruano erradicó 15,426.26 hectáreas de cultivos ilegales de hoja de coca durante 2026,",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/25/erradican-mas-de-15-mil-hectareas-de-coca-y-evita-produccion-de-140-toneladas-de-cocaina/",
+   "fecha": "2026-12-25T05:27:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "33b78da89d53",
+   "titulo": "Se recupera la producción de oro y planta en diversas regiones",
+   "resumen": "PESE A ELLO LAS CIFRAS DEL 2025 SON MAYORES La minería peruana registró una recuperación",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/25/se-recupera-la-produccion-de-oro-y-planta-en-diversas-regiones/",
+   "fecha": "2026-12-25T05:26:00Z",
+   "temas": [
+    "mineria"
    ],
    "lugares": []
   },

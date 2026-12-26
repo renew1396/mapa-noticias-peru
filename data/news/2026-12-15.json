@@ -6495,6 +6495,54 @@
    ]
   },
   {
+   "id": "93f302ff8e30",
+   "titulo": "¡Alerta! Jaén: casos de dengue se elevan a 813 en la provincia",
+   "resumen": "La provincia de Jaén registra 813 casos de dengue hasta la semana epidemiológica 49, según informó Juanita Tarrillo Corrales, directora de Epidemiología de la Red Integrada de Salud (RIS) Jaén. El distrito de Jaén concentra la mayor cantidad de contagios con 671 casos, seguido de Bellavista con…",
+   "medio": "Radio Marañón",
+   "medio_id": "maranon",
+   "url": "https://radiomaranon.org.pe/alerta-jaen-casos-de-dengue-se-elevan-a-813-en-la-provincia/",
+   "fecha": "2026-12-15T16:52:48Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Bellavista",
+     "ubigeo": "060802",
+     "precision": "distrito",
+     "provincia": "Jaén",
+     "departamento": "Cajamarca",
+     "lon": -78.67734,
+     "lat": -5.66764,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Alerta",
+     "ubigeo": "170303",
+     "ccpp": "1703030004",
+     "precision": "centro_poblado",
+     "provincia": "Tahuamanu",
+     "departamento": "Madre de Dios",
+     "lon": -69.23503,
+     "lat": -11.65636,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Jaén",
+     "ubigeo": "060800",
+     "precision": "provincia",
+     "provincia": "Jaén",
+     "departamento": "Cajamarca",
+     "lon": -78.8091,
+     "lat": -5.70892,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "eacff46e4795",
    "titulo": "LIMA EN RIESGO ANTE EL NIÑO COSTERO: CON 5 MILÍMETROS DE LLUVIA PUEDEN PRODUCIRSE INUNDACIONES EN LA CIUDAD, ADVIERTE EXMINISTRO JORGE CHÁVEZ",
    "resumen": "Exjefe del Indeci exige planes de drenaje urgentes y exhorta a la población a limpiar sus techos y prepararse RCR, 15 de diciembre 2026.- El exministro de Defensa y exjefe del Instituto Nacional de Defensa Civil (Indeci), general EP (r) Jorge Chávez Cresta, advirtió que las lluvias asociadas al…",

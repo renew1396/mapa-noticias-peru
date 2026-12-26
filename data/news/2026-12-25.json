@@ -2,6 +2,608 @@
  "fecha": "2026-12-25",
  "noticias": [
   {
+   "id": "1b0af549cd83",
+   "titulo": "Reanudan el tránsito parcial en la Carretera Central tras huaico en San Mateo",
+   "resumen": "El tránsito en la Carretera Central se restableció de forma parcial en San Mateo, Huarochirí, luego de que un huaico bloqueara la vía durante 22 horas. El MTC habilitó un carril alternado y continúan los trabajos para recuperar ambos sentidos.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/reanudan-transito-parcial-carretera-central-huaico-san-mateo",
+   "fecha": "2026-12-26T04:50:08Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "150722",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.30063,
+     "lat": -11.75927,
+     "confianza": 0.5,
+     "principal": true
+    },
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "de8267dccf43",
+   "titulo": "MTC habilita un carril en La Planchada, pero Quebrada Honda sigue bloqueada",
+   "resumen": "Provías Nacional habilitó un carril en La Planchada para vehículos varados, mientras Quebrada Honda permanece interrumpida por huaicos. El puente Ocoña seguirá cerrado toda la noche en sentido norte-sur.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/mtc-habilita-carril-la-planchada-quebrada-honda-bloqueada",
+   "fecha": "2026-12-26T04:50:06Z",
+   "temas": [
+    "transporte",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Planchada",
+     "ubigeo": "040206",
+     "ccpp": "0402060012",
+     "precision": "centro_poblado",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.22325,
+     "lat": -16.40014,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Quebrada Honda",
+     "ubigeo": "040115",
+     "ccpp": "0401150002",
+     "precision": "centro_poblado",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.49143,
+     "lat": -16.52225,
+     "confianza": 0.5,
+     "principal": false
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "2ad8c15560c6",
+   "titulo": "Arequipa: alcalde de Uchumayo murió tras ingresar al mar en zona donde no había personal de salvataje",
+   "resumen": "La Policía Nacional informó que el alcalde fue arrastrado por una corriente marina, cuando ingresó al mar durante la tarde. Pese a que lo rescataron y lo trasladaron a un centro médico, solo se pudo confirmar su deceso.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/arequipa/arequipa-alcalde-de-uchumayo-murio-tras-ingresar-al-mar-en-zona-donde-no-habia-personal-de-salvataje-noticia-1724425",
+   "fecha": "2026-12-26T04:48:54Z",
+   "temas": [
+    "politica_local",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Uchumayo",
+     "ubigeo": "040124",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.67242,
+     "lat": -16.42525,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "69001f77a8cf",
+   "titulo": "Chiclayo: menor fue sustraída de su madre y la Policía Nacional investiga el caso",
+   "resumen": "Los agentes policiales buscan determinar si se trataría de un conflicto familiar entre los progenitores o de un presunto rapto.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/chiclayo-menor-fue-sustraida-de-su-madre-y-la-policia-nacional-investiga-el-caso-noticia-1724424",
+   "fecha": "2026-12-26T04:09:50Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "0eb7a550af80",
+   "titulo": "Arequipa: MTC habilita un carril en La Planchada, pero persiste el cierre en Quebrada Honda y el puente Ocoña",
+   "resumen": "En el tramo Atico–Ocoña (ruta PE-1S), Quebrada Honda sigue bloqueada por huaicos y el puente Ocoña permanecerá cerrado toda la noche en sentido norte-sur.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/arequipa-mtc-habilita-un-carril-en-la-planchada-pero-persiste-el-cierre-en-quebrada-honda-y-el-puente-ocona-ultimas-noticia/",
+   "fecha": "2026-12-26T04:05:13Z",
+   "temas": [
+    "infraestructura",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Planchada",
+     "ubigeo": "040206",
+     "ccpp": "0402060012",
+     "precision": "centro_poblado",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.22325,
+     "lat": -16.40014,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Quebrada Honda",
+     "ubigeo": "040115",
+     "ccpp": "0401150002",
+     "precision": "centro_poblado",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.49143,
+     "lat": -16.52225,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "cf0decffc21c",
+   "titulo": "Lluvias en Piura: precipitaciones superan los 128 mm en Puente Ñacara y Senamhi alerta por continuidad",
+   "resumen": "Las lluvias de fuerte intensidad continuarán durante las próximas horas en Piura, Tumbes y Lambayeque, advirtió el Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi).",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/peru/lluvias-en-piura-precipitaciones-superan-los-128-mm-en-puente-nacara-y-senamhi-alerta-por-continuidad-noticia/",
+   "fecha": "2026-12-26T03:58:06Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140301",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.89526,
+     "lat": -6.70698,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "4d73b29dbff7",
+   "titulo": "Carretera Central: se restablece el tránsito en Huarochirí tras 22 horas de bloqueo",
+   "resumen": "El tránsito por la Carretera Central en la zona de San Mateo, provincia de Huarochirí, se restableció esta noche tras permanecer bloqueado cerca de 22 horas debido a la caída de un huaico, informó el titular del Ministerio de Transportes y Comunicaciones (MTC), Angello Tangherlini.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-carretera-central-se-restablece-transito-huarochiri-tras-22-horas-bloqueo-1105123.aspx",
+   "fecha": "2026-12-26T03:47:35Z",
+   "temas": [
+    "infraestructura",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "150722",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.30063,
+     "lat": -11.75927,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ],
+   "grupo": "2ad2b42b10ca"
+  },
+  {
+   "id": "2ad2b42b10ca",
+   "titulo": "Huarochirí: MTC restablece tránsito en la Carretera Central tras huaico",
+   "resumen": "Tras casi 22 horas de interrupción, los vehículos volvieron a circular por el kilómetro 95 de la vía. Sin embargo, el tránsito permanece sujeto a turnos, con el fin de permitir el paso de unidades que se desplazan en ambas direcciones.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/huarochiri-mtc-restablece-transito-en-la-carretera-central-tras-huaico-noticia/",
+   "fecha": "2026-12-26T03:35:26Z",
+   "temas": [
+    "infraestructura",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "34127634bce5",
+   "titulo": "Emergencia en Piura: fuertes lluvias inundan varios jirones de la ciudad en plena Navidad [VIDEO]",
+   "resumen": "Ante esta situación, vecinos pidieron a las autoridades poner en marcha los equipos de evacuación de agua acumulada.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/emergencia-en-piura-fuertes-lluvias-inundan-varios-jirones-de-la-ciudad-en-plena-navidad-video-noticia-1724423",
+   "fecha": "2026-12-26T03:34:29Z",
+   "temas": [
+    "desastres",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "181f3e96fbd2",
+   "titulo": "Abancay: Choque deja tres heridos, entre ellos una mujer gestante",
+   "resumen": "Tres personas resultaron heridas, entre ellas una mujer gestante, tras un accidente de tránsito registrado la noche del 25 de diciembre en el sector de Casinchihua, a unos 45 minutos de la ciudad de Abancay. Según el testimonio de una allegada a los afectados, el automóvil en el que viajaban fue…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/25/abancay-choque-deja-tres-heridos-entre-ellos-una-mujer-gestante/",
+   "fecha": "2026-12-26T03:25:48Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Abancay",
+     "ubigeo": "030101",
+     "precision": "distrito",
+     "provincia": "Abancay",
+     "departamento": "Apurímac",
+     "lon": -72.88598,
+     "lat": -13.62888,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Casinchihua",
+     "ubigeo": "030102",
+     "ccpp": "0301020002",
+     "precision": "centro_poblado",
+     "provincia": "Abancay",
+     "departamento": "Apurímac",
+     "lon": -73.02644,
+     "lat": -13.87564,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "9fff13b0fc4e",
+   "titulo": "Huaico en la Carretera Central bloquea viajes a Huancayo y la sierra central",
+   "resumen": "Un huaico en el kilómetro 95 de la Carretera Central, en San Mateo de Huarochirí, mantiene bloqueada la vía hacia la sierra central. En Yerbateros, el 80% de agencias suspendió salidas y los pasajes a Huancayo subieron de S/30 a S/60.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/huaico-carretera-central-bloquea-viajes-huancayo",
+   "fecha": "2026-12-26T03:20:07Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancayo",
+     "ubigeo": "120101",
+     "precision": "distrito",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "San Mateo",
+     "ubigeo": "150722",
+     "precision": "distrito",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.30063,
+     "lat": -11.75927,
+     "confianza": 0.5,
+     "principal": false
+    },
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a6b0c2f83557",
+   "titulo": "MTC rehabilita un carril de la Carretera Central tras huaico en Huarochirí",
+   "resumen": "El Ministerio de Transportes y Comunicaciones rehabilitó un carril de la Carretera Central tras el huaico que bloqueó el kilómetro 95 en Huarochirí. El tránsito es alternado y se recomiendan cinco rutas alternas para evitar la congestión.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/mtc-rehabilita-carril-carretera-central-huaico-huarochiri",
+   "fecha": "2026-12-26T03:20:06Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e3f4011133e9",
+   "titulo": "Arequipa: Alcalde de Uchumayo muere en playa de Mollendo durante Navidad",
+   "resumen": "El alcalde distrital de Uchumayo, Hardin José Abril Velarde (64), falleció la tarde de este 25 de diciembre tras ser arrastrado por una corriente marina cuando se encontraba en la playa Arizona, en el distrito de Mollendo, provincia de Islay.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-alcalde-de-uchumayo-muere-ahogado-en-playa-de-mollendo-durante-navidad-noticia/",
+   "fecha": "2026-12-26T03:18:41Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mollendo",
+     "ubigeo": "040701",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Uchumayo",
+     "ubigeo": "040124",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.67242,
+     "lat": -16.42525,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Islay",
+     "ubigeo": "040700",
+     "precision": "provincia",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "c74d0a1062c5",
+   "titulo": "Joven desaparece tras hundirse bote durante faena de pesca en Ácora",
+   "resumen": "Robinson Anahua Atencio, de 26 años, desapareció luego de que la embarcación en la que realizaba labores de pesca se hundiera en la laguna Ccotachua, en el centro poblado Isla Iscata, distrito de Ácora. El hecho ocurrió durante las celebraciones navideñas, cuando el joven se encontraba junto a su…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/25/joven-desaparece-tras-hundirse-bote-durante-faena-de-pesca-en-acora/",
+   "fecha": "2026-12-26T03:18:08Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Acora",
+     "ubigeo": "210102",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -69.7979,
+     "lat": -15.97374,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Isla",
+     "ubigeo": "210210",
+     "ccpp": "2102100024",
+     "precision": "centro_poblado",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.03331,
+     "lat": -15.31805,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "3ff374a008c1",
+   "titulo": "Tacna: huaico en el río Colocaya arrasa con maquinaria y afecta obras de defensa ribereña y represa de Ilabaya",
+   "resumen": "Hasta el momento, no se ha precisado el monto de los daños ni el estado de las obras afectadas por el desborde.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/tacna-huaico-en-el-rio-colocaya-arrasa-con-maquinaria-y-afecta-obras-de-defensa-riberena-y-represa-de-ilabaya-noticia-1724419",
+   "fecha": "2026-12-26T03:10:46Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilabaya",
+     "ubigeo": "230302",
+     "precision": "distrito",
+     "provincia": "Jorge Basadre",
+     "departamento": "Tacna",
+     "lon": -70.51316,
+     "lat": -17.41813,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "a10a2213e9e2",
    "titulo": "Arequipa registra tres casos autóctonos de dengue en el litoral",
    "resumen": "La Gerencia Regional de Salud de Arequipa informó que se diagnosticaron tres casos de dengue autóctono en el litoral de la región. Dos corresponden a la localidad de La Pampa, en el distrito de Samuel Pastor, provincia de Camaná, y el tercero fue identificado en Atico, provincia de Caravelí. Según…",
@@ -2080,6 +2682,31 @@
      "lat": -6.44459,
      "confianza": 0.9,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "2ab3429482ae",
+   "titulo": "Treinta toneladas de basura evidencian la falta de cultura ciudadana en Arequipa tras la Navidad",
+   "resumen": "Trabajadores de limpieza pública barrieron el Centro Histórico de madrugada ante una situación que podría",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/25/treinta-toneladas-de-basura-evidencian-la-falta-de-cultura-ciudadana-en-arequipa-tras-la-navidad/",
+   "fecha": "2026-12-25T22:53:39Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
     }
    ]
   },
@@ -10962,6 +11589,57 @@
      "lon": -75.02941,
      "lat": -9.38768,
      "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "2fa28513dc8b",
+   "titulo": "León XIV llama a recuperar la paz y la esperanza en Navidad",
+   "resumen": "El pontífice pidió que el mensaje de amor de Jesús llegue especialmente a los pueblos",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/25/leon-xiv-llama-a-recuperar-la-paz-y-la-esperanza-en-navidad/",
+   "fecha": "2026-12-25T05:31:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Navidad",
+     "ubigeo": "100901",
+     "ccpp": "1009010041",
+     "precision": "centro_poblado",
+     "provincia": "Puerto Inca",
+     "departamento": "Huánuco",
+     "lon": -75.02941,
+     "lat": -9.38768,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1f969c3a9884",
+   "titulo": "Monseñor Javier Del Río invita a vivir la Navidad desde el amor y la humildad",
+   "resumen": "El arzobispo de Arequipa exhortó a los fieles a buscar un encuentro personal con Jesús",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/25/monsenor-javier-del-rio-invita-a-vivir-la-navidad-desde-el-amor-y-la-humildad/",
+   "fecha": "2026-12-25T05:30:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
      "principal": true
     }
    ]
