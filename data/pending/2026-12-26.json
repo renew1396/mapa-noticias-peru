@@ -2,6 +2,259 @@
  "fecha": "2026-12-26",
  "noticias": [
   {
+   "id": "4fd19d7140c7",
+   "titulo": "B.A.P. Paita se dirige a Arequipa para ampliar el traslado de personas varadas y llevar agua potable",
+   "resumen": "El B.A.P. Paita zarpó del Callao rumbo a Ático con ayuda humanitaria y lanchas para activar un puente marítimo hacia Matarani y San Juan de Marcona.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/arequipa/bap-paita-se-dirige-a-arequipa-para-ampliar-el-traslado-de-personas-varadas-y-llevar-agua-potable-ultimas-noticia/",
+   "fecha": "2026-12-27T04:39:21Z",
+   "temas": [
+    "agua",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Paita",
+     "ubigeo": "200500",
+     "precision": "provincia",
+     "provincia": "Paita",
+     "departamento": "Piura",
+     "lon": -81.09949,
+     "lat": -5.09319,
+     "confianza": 0.18,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "San Juan",
+     "ubigeo": "110304",
+     "ccpp": "1103040001",
+     "precision": "centro_poblado",
+     "provincia": "Nasca",
+     "departamento": "Ica",
+     "lon": -75.16584,
+     "lat": -15.36193,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Marcona",
+     "ubigeo": "110304",
+     "precision": "distrito",
+     "provincia": "Nasca",
+     "departamento": "Ica",
+     "lon": -75.16584,
+     "lat": -15.36193,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ed5d573266a9",
+   "titulo": "Lluvias en Perú EN VIVO: Senamhi emite alerta roja para 19 regiones y pronostica tormentas eléctricas",
+   "resumen": "Lluvias en Perú EN VIVO: Senamhi emite alerta roja para 19 regiones y pronostica tormentas eléctricas",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-senamhi-emite-alerta-roja-para-19-regiones-y-tormentas-electricas-pronostico-del-senamhi-y-emergencias-indeci-lbposting-noticia/",
+   "fecha": "2026-12-27T04:28:24Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "803b94b0f1de",
+   "titulo": "Precio del dólar en Perú del domingo 27 de diciembre: revisa el tipo de cambio",
+   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, domingo 27 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-tipo-de-cambio-hoy-domingo-27-de-diciembre-de-2026-segun-el-bcrp-sunat-comprar-y-venta-sbs-cotizacion-lbposting-noticia/",
+   "fecha": "2026-12-27T04:17:25Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "b51ff7ddb732",
+   "titulo": "Minsa: embarazo agrava el dengue y exige atención médica inmediata en temporada de lluvias",
+   "resumen": "El Minsa reforzó la orientación para gestantes ante el aumento del dengue en temporada de lluvias. Advierte que el embarazo puede acelerar el agravamiento de la enfermedad y pide evaluación médica inmediata ante cualquier cuadro febril.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/dengue-embarazo-temporada-lluvias-minsa-signos-alarma",
+   "fecha": "2026-12-27T04:10:04Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "c08de77f7aff",
+   "titulo": "Trabajadores podrán denunciar ante Sunafil cambios laborales irregulares por el Fenómeno El Niño",
+   "resumen": "Las disposiciones incluyen teletrabajo, cambios de jornada, traslados provisionales, vacaciones, licencias con goce de haber y suspensión perfecta. Sunafil y las direcciones regionales verificarán que las medidas estén justificadas.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/26/trabajadores-podran-denunciar-ante-sunafil-cambios-laborales-irregulares-por-el-fenomeno-el-nino-1912508",
+   "fecha": "2026-12-27T04:07:46Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "ab54462c5aa6",
+   "titulo": "JP rechaza posible intervención de EE. UU. en Cuba: “Ninguna potencia tiene derecho a vulnerar la integridad territorial”",
+   "resumen": "Mediante un pronunciamiento, Juntos por el Perú pidió al Gobierno de Keiko Fujimori mantener una política exterior independiente, alineada con el derecho internacional, y evitar \"cualquier respaldo o silencio cómplice frente a agresiones externas contra naciones hermanas\".",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/26/jp-rechaza-posible-intervencion-de-ee-uu-en-cuba-ninguna-potencia-tiene-derecho-a-vulnerar-la-integridad-territorial-hnews-306930",
+   "fecha": "2026-12-27T03:59:10Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a1df9f3b2b76",
+   "titulo": "Ernesto Zunini: “Los ministros no dan la talla. A algunos no los conocen ni en la bancada oficialista”",
+   "resumen": "El vocero de Juntos por el Perú hace un balance fugaz sobre la gestión del Ejecutivo y de la oposición en estos primeros cinco meses de trabajo. También habla de la actitud de su bancada, que propició la derrota del bloque opositor durante la discusión de la censura contra el canciller Carlos…",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2026/12/26/ernesto-zunini-los-ministros-no-dan-la-talla-a-algunos-no-los-conocen-ni-en-la-bancada-oficialista-hnews-1993992",
+   "fecha": "2026-12-27T03:39:18Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "280fe286ff9d",
+   "titulo": "Gana Diario: resultados del 26 de diciembre del último sorteo",
+   "resumen": "Esta lotería peruana lleva a cabo un sorteo diariamente a las 20:30 horas. Descubra si se rompió el pozo millonario",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/27/gana-diario-resultados-del-26-de-diciembre-del-ultimo-sorteo/",
+   "fecha": "2026-12-27T03:31:06Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "e348785d3d14",
+   "titulo": "Sutran reporta 13 tramos interrumpidos y 13 restringidos por lluvias y huaicos en Perú",
+   "resumen": "La Sutran informó 13 puntos con tránsito interrumpido y 13 con circulación restringida en carreteras nacionales por lluvias, huaicos y derrumbes. El mapa interactivo permite revisar los tramos afectados y las acciones desplegadas.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/sutran-13-tramos-interrumpidos-13-restringidos-lluvias-huaicos",
+   "fecha": "2026-12-27T03:20:05Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "a3b452a93ffd",
+   "titulo": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño",
+   "resumen": "La Sutran reportó 13 puntos con el tránsito interrumpido y otros 13 con circulación restringida en carreteras de varias regiones por lluvias, huaicos, derrumbes, desbordes y activación de quebradas. El mapa de alertas viales permite consultar los tramos afectados y las acciones desplegadas en cada…",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino/",
+   "fecha": "2026-12-27T02:35:39Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "b0d4460b71ec",
+   "titulo": "Cuba rechaza ser una \"amenaza\" y advierte pretexto para \"posible agresión militar\" de EEUU",
+   "resumen": "El embajador de Cuba en México, Eugenio Martínez Enríquez, señaló este sábado en que presentar a su país \"como una amenaza\", es un pretexto \"para justificar una política de hostilidad y una posible agresión militar\" de Estados Unidos.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-cuba-rechaza-ser-una-amenaza-y-advierte-pretexto-para-posible-agresion-militar-eeuu-1105194.aspx",
+   "fecha": "2026-12-27T02:30:59Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "71d2cb6af33d",
+   "titulo": "MTC: ministro Tangherlini pide a los ciudadanos revisar el estado de las carreteras antes de viajar por fiestas de Año Nuevo",
+   "resumen": "El ministro Ángelo Tangherlini recomendó consultar el mapa de alertas viales de la Sutran y evitar desplazamientos innecesarios ante los huaicos y deslizamientos registrados en distintas regiones.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/peru/mtc-ministro-tangherlini-pide-a-los-ciudadanos-revisar-el-estado-de-las-carreteras-antes-de-viajar-por-fiestas-de-ano-nuevo-noticia/",
+   "fecha": "2026-12-27T02:03:52Z",
+   "temas": [
+    "transporte",
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "387d52b3a04e",
+   "titulo": "Ministro Tangherlini exhorta a población a informarse sobre vías afectadas antes de viajar",
+   "resumen": "El ministro de Transportes y Comunicaciones, Ángelo Tangherlini, exhortó hoy a la población a informarse sobre las vías afectadas por deslizamientos y huaicos antes de iniciar un viaje por carretera, así como realizar un desplazamiento terrestre solo si es necesario en estas fiestas de Año Nuevo.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ministro-tangherlini-exhorta-a-poblacion-a-informarse-sobre-vias-afectadas-antes-viajar-1105190.aspx",
+   "fecha": "2026-12-27T01:24:09Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "39622f24e5d7",
+   "titulo": "Diseño peruano destaca en el final de temporada de 'Emily in Paris': ¿qué marca viste a uno de sus protagonistas?",
+   "resumen": "Uno de los protagonistas masculinos de la popular serie luce una creación del diseñador peruano Sergio Dávila. En exclusiva, conversamos con él para conocer los detalles de esta colaboración y cómo llegó el diseño peruano a Emily in Paris.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/cultura/mas-cultura/emily-in-paris-diseno-peruano-destaca-en-el-final-de-temporada-noticia-1724531",
+   "fecha": "2026-12-27T01:12:13Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
    "id": "d26d01988ed4",
    "titulo": "Navidad inolvidable para LeBron y Bronny: padre e hijo se enfrentaron por primera vez en la NBA",
    "resumen": "La leyenda del baloncesto y su hijo protagonizaron un momento inédito en la NBA durante el duelo entre Philadelphia 76ers y Los Angeles Lakers por Navidad.",
@@ -186,6 +439,19 @@
    "lugares": []
   },
   {
+   "id": "9468635eaa22",
+   "titulo": "Nuevo horario laboral de 7:00 a. m. a 3:00 p. m. en el sector público será focalizado y temporal",
+   "resumen": "Ministro de Trabajo, Juan Sheput, aclaró que la medida regirá desde el 1 de enero hasta el 31 de marzo en las regiones donde se registren temperaturas anómalas, con el objetivo de reducir la demanda eléctrica y prevenir posibles apagones El ministro de Trabajo y Promoción del Empleo, Juan Sheput…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/nuevo-horario-laboral-de-700-a-m-a-300-p-m-en-el-sector-publico-sera-focalizado-y-temporal/",
+   "fecha": "2026-12-26T23:14:57Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": []
+  },
+  {
    "id": "d89c03943e05",
    "titulo": "Tiradito: receta de un plato fresco y delicioso hecho a base de pescado",
    "resumen": "El tiradito se ha convertido en una de las estrellas de la cocina marina del Perú. Destaca por su corte delicado y ausencia de cebolla, diferenciándolo del ceviche",
@@ -206,6 +472,45 @@
    "medio_id": "infobae",
    "url": "https://www.infobae.com/peru/2026/10/16/receta-de-ceviche/",
    "fecha": "2026-12-26T23:12:13Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "e4792cebc86a",
+   "titulo": "Papa León XIV lamenta el fallecimiento del cardenal Justin Rigali a los 91 años",
+   "resumen": "El arzobispo emérito de Filadelfia falleció el 25 de diciembre. El pontífice destacó sus numerosos años de servicio a la Iglesia y encomendó su alma a la misericordia de Cristo El papa León XIV expresó sus condolencias por el fallecimiento del cardenal estadounidense Justin Rigali, arzobispo…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/papa-leon-xiv-lamenta-el-fallecimiento-del-cardenal-justin-rigali-a-los-91-anos/",
+   "fecha": "2026-12-26T23:08:17Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "dcb25df48132",
+   "titulo": "Papa León XIV llama a reconocer la dignidad humana y rechazar toda lógica de poder durante la misa de Navidad",
+   "resumen": "Durante la celebración en la Basílica de San Pedro, el pontífice invitó a contemplar la fragilidad del Niño Jesús y cuestionó las guerras, las injusticias sociales y los desafíos de la inteligencia artificial frente a la dignidad humana El papa León XIV presidió la Misa del día de Navidad en la…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/papa-leon-xiv-llama-a-reconocer-la-dignidad-humana-y-rechazar-toda-logica-de-poder-durante-la-misa-de-navidad/",
+   "fecha": "2026-12-26T23:05:48Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": []
+  },
+  {
+   "id": "fff0bc8c1092",
+   "titulo": "Papa León XIV llama a la humanidad a despertar conciencias y trabajar por la paz en su mensaje navideño",
+   "resumen": "Durante la tradicional bendición Urbi et Orbi, el pontífice expresó su preocupación por los conflictos en Ucrania, Gaza y Sudán, así como por el sufrimiento de los niños, las personas vulnerables y quienes viven en situación de pobreza El papa León XIV dirigió su tradicional mensaje navideño al…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/papa-leon-xiv-llama-a-la-humanidad-a-despertar-conciencias-y-trabajar-por-la-paz-en-su-mensaje-navideno/",
+   "fecha": "2026-12-26T23:01:51Z",
    "temas": [
     "otros"
    ],
