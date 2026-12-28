@@ -5806,6 +5806,32 @@
    ]
   },
   {
+   "id": "4d0eadf02d7a",
+   "titulo": "LORETO: 17 OBRAS DE AGUA Y SANEAMIENTO INCONCLUSAS",
+   "resumen": "* Los proyectos representan una inversión de S/ 109,3 millones y más de S/ 49,5 millones aún están pendientes de ejecución. Según el Censo 2025, el 53 % de hogares no tiene acceso a agua de una red pública.Loreto registra 34 obras inconclusas a septiembre de 2026, de las cuales 17 corresponden a…",
+   "medio": "Pro & Contra",
+   "medio_id": "proycontra",
+   "url": "https://proycontra.com.pe/noticias/loreto-17-obras-de-agua-y-saneamiento-inconclusas",
+   "fecha": "2026-12-17T18:46:00Z",
+   "temas": [
+    "agua",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "976e0f326f65",
    "titulo": "Tres estaciones de bombeo de Piura siguen inoperativas tras las fuertes lluvias",
    "resumen": "Las estaciones de bombeo de Almirante Grau, Monterrico y Lourdes continúan presentando problemas de funcionamiento luego de las intensas lluvias que afectaron la ciudad de Piura. La acumulación de aguas pluviales y residuales dañó equipos e inundó ambientes de estas infraestructuras, situación que…",
@@ -5877,6 +5903,56 @@
    "fecha": "2026-12-17T18:42:00Z",
    "temas": [
     "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Iquitos",
+     "ubigeo": "160101",
+     "precision": "distrito",
+     "provincia": "Maynas",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "fc900564d0a7",
+   "titulo": "HOSPITAL IQUITOS: RECEPCIÓN DEPENDERÁ DE VERIFICAR EQUIPOS Y OBSERVACIONES",
+   "resumen": "* El director Carlos Coral explicó que aún no se ha firmado el acta de recepción provisional porque deben comprobar el funcionamiento de los equipos biomédicos y el levantamiento de las observaciones técnicas.El director del Hospital Apoyo Iquitos, Carlos Coral, señaló que el establecimiento aún…",
+   "medio": "Pro & Contra",
+   "medio_id": "proycontra",
+   "url": "https://proycontra.com.pe/noticias/hospital-iquitos-recepcion-dependera-de-verificar-equipos-y-observaciones",
+   "fecha": "2026-12-17T18:42:00Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Iquitos",
+     "ubigeo": "160101",
+     "precision": "distrito",
+     "provincia": "Maynas",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "d1b56e48a33a",
+   "titulo": "JAVIER VÁSQUEZ PRESENTA HOY SU SEGUNDO POEMARIO, “DELIRIUM TREMENS”",
+   "resumen": "* El médico y escritor reunió 70 poemas en una obra que aborda vivencias, recuerdos y reflexiones sobre la vida. La presentación será este jueves 17 de diciembre en El Cauchero, en Iquitos.El médico y escritor Javier Vásquez presentó detalles de su segundo poemario, Delirium tremens, integrado por…",
+   "medio": "Pro & Contra",
+   "medio_id": "proycontra",
+   "url": "https://proycontra.com.pe/noticias/javier-vasquez-presenta-hoy-su-segundo-poemario-delirium-tremens",
+   "fecha": "2026-12-17T18:39:00Z",
+   "temas": [
+    "infraestructura"
    ],
    "lugares": [
     {
@@ -9184,6 +9260,44 @@
    "medio": "Pro & Contra",
    "medio_id": "proycontra",
    "url": "https://www.proycontra.com.pe/noticias/asi-voto-loreto-en-segunda-vuelta",
+   "fecha": "2026-12-17T15:04:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Loreto",
+     "ubigeo": "160000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Loreto",
+     "lon": -73.24414,
+     "lat": -3.74808,
+     "confianza": 0.49,
+     "principal": true
+    },
+    {
+     "nombre": "Segunda",
+     "ubigeo": "200301",
+     "ccpp": "2003010045",
+     "precision": "centro_poblado",
+     "provincia": "Huancabamba",
+     "departamento": "Piura",
+     "lon": -79.4457,
+     "lat": -5.2297,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "8c4e58b8cf14",
+   "titulo": "ASÍ VOTÓ LORETO EN SEGUNDA VUELTA",
+   "resumen": "* Como sucede en varias regiones del país el interior vota distinto que la capital. Loreto no fue la excepción.",
+   "medio": "Pro & Contra",
+   "medio_id": "proycontra",
+   "url": "https://proycontra.com.pe/noticias/asi-voto-loreto-en-segunda-vuelta",
    "fecha": "2026-12-17T15:04:00Z",
    "temas": [
     "otros"
