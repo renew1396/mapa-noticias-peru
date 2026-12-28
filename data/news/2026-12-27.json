@@ -2,6 +2,1123 @@
  "fecha": "2026-12-27",
  "noticias": [
   {
+   "id": "cad37eb64b59",
+   "titulo": "Primeros huaicos activan quebradas en Chosica y Chaclacayo y bloquean vías",
+   "resumen": "Las lluvias intensas activaron las quebradas Quirio, Pedregal, Los Cóndores y Laureles en Chosica y Chaclacayo, bloqueando calles y afectando viviendas. El alcalde Oswaldo Vargas reclamó apoyo del Gobierno y agua por cisternas.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/huaicos-chosica-chaclacayo-quebradas",
+   "fecha": "2026-12-28T04:50:05Z",
+   "temas": [
+    "desastres",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chosica",
+     "ubigeo": "150118",
+     "ccpp": "1501180001",
+     "precision": "centro_poblado",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.69709,
+     "lat": -11.93583,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Chaclacayo",
+     "ubigeo": "150107",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.76886,
+     "lat": -11.97528,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "bdd044452a75",
+   "titulo": "Río Piura alcanza umbral rojo en la estación Salitral y Senamhi alerta a 16 centros poblados",
+   "resumen": "La estación hidrológica Salitral registró un nivel de 4.58 metros a las 22:00 horas de este domingo. El Senamhi también advierte descargas eléctricas y acumulados mayores a 15 mm.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/piura/rio-piura-en-umbral-rojo-senamhi-alerta-a-16-centros-poblados-noticia-1724633",
+   "fecha": "2026-12-28T04:28:06Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Salitral",
+     "ubigeo": "200406",
+     "precision": "distrito",
+     "provincia": "Morropón",
+     "departamento": "Piura",
+     "lon": -79.8335,
+     "lat": -5.34181,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0f2564dbf9cb",
+   "titulo": "Said Palao, Francho Sierralta, Patricio Parodi y Mario Irivarren: la cronología completa del ampay en el yate de Argentina que sacudió la farándula en 2026",
+   "resumen": "Un viaje de amigos al Delta del Tigre desató una tormenta mediática sin precedentes en 2026. Repasamos las imágenes de Magaly Medina, las disculpas públicas, el quiebre con Onelia Molina y las tensiones entre Alejandra Baigorria y Vania Bludau",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/28/said-palao-francho-sierralta-patricio-parodi-y-mario-irivarren-la-cronologia-completa-del-ampay-en-el-yate-de-argentina-que-sacudio-la-farandula-en-2026/",
+   "fecha": "2026-12-28T04:20:19Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tigre",
+     "ubigeo": "160303",
+     "precision": "distrito",
+     "provincia": "Loreto",
+     "departamento": "Loreto",
+     "lon": -74.78163,
+     "lat": -3.48984,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "3d292faab63f",
+   "titulo": "Midagri anuncia bono, créditos y maquinaria para proteger la agricultura de Piura",
+   "resumen": "Con el objetivo de proteger la actividad agrícola y atender las necesidades de los productores de Piura frente a las intensas lluvias asociadas al fenómeno El Niño, el ministro de Desarrollo Agrario y Riego, Marco Vinelli, sostuvo una reunión de trabajo con los presidentes de diversas juntas de…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-midagri-anuncia-bono-creditos-y-maquinaria-para-proteger-agricultura-piura-1105264.aspx",
+   "fecha": "2026-12-28T04:19:57Z",
+   "temas": [
+    "economia",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "352578591586",
+   "titulo": "Alerta en la costa peruana: Lluvias intensas continuarán hasta el 31 de diciembre",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/peru/alerta-en-la-costa-peruana-lluvias-intensas-continuaran-hasta-el-31-de-diciembre-noticia/",
+   "fecha": "2026-12-28T04:19:51Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Alerta",
+     "ubigeo": "170303",
+     "ccpp": "1703030004",
+     "precision": "centro_poblado",
+     "provincia": "Tahuamanu",
+     "departamento": "Madre de Dios",
+     "lon": -69.23503,
+     "lat": -11.65636,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "88c56a92f1a2",
+   "titulo": "Senamhi prevé hasta 32 °C en Lima este domingo 27 y lluvias dispersas al atardecer",
+   "resumen": "El Senamhi pronostica temperaturas de hasta 32 °C en Lima este domingo 27 de diciembre, con lluvias ligeras dispersas en Lima Este y Chosica al atardecer. El aviso meteorológico N.º 537-2026 continúa vigente hasta el lunes 28.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/senamhi-lima-32-grados-domingo-27-lluvias",
+   "fecha": "2026-12-28T04:10:06Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chosica",
+     "ubigeo": "150118",
+     "ccpp": "1501180001",
+     "precision": "centro_poblado",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.69709,
+     "lat": -11.93583,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "7079755edb7e",
+   "titulo": "Comienzan a caer los primeros huaicos en Chosica y Chaclacayo",
+   "resumen": "Activación de quebradas bloquea Chosica y Chaclacayo. Alcalde Oswaldo Vargas pide apoyo al Ejecutivo",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/comienzan-caer-primeros-huaicos-chosica-y-chaclacayo-n497091",
+   "fecha": "2026-12-28T04:02:41Z",
+   "temas": [
+    "desastres",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chosica",
+     "ubigeo": "150118",
+     "ccpp": "1501180001",
+     "precision": "centro_poblado",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.69709,
+     "lat": -11.93583,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Chaclacayo",
+     "ubigeo": "150107",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.76886,
+     "lat": -11.97528,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ad5f5f27ec58",
+   "titulo": "PCM: se realizan las coordinaciones con autoridades por activación de quebradas en Chosica",
+   "resumen": "La Presidencia del Consejo de Ministros (PCM) informó que, ante las intentas lluvias y la activación de quebradas en Chosica, se han efectuado las medidas necesarias para proteger a la población.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-pcm-se-realizan-las-coordinaciones-autoridades-activacion-quebradas-chosica-1105261.aspx",
+   "fecha": "2026-12-28T03:55:46Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chosica",
+     "ubigeo": "150118",
+     "ccpp": "1501180001",
+     "precision": "centro_poblado",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.69709,
+     "lat": -11.93583,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "caa92bca80a5",
+   "titulo": "Personas arriesgan sus vidas al cruzar a pie tras destrucción de un tramo de la Panamericana Sur, en Arequipa (VIDEO)",
+   "resumen": "Ante la destrucción de un tramo de la carretera Panamericana Sur, en el sector conocido como “Muñequitas”, distrito de Chala (provincia de Caravelí, Arequipa), decenas de personas buscan continuar su recorrido cruzando a pie por una zona del huaico y arriesgando sus vidas.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/personas-arriesgan-sus-vidas-al-cruzar-a-pie-tras-destruccion-de-un-tramo-de-la-panamericana-sur-en-arequipa-video-noticia/",
+   "fecha": "2026-12-28T03:41:24Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chala",
+     "ubigeo": "040307",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -74.24753,
+     "lat": -15.86564,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Caravelí",
+     "ubigeo": "040300",
+     "precision": "provincia",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.36575,
+     "lat": -15.77255,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "2a1779057caf",
+   "titulo": "Keiko Fujimori se pronuncia sobre huaico en San Gabán: “Todavía faltan encontrar seis o siete cuerpos”",
+   "resumen": "La mandataria indicó que las labores se concentrarán primero en recuperar los cuerpos de las víctimas. Recién después se permitirá el ingreso de maquinaria pesada para despejar el sector de la carretera Interoceánica PE-34B donde ocurrió la tragedia.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/politica/keiko-fujimori-se-pronuncia-sobre-huaico-en-san-gaban-todavia-faltan-encontrar-seis-o-siete-cuerpos-noticia/",
+   "fecha": "2026-12-28T03:40:07Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ],
+   "grupo": "f3154cd3c68a"
+  },
+  {
+   "id": "ca416dea3d50",
+   "titulo": "Alcalde de Chosica niega activación de quebradas por lluvias, pese a reporte del COEN-Indeci",
+   "resumen": "El burgomaestre Osvaldo Vargas afirmó en RPP que solo se activaron cárcavas y que el distrito no recibió presupuesto de los más de S/8000 millones aprobados para El Niño Costero.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/actualidad/alcalde-de-chosica-niega-huaicos-pese-a-alerta-del-coen-indeci-noticia-1724632",
+   "fecha": "2026-12-28T03:35:52Z",
+   "temas": [
+    "desastres",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chosica",
+     "ubigeo": "150118",
+     "ccpp": "1501180001",
+     "precision": "centro_poblado",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.69709,
+     "lat": -11.93583,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "75be81e74358",
+   "titulo": "“Acá no hay Defensa Civil”: vecinos de Chosica y Chaclacayo cargan sacos de arena por su cuenta tras intensa lluvia",
+   "resumen": "Los vecinos cuestionaron la distribución de los sacos y solicitaron más materiales y supervisión de Defensa Civil y las autoridades municipales ante el riesgo de nuevas precipitaciones.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/27/aca-no-hay-defensa-civil-vecinos-de-chosica-y-chaclacayo-cargan-sacos-de-arena-por-su-cuenta-tras-intensa-lluvia-1631745",
+   "fecha": "2026-12-28T03:30:23Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chosica",
+     "ubigeo": "150118",
+     "ccpp": "1501180001",
+     "precision": "centro_poblado",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.69709,
+     "lat": -11.93583,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Chaclacayo",
+     "ubigeo": "150107",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.76886,
+     "lat": -11.97528,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "cb1d3655de7e",
+   "titulo": "Sismo de magnitud 4,6 remeció Sancos, en Ayacucho, según el IGP",
+   "resumen": "Un sismo de magnitud 4,6 se registró la noche de este domingo 27 de diciembre a 41 kilómetros al sur de Sancos, Ayacucho. El Instituto Geofísico del Perú (IGP) informó que el temblor tuvo una profundidad de 108 kilómetros.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/nacional/sismo-magnitud-4-6-sancos-ayacucho-igp",
+   "fecha": "2026-12-28T03:20:09Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sancos",
+     "ubigeo": "050619",
+     "precision": "distrito",
+     "provincia": "Lucanas",
+     "departamento": "Ayacucho",
+     "lon": -73.95218,
+     "lat": -15.06282,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "grupo": "1aa2931291ca"
+  },
+  {
+   "id": "c0d6e5f86d27",
+   "titulo": "Presidenta Keiko Fujimori arribó a Lima con 85 evacuados de Arequipa",
+   "resumen": "La presidenta de la república, Keiko Fujimori, arribó hoy a Lima con 85 personas evacuadas de Arequipa y aseguró que en las próximas horas los equipos de rescate llegarán hasta quienes permanecen aislados en la zona más crítica del tramo Atico–Ocoña de la carretera Panamericana Sur.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-presidenta-keiko-fujimori-arribo-a-lima-85-evacuados-arequipa-1105262.aspx",
+   "fecha": "2026-12-28T03:17:12Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.49,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "d63b1e5edc69",
+   "titulo": "MTC instalará puente modular de doble vía en Ocoña, Arequipa",
+   "resumen": "El titular del MTC fija en al menos 15 días el cierre en Atico-Ocoña e instala puente modular en el km 763",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/mtc-instalara-puente-modular-doble-via-ocona-arequipa-n497089",
+   "fecha": "2026-12-28T03:12:08Z",
+   "temas": [
+    "infraestructura",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "590ed0d5fc47",
+   "titulo": "MTC anuncia ruta alterna que conectará Lima y Arequipa tras huaicos que afectaron la Panamericana Sur",
+   "resumen": "El Ministerio de Transportes y Comunicaciones (MTC) instalará un puente modular de doble vía en el kilómetro 763 de la carretera Panamericana Sur, en el sector de Ocoña, Arequipa, donde los huaicos provocaron el desprendimiento de la plataforma vial. Asimismo, habilitó una ruta alterna para…",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/arequipa/fenomeno-el-nino-ministerio-de-transportes-y-comunicaciones-anuncia-ruta-alterna-que-conectara-lima-y-arequipa-tras-huaicos-que-afectaron-la-panamericana-sur-ultimas-noticia/",
+   "fecha": "2026-12-28T03:03:31Z",
+   "temas": [
+    "infraestructura",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.63,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "7340b0730c75",
+   "titulo": "Comando FEN: MTC anuncia ruta alterna que conecta Lima y Arequipa",
+   "resumen": "El Ministerio de Transportes y Comunicaciones (MTC) instalará un puente modular de doble vía en el kilómetro 763 de la carretera Panamericana Sur, en el sector de Ocoña, Arequipa, donde los huaicos provocaron el desprendimiento de la plataforma vial. Asimismo, habilitó una ruta alterna para…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-comando-fen-mtc-anuncia-ruta-alterna-conecta-lima-y-arequipa-1105260.aspx",
+   "fecha": "2026-12-28T02:58:50Z",
+   "temas": [
+    "infraestructura",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.63,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "72398aa6b4fe",
+   "titulo": "Ayacucho: sismo de magnitud 4.6 remeció la provincia de Huanca Sancos",
+   "resumen": "El movimiento telúrico se registró la noche de este domingo a 41 kilómetros al sur del distrito de Sancos. Indeci no reportó daños personales ni materiales.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ayacucho/ayacucho-sismo-de-magnitud-46-remecio-la-provincia-de-huanca-sancos-noticia/",
+   "fecha": "2026-12-28T02:56:42Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sancos",
+     "ubigeo": "050301",
+     "precision": "distrito",
+     "provincia": "Huanca Sancos",
+     "departamento": "Ayacucho",
+     "lon": -74.33414,
+     "lat": -13.91977,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Huanca Sancos",
+     "ubigeo": "050300",
+     "precision": "provincia",
+     "provincia": "Huanca Sancos",
+     "departamento": "Ayacucho",
+     "lon": -74.33414,
+     "lat": -13.91977,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "7efc8bccf500",
+   "titulo": "Sismo de magnitud 4.6 sorprendió a Ayacucho este domingo: IGP informó la ubicación exacta del epicentro",
+   "resumen": "El movimiento telúrico se registró durante la la noche del domingo 27 de diciembre, con epicentro a 41 kilómetros al sur de Huanca Sancos y una profundidad de 108 kilómetros, según el Centro Sismológico Nacional",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/28/sancos-ayacucho-registra-un-sismo-de-magnitud-46/",
+   "fecha": "2026-12-28T02:53:29Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huanca Sancos",
+     "ubigeo": "050300",
+     "precision": "provincia",
+     "provincia": "Huanca Sancos",
+     "departamento": "Ayacucho",
+     "lon": -74.33414,
+     "lat": -13.91977,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "1884b80a4a10",
+   "titulo": "Presidenta Fujimori lideró evacuación de pasajeros varados en Arequipa",
+   "resumen": "La presidenta Keiko Fujimori anunció este domingo que el tramo Atico-Ocoña estará cerrado por lo menos 15 días",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/presidenta-fujimori-lidero-evacuacion-pasajeros-varados-arequipa-n497088",
+   "fecha": "2026-12-28T02:52:40Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "9381faff2897",
+   "titulo": "Llegan a Lima 85 pasajeros varados por huaicos en Arequipa a bordo del avión presidencial",
+   "resumen": "Un total de 85 personas que permanecían varadas en Arequipa debido a los huaicos y deslizamientos registrados en la carretera Panamericana Sur, entre Atico y Ocoña, llegaron a Lima a bordo del avión presidencial. El vuelo humanitario fue encabezado por la presidenta de la República, Keiko Fujimori.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/llegan-a-lima-85-pasajeros-varados-por-huaicos-en-arequipa-a-bordo-del-avion-presidencial-noticia/",
+   "fecha": "2026-12-28T02:41:20Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.63,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "4ab1cdfa354e",
+   "titulo": "Ayacucho: un sismo de magnitud 4.6 sacudió Huanca Sancos esta noche",
+   "resumen": "El foco del sismo se localizó a 41 kilómetros al sur del distrito de Sancos, con una profundidad de 108 kilómetros.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/ayacucho-un-sismo-de-magnitud-46-sacudio-huanca-sancos-noticia-1724628",
+   "fecha": "2026-12-28T02:35:35Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sancos",
+     "ubigeo": "050301",
+     "precision": "distrito",
+     "provincia": "Huanca Sancos",
+     "departamento": "Ayacucho",
+     "lon": -74.33414,
+     "lat": -13.91977,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Huanca Sancos",
+     "ubigeo": "050300",
+     "precision": "provincia",
+     "provincia": "Huanca Sancos",
+     "departamento": "Ayacucho",
+     "lon": -74.33414,
+     "lat": -13.91977,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "924765b8f46b",
+   "titulo": "Hallan entierros humanos durante la restauración de la histórica plaza Italia en Barrios Altos",
+   "resumen": "El descubrimiento se produjo en el marco del Plan de Monitoreo Arqueológico que ejecuta Prolima en el proyecto de puesta en valor del espacio",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/28/hallan-entierros-humanos-durante-la-restauracion-de-la-historica-plaza-italia-en-barrios-altos/",
+   "fecha": "2026-12-28T02:27:13Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Barrios Altos",
+     "ubigeo": "022008",
+     "ccpp": "0220080014",
+     "precision": "centro_poblado",
+     "provincia": "Yungay",
+     "departamento": "Áncash",
+     "lon": -77.47134,
+     "lat": -9.02601,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "grupo": "b2be31933cce",
+   "revisar": true
+  },
+  {
+   "id": "f3154cd3c68a",
+   "titulo": "Keiko Fujimori sobre huaico en San Gabán: \"Todavía faltan encontrar seis o siete cuerpos\"",
+   "resumen": "La mandataria manifestó que se priorizará la recuperación de los cadáveres antes de que se autorice el ingreso de maquinarias para limpiar el tramo de la carretera Interoceánica PE-34B, donde sucedió la tragedia.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/politica/gobierno/keiko-fujimori-anuncia-que-aun-faltan-encontrar-seis-o-siete-cuerpos-tras-huaico-ocurrido-en-san-gaban-noticia-1724624",
+   "fecha": "2026-12-28T02:25:35Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1aa2931291ca",
+   "titulo": "Temblor en Ayacucho: sismo de magnitud 4,6 remeció Sancos, según IGP",
+   "resumen": "El sismo de hoy registró a 41 kilómetros al sur de Sancos y se produjo a una profundidad de 108 km, según informó el Instituto Geofísico del Perú (IGP).",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2026/12/27/temblor-en-ayacucho-sismo-de-magnitud-46-remecio-sancos-segun-igp-1068606",
+   "fecha": "2026-12-28T02:25:03Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sancos",
+     "ubigeo": "050619",
+     "precision": "distrito",
+     "provincia": "Lucanas",
+     "departamento": "Ayacucho",
+     "lon": -73.95218,
+     "lat": -15.06282,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Ayacucho",
+     "ubigeo": "050000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ayacucho",
+     "lon": -74.22515,
+     "lat": -13.16032,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "475169c1e7e9",
+   "titulo": "Panamericana Sur permanecerá cerrada durante 15 días por huaicos: MTC instalará puente modular en Ocoña y habilitará ruta alterna",
+   "resumen": "La instalación de la estructura de doble vía se realizará en la provincia de Camaná, mientras que otro sector requerirá trabajos en el talud del cerro. Los vehículos deberán utilizar un recorrido alternativo durante las intervenciones",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/28/panamericana-sur-permanecera-cerrada-durante-15-dias-por-huaicos-mtc-instalara-puente-modular-en-ocona-y-habilitara-ruta-alterna/",
+   "fecha": "2026-12-28T02:14:32Z",
+   "temas": [
+    "infraestructura",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ocoña",
+     "ubigeo": "040206",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -73.10498,
+     "lat": -16.43169,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Camaná",
+     "ubigeo": "040200",
+     "precision": "provincia",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.71149,
+     "lat": -16.62466,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "da4aac0d4413",
+   "titulo": "Presidenta Fujimori: 150 rescatistas están desplegados en Arequipa y refuerzos continuarán",
+   "resumen": "La presidenta de la república, Keiko Fujimori, informó que 150 rescatistas están desplegados en la zona del huaico en Arequipa y que se enviarán refuerzos a la zona, ello tras encabezar un vuelo humanitario que logró el traslado de 75 personas a Lima en el avión presidencial.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-presidenta-fujimori-150-rescatistas-estan-desplegados-arequipa-y-refuerzos-continuaran-1105258.aspx",
+   "fecha": "2026-12-28T02:10:36Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "f890a7266a9f",
+   "titulo": "Áncash: activación de quebradas bloquea el tránsito vehicular en la carretera Pativilca-Huaraz [VIDEO]",
+   "resumen": "Varios vehículos, entre ellos camiones, quedaron varados en esta vía que conecta Huaraz con Lima.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/ancash-activacion-de-quebradas-bloquea-el-transito-vehicular-en-la-carretera-pativilca-huaraz-noticia-1724626",
+   "fecha": "2026-12-28T02:05:41Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huaraz",
+     "ubigeo": "020100",
+     "precision": "provincia",
+     "provincia": "Huaraz",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Áncash",
+     "ubigeo": "020000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "3c0c798056f4",
+   "titulo": "Puno: Jurado Electoral entregó credencial al gobernador electo Eduardo Quispe",
+   "resumen": "El gobernador regional electo, tras recibir la acreditación oficial que respalda su elección, refirió que asume el compromiso de trabajar por el desarrollo integral de Puno.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/puno/puno-jurado-electoral-entrego-credencial-al-gobernador-electo-eduardo-quispe-noticia/",
+   "fecha": "2026-12-28T02:04:20Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "fb002e59c4e7",
+   "titulo": "Otro huaico destruye tramo de la Panamericana Sur en Chala, en Arequipa, y bloquea tránsito (VIDEO)",
+   "resumen": "La emergencia vial se agrava en la provincia de Caravelí, en Arequipa, pues el puente de ingreso al distrito de Chala colapsó tras el ingreso de un nuevo huaico, dejando otro tramo de la carretera Panamericana Sur completamente interrumpido.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/otro-huaico-destruye-tramo-de-la-panamericana-sur-en-chala-en-arequipa-y-bloquea-transito-video-noticia/",
+   "fecha": "2026-12-28T01:42:02Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chala",
+     "ubigeo": "040307",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -74.24753,
+     "lat": -15.86564,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Caravelí",
+     "ubigeo": "040300",
+     "precision": "provincia",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.36575,
+     "lat": -15.77255,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "d1d72be0fb8e",
    "titulo": "Keiko Fujimori cerrará tramos colapsados de Panamericana Sur en Arequipa: ¿Cuál es la ruta alterna y cuánto durará el cierre?",
    "resumen": "La mandataria dio el anuncio tras su llegada a Arequipa este domingo, junto al ministro de Transportes y Comunicaciones, Angello Tangherlini.",
@@ -22,6 +1139,68 @@
      "lon": -71.52898,
      "lat": -16.39334,
      "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "58d0b46ad688",
+   "titulo": "Tras fatales accidentes de tránsito en la salida Cusco, vecinos de la urbanización Jorge Chávez exigen reubicación de terminales informales en Juliaca",
+   "resumen": "Héctor Mollocondo Condori cuestionó la falta de fiscalización municipal y pidió al alcalde electo priorizar el ordenamiento del transporte y el comercio desde el inicio de su gestión El presidente de la urbanización Jorge Chávez de Juliaca, Héctor Mollocondo Condori, advirtió sobre la falta de…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/tras-fatales-accidentes-de-transito-en-la-salida-cusco-vecinos-de-la-urbanizacion-jorge-chavez-exigen-reubicacion-de-terminales-informales-en-juliaca/",
+   "fecha": "2026-12-28T01:21:19Z",
+   "temas": [
+    "politica_local",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080101",
+     "precision": "distrito",
+     "provincia": "Cusco",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "6d4fbebd8d90",
+   "titulo": "A pocos días del cierre del 2026, PNP reporta 192 bandas criminales desarticuladas y 108 armas incautadas en Puno",
+   "resumen": "El jefe de la Región Policial Puno, general PNP Jorge Tomás Guardia Riveros, informó que las cifras representan un incremento respecto al 2025 y anunció que se reforzarán las acciones de prevención y patrullaje durante el 2027 El jefe de la Región Policial Puno, general PNP Jorge Tomás Guardia…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/a-pocos-dias-del-cierre-del-2026-pnp-reporta-192-bandas-criminales-desarticuladas-y-108-armas-incautadas-en-puno/",
+   "fecha": "2026-12-28T01:20:32Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
      "principal": true
     }
    ]
@@ -75,6 +1254,33 @@
     }
    ],
    "grupo": "9e76c126dec2"
+  },
+  {
+   "id": "3eb0b9eef893",
+   "titulo": "Alcalde electo del distrito de San Miguel reitera que declarará en emergencia administrativa la municipalidad por 90 días",
+   "resumen": "Abel Villalba anunció que buscará reorganizar la institución, implementar un sistema de gestión documental y reactivar las obras pendientes durante los primeros 100 días de gestión Abel Villalba, electo alcalde del distrito de San Miguel, anunció que declarará en emergencia administrativa la…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/alcalde-electo-del-distrito-de-san-miguel-reitera-que-declarara-en-emergencia-administrativa-la-municipalidad-por-90-dias/",
+   "fecha": "2026-12-28T01:19:24Z",
+   "temas": [
+    "politica_local",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Miguel",
+     "ubigeo": "211105",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.12684,
+     "lat": -15.46029,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
   },
   {
    "id": "145d9c975690",
@@ -3468,6 +4674,42 @@
    ]
   },
   {
+   "id": "ab69be98d23c",
+   "titulo": "MTC fija en S/ 246 precio máximo del pasaje aéreo subvencionado entre Lima e Ilo",
+   "resumen": "El Ministerio de Transportes y Comunicaciones (MTC) estableció en S/ 246 el precio máximo por pasajero y por vuelo para la ruta aérea subvencionada Lima–Ilo o viceversa, en el marco del Programa de Promoción y Fomento del transporte aéreo. La disposición está contenida en la Resolución Ministerial…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/mtc-fija-en-s-246-precio-maximo-del-pasaje-aereo-subvencionado-entre-lima-e-ilo/",
+   "fecha": "2026-12-27T19:58:57Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180301",
+     "precision": "distrito",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "df12f4dcdcd0",
    "titulo": "Puno: Se elevan a 79 los muertos por huaico en San Gabán, mientras reabren parcialmente la Interoceánica",
    "resumen": "El nuevo balance supera en siete víctimas el último registro oficial, mientras las autoridades restablecieron el tránsito vehicular por la carretera Interoceánica, aunque con horario restringido entre las 6:00 y las 18:00 horas",
@@ -4005,6 +5247,42 @@
     }
    ],
    "revisar": true
+  },
+  {
+   "id": "33d7f42eace1",
+   "titulo": "Se activa quebrada Záparo en Ilo y restringen tránsito en la Costanera Norte",
+   "resumen": "Por segundo día consecutivo, la activación de quebradas en el distrito de Pacocha mantiene en alerta a la población de la provincia de Ilo. Este domingo 27 de diciembre de 2026, la Municipalidad Distrital de Pacocha informó sobre nuevas emergencias en las quebradas La Gallina y Záparo, como…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/se-activa-quebrada-zaparo-en-ilo-y-restringen-transito-en-la-costanera-norte/",
+   "fecha": "2026-12-27T19:05:19Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pacocha",
+     "ubigeo": "180303",
+     "precision": "distrito",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.34041,
+     "lat": -17.61073,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
   },
   {
    "id": "06fb085dc3bf",
@@ -8492,6 +9770,69 @@
    ]
   },
   {
+   "id": "6d4ad5df2bde",
+   "titulo": "Huaicos dañan 200 viviendas en Atico y arrastran tráiler en Panamericana Sur",
+   "resumen": "Vecinos de Atico hacen lo posible por recuperar algunos enseres que no resultaron muy dañados",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/27/huaicos-danan-200-viviendas-en-atico-y-arrastran-trailer-en-panamericana-sur/",
+   "fecha": "2026-12-27T05:32:00Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Panamericana",
+     "ubigeo": "210407",
+     "ccpp": "2104070095",
+     "precision": "centro_poblado",
+     "provincia": "Chucuito",
+     "departamento": "Puno",
+     "lon": -69.20813,
+     "lat": -16.47921,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "58a79240bd34",
+   "titulo": "Ministro de Transportes coordina ayuda para afectados por huaicos en la Panamericana Sur",
+   "resumen": "Ministro Angello Tangherlini llegó a Arequipa para coordinar con INDECI la entrega de ayuda humanitaria",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/27/ministro-de-transportes-coordina-ayuda-para-afectados-por-huaicos-en-la-panamericana-sur/",
+   "fecha": "2026-12-27T05:31:00Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ],
+   "grupo": "83c33b4e5650"
+  },
+  {
    "id": "d5a15e1e6c66",
    "titulo": "Largas filas y demoras en vacunación contra dengue en Lima: Minsa pide paciencia e intensifica atención con apoyo del Hospital de la Solidaridad",
    "resumen": "La viceministra de Salud, María Cuba Fuentes, señaló que el avance pausado se debe a los requerimientos técnicos y protocolos específicos de la vacuna, por lo que pidió paciencia a los usuarios.",
@@ -8565,6 +9906,68 @@
    ],
    "grupo": "2539c59121ab",
    "revisar": true
+  },
+  {
+   "id": "636a777969ac",
+   "titulo": "Arequipa registra 69 casos de dengue en el 2026",
+   "resumen": "REFUERZAN VIGILANCIA SANITARIA Confirman los primeros casos autóctonos de dengue. La transmisión local de la",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/27/arequipa-registra-69-casos-de-dengue-en-el-2026/",
+   "fecha": "2026-12-27T05:30:00Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "877e4504c008",
+   "titulo": "Alcalde de Uchumayo será sepultado hoy domingo en Congata",
+   "resumen": "El alcalde del distrito de Uchumayo, Hardin José Abril Velarde, de 64 años, será sepultado",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/27/alcalde-de-uchumayo-sera-sepultado-hoy-domingo-en-congata/",
+   "fecha": "2026-12-27T05:29:00Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Congata",
+     "ubigeo": "040124",
+     "ccpp": "0401240024",
+     "precision": "centro_poblado",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.62322,
+     "lat": -16.44304,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Uchumayo",
+     "ubigeo": "040124",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.67242,
+     "lat": -16.42525,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
   },
   {
    "id": "925939716dd4",
