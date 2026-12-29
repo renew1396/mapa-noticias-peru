@@ -2,6 +2,183 @@
  "fecha": "2026-12-28",
  "noticias": [
   {
+   "id": "eab164ae47fe",
+   "titulo": "Intensas lluvias colapsan Tacna: inundaciones, desagües reventados y prolongados cortes de luz golpean a la ciudad",
+   "resumen": "La ciudad de Tacna vive una jornada crítica este lunes 28 de diciembre tras el reinicio de las intensas precipitaciones pluviales que se intensificaron en horas de la noche. Según un recorrido en vivo realizado por Radio Uno, el agua descendió desde las zonas altas convirtiendo importantes…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/291633/intensas-lluvias-colapsan-tacna-inundaciones-desagues-reventados-y-prolongados-cortes-de-luz-golpean-a-la-ciudad/",
+   "fecha": "2026-12-29T04:54:15Z",
+   "temas": [
+    "desastres",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "b95604dd6856",
+   "titulo": "B.A.P. Paita traslada a 283 personas varadas por huaicos hacia Matarani",
+   "resumen": "B.A.P. Paita traslada a 283 pasajeros varados por huaicos desde Atico hasta Matarani. Los marinos brindaron atención médica, alimentación y acompañamiento a las personas a bordo, muchas de ellas familias completas, niños y adultos mayores.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/arequipa/bap-paita-traslada-a-283-personas-varadas-por-huaicos-hacia-matarani-ultimas-noticia/",
+   "fecha": "2026-12-29T04:26:35Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Paita",
+     "ubigeo": "200501",
+     "precision": "distrito",
+     "provincia": "Paita",
+     "departamento": "Piura",
+     "lon": -81.09949,
+     "lat": -5.09319,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "d572e79682c5",
+   "titulo": "Puente Piedra: detonan artefacto explosivo dentro de spa en la calle Manuel Garay",
+   "resumen": "Agentes de la Policía Nacional del Perú se trasladaron hasta el lugar y encontraron restos de un artefacto explosivo y un dedo pulgar sobre el piso del establecimiento.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/actualidad/puente-piedra-detonan-artefacto-explosivo-dentro-de-spa-en-la-calle-manuel-garay-noticia-1724767",
+   "fecha": "2026-12-29T04:24:40Z",
+   "temas": [
+    "infraestructura",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puente Piedra",
+     "ubigeo": "150125",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.07702,
+     "lat": -11.86669,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1a1c155a60c5",
+   "titulo": "ATAQUE DE ESTADOS UNIDOS EN CUBA DESENCADENA LA RUPTURA DE RELACIONES Y ACELERA LA CRISIS EN LA ISLA",
+   "resumen": "RCR, 28 de diciembre 2026.- El economista Miguel Santillana comentó que Estados Unidos ejecutó un ataque militar quirúrgico contra instalaciones en el puerto de La Habana pertenecientes a empresas del ejército cubano, donde presuntamente se fabricaban drones y misiles submarinos. Como respuesta…",
+   "medio": "RCR",
+   "medio_id": "rcr",
+   "url": "https://www.rcrperu.com/ataque-de-estados-unidos-en-cuba-desencadena-la-ruptura-de-relaciones-y-acelera-la-crisis-en-la-isla/",
+   "fecha": "2026-12-29T04:06:42Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Isla",
+     "ubigeo": "060203",
+     "ccpp": "0602030061",
+     "precision": "centro_poblado",
+     "provincia": "Cajabamba",
+     "departamento": "Cajamarca",
+     "lon": -78.12872,
+     "lat": -7.60719,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "abb142b0e6c5",
+   "titulo": "Defensoría: autoridades de Tacna fueron advertidas sobre lluvias, pero faltó preparación para la emergencia",
+   "resumen": "El representante de la Defensoría del Pueblo en Tacna, Edgar Vargas, cuestionó la falta de preparación de las autoridades regionales y municipales frente a las intensas lluvias que vienen ocasionando daños en viviendas, pistas, establecimientos públicos y diversos sectores de la ciudad. Señaló que…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/291631/defensoria-autoridades-de-tacna-fueron-advertidas-sobre-lluvias-pero-falto-preparacion-para-la-emergencia/",
+   "fecha": "2026-12-29T04:02:03Z",
+   "temas": [
+    "conflicto_social",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "dd5c46b4637f",
+   "titulo": "Policías rescatan a perrito que cayó a un barranco de 60 metros en Cusco",
+   "resumen": "En medio de las lluvias, efectivos de la Policía Nacional rescataron a un perro que había caído a un barranco de aproximadamente 60 metros de profundidad, en la zona de la APV Los Jardines, distrito de Santiago, en Cusco. El animal quedó atrapado en el fondo de una quebrada, por lo que fue…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/28/policias-rescatan-a-perrito-que-cayo-a-un-barranco-de-60-metros-en-cusco/",
+   "fecha": "2026-12-29T03:54:30Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Santiago",
+     "ubigeo": "080106",
+     "precision": "distrito",
+     "provincia": "Cusco",
+     "departamento": "Cusco",
+     "lon": -71.98314,
+     "lat": -13.5258,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "29f55cbd9648",
    "titulo": "Viajar a Arequipa demorará hasta 35 horas: Conoce la ruta alterna",
    "resumen": "Ronald Power, vocero de la Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías (Sutran), indicó que el viaje terrestre entre Lima y Arequipa tomaría entre 30 y 35 horas mediante la ruta alterna establecida ante el bloqueo registrado por los huaicos y derrumbes en la…",
@@ -2526,6 +2703,31 @@
      "lat": -16.39334,
      "confianza": 0.85,
      "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0dee1c6e5394",
+   "titulo": "Clima en Tarapoto: el pronóstico del clima y las temperaturas de mañana",
+   "resumen": "Tarapoto es una de las ciudades más visitadas de Perú por sus múltiples atractivos turísticos naturales",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/28/clima-en-tarapoto-el-pronostico-del-clima-y-las-temperaturas-de-manana/",
+   "fecha": "2026-12-28T22:16:33Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tarapoto",
+     "ubigeo": "220901",
+     "precision": "distrito",
+     "provincia": "San Martín",
+     "departamento": "San Martín",
+     "lon": -76.3602,
+     "lat": -6.48943,
+     "confianza": 0.7,
+     "principal": true
     }
    ]
   },
