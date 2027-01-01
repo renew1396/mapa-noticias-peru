@@ -2,6 +2,166 @@
  "fecha": "2026-12-31",
  "noticias": [
   {
+   "id": "e447c39facf7",
+   "titulo": "Huarmey: tránsito bloqueado en el kilómetro 266 de Panamericana Norte tras activación de quebrada",
+   "resumen": "La concesionaria Autopista del Norte informó en un comunicado que ya han desplegado sus equipos para rehabilitar la vía, en la medida que las condiciones climáticas lo permitan.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/ancash/huarmey-transito-bloqueado-en-el-kilometro-266-de-panamericana-norte-tras-activacion-de-quebrada-noticia-1725227",
+   "fecha": "2027-01-01T04:10:21Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarmey",
+     "ubigeo": "021101",
+     "precision": "distrito",
+     "provincia": "Huarmey",
+     "departamento": "Áncash",
+     "lon": -78.15177,
+     "lat": -10.06878,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e5401e3d132a",
+   "titulo": "Municipalidad Provincial de Huancayo entrega 34 chalecos antibalas a serenos",
+   "resumen": "La Gerencia de Seguridad Ciudadana de la Municipalidad Provincial de Huancayo (MPH) entregó 34 chalecos antibalas de nivel IIIA, con el fin de fortalecer la protección y la capacidad operativa del personal de serenazgo que desarrolla labores de patrullaje integrado junto a la Policía Nacional del…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-municipalidad-provincial-huancayo-entrega-34-chalecos-antibalas-a-serenos-1105818.aspx",
+   "fecha": "2027-01-01T03:30:00Z",
+   "temas": [
+    "politica_local",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huancayo",
+     "ubigeo": "120100",
+     "precision": "provincia",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "530b5f2adcb2",
+   "titulo": "Junín: sector Cultura alerta daños en puente Centenario por publicidad ilegal",
+   "resumen": "Con el objetivo de proteger y preservar el patrimonio histórico inmueble de la región, el Ministerio de Cultura, a través de la Dirección Desconcentrada de Cultura (DDC) de Junín, realizó una inspección técnica en el puente Centenario, ubicado en el distrito de El Tambo, provincia de Huancayo…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-junin-sector-cultura-alerta-danos-puente-centenario-publicidad-ilegal-1105822.aspx",
+   "fecha": "2027-01-01T03:02:45Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "El Tambo",
+     "ubigeo": "120114",
+     "precision": "distrito",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.22127,
+     "lat": -12.05016,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Junín",
+     "ubigeo": "120000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Centenario",
+     "ubigeo": "020105",
+     "ccpp": "0201050001",
+     "precision": "centro_poblado",
+     "provincia": "Huaraz",
+     "departamento": "Áncash",
+     "lon": -77.53263,
+     "lat": -9.51443,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Huancayo",
+     "ubigeo": "120100",
+     "precision": "provincia",
+     "provincia": "Huancayo",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0514529761df",
+   "titulo": "Sucedió en el 2026: Fenómeno El Niño provocó inundaciones, pérdidas agrícolas y una crisis sanitaria",
+   "resumen": "El 2026 estuvo marcado por fuertes lluvias que provocaron inundaciones, desbordes de ríos y huaicos en distintas regiones del país. Piura fue una de las zonas más afectadas por el fenómeno El Niño, que dejó viviendas dañadas y familias damnificadas. En el asentamiento humano Puerto Perú, decenas…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2026/12/31/sucedio-en-el-2026-fenomeno-el-nino-provoco-inundaciones-perdidas-agricolas-y-una-crisis-sanitaria/",
+   "fecha": "2027-01-01T03:01:20Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "38965132016d",
+   "titulo": "Aeropuerto Jorge Chávez: Ositrán anuncia más supervisión del aire acondicionado tras altas temperaturas",
+   "resumen": "Ante las quejas de usuarios por el calor en el terminal, el organismo regulador informó que fiscaliza el sistema de climatización desde noviembre y que la concesionaria aplicó medidas temporales para mitigar el problema.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/aeropuerto-jorge-chavez-ositran-anuncia-mas-supervision-del-aire-acondicionado-tras-altas-temperaturas-ultimas-noticia/",
+   "fecha": "2027-01-01T02:50:06Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Jorge Chávez",
+     "ubigeo": "060305",
+     "precision": "distrito",
+     "provincia": "Celendín",
+     "departamento": "Cajamarca",
+     "lon": -78.0918,
+     "lat": -6.94107,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "c497075ee4f6",
    "titulo": "Tacna: Cinco temas clave que el nuevo gobernador Mario Ruiz debe atender",
    "resumen": "",
@@ -2445,6 +2605,31 @@
    ]
   },
   {
+   "id": "9754358f1cd2",
+   "titulo": "Tarapoto: el pronóstico del clima de mañana",
+   "resumen": "Tarapoto es una de las ciudades más visitadas de Perú por sus múltiples atractivos turísticos naturales",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2026/12/31/tarapoto-el-pronostico-del-clima-de-manana/",
+   "fecha": "2026-12-31T22:16:36Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tarapoto",
+     "ubigeo": "220901",
+     "precision": "distrito",
+     "provincia": "San Martín",
+     "departamento": "San Martín",
+     "lon": -76.3602,
+     "lat": -6.48943,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "50b73999bd03",
    "titulo": "Hallada en estado de abandono: rescatan a una cría de ocelote en una vivienda en Madre de Dios [FOTOS]",
    "resumen": "Especialistas del Puesto de Control de Iñapari acudieron al llamado para poner a salvo al felino silvestre. El Estado peruano recuerda que la tenencia ilegal de fauna es un delito.",
@@ -3547,6 +3732,42 @@
      "lat": -16.39334,
      "confianza": 0.6,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "879a2bbc70c9",
+   "titulo": "BAP Paita trasladará 40 toneladas de ayuda humanitaria a zonas afectadas en Caravelí",
+   "resumen": "El buque de la Marina de Guerra del Perú BAP Paita trasladará 40 toneladas de",
+   "medio": "Diario El Pueblo",
+   "medio_id": "elpueblo",
+   "url": "https://diarioelpueblo.com.pe/2026/12/31/bap-paita-trasladara-40-toneladas-de-ayuda-humanitaria-a-zonas-afectadas-en-caraveli/",
+   "fecha": "2026-12-31T20:29:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Caravelí",
+     "ubigeo": "040301",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.36575,
+     "lat": -15.77255,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Paita",
+     "ubigeo": "200500",
+     "precision": "provincia",
+     "provincia": "Paita",
+     "departamento": "Piura",
+     "lon": -81.09949,
+     "lat": -5.09319,
+     "confianza": 0.6,
+     "principal": false
     }
    ]
   },
