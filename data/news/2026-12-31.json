@@ -902,6 +902,31 @@
    ]
   },
   {
+   "id": "2c2e563feaba",
+   "titulo": "En su vuelta al mundo: crucero Vasco da Gama hizo escala en Matarani",
+   "resumen": "En su travesía alrededor del mundo, el crucero Vasco da Gama hizo escala en el puerto de Matarani, donde cientos de turistas extranjeros desembarcaron para conocer parte del litoral de la provincia de Islay. Entre los atractivos locales que figuraban en el recorrido de los visitantes se…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/en-su-vuelta-al-mundo-crucero-vasco-da-gama-hizo-escala-en-matarani/",
+   "fecha": "2027-01-01T01:26:28Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Islay",
+     "ubigeo": "040700",
+     "precision": "provincia",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "ee3eb0c15642",
    "titulo": "El mar sigue calentando y rompe registros históricos de El Niño frente al Perú: el Callao registra anomalías hasta los 12 grados",
    "resumen": "El Imarpe reportó anomalías de hasta nueve grados Celsius en la superficie del mar, desde Tumbes hasta Lima",
@@ -6005,6 +6030,31 @@
    ]
   },
   {
+   "id": "7710518aec4f",
+   "titulo": "Chile Chico ya cuenta con losa deportiva y parque triangular",
+   "resumen": "Con nueva iluminación, áreas de descanso y seis módulos de juegos infantiles, los vecinos del sector Chile Chico, en el distrito de Deán Valdivia, recibieron la renovada losa deportiva y el parque triangular, tras más de dos meses de trabajos. “El presupuesto original aprobado para este…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/chile-chico-ya-cuenta-con-losa-deportiva-y-parque-triangular/",
+   "fecha": "2026-12-31T17:56:53Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Dean Valdivia",
+     "ubigeo": "040703",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -71.82666,
+     "lat": -17.14486,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "6c7cac6a8265",
    "titulo": "Chincha: Mininter dispone cambios de oficiales en la División de Orden Público y Seguridad",
    "resumen": "",
@@ -9001,6 +9051,43 @@
    ]
   },
   {
+   "id": "eedbd480ab6f",
+   "titulo": "Entregan renovado estadio en El Arenal",
+   "resumen": "La saliente gestión de la Municipalidad Distrital de Deán Valdivia, encabezada por el entonces alcalde Fernando Camargo Huayna, realizó la entrega del renovado estadio al nuevo alcalde del centro poblado de El Arenal Jorge Gonzales Arrieta. La transferencia formal dejó la infraestructura deportiva…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/entregan-renovado-estadio-en-el-arenal/",
+   "fecha": "2026-12-31T14:50:19Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "El Arenal",
+     "ubigeo": "040703",
+     "ccpp": "0407030010",
+     "precision": "centro_poblado",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -71.79017,
+     "lat": -17.11489,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Dean Valdivia",
+     "ubigeo": "040703",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -71.82666,
+     "lat": -17.14486,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "3e6cb409bca5",
    "titulo": "Huaico en la vía Cusco - Quillabamba interrumpió el paso a locales y turistas (VIDEO)",
    "resumen": "Vehículos de transporte público y privado no pudieron pasar debido a toneladas de lodo y rocas",
@@ -10661,6 +10748,42 @@
      "lat": -16.39334,
      "confianza": 0.7,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "4a8d26d6a099",
+   "titulo": "Municipio de Mollendo reconoce a tres trabajadores ediles salientes",
+   "resumen": "La Municipalidad Provincial de Islay realizó una ceremonia de reconocimiento en Mollendo para tres trabajadores que culminan su etapa laboral tras décadas de servicio en la entidad edilicia. LOS HOMENAJEADOS Los servidores distinguidos en el acto fueron Félix Araníbar Carpio, Humberto Baylón…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/municipio-de-mollendo-reconoce-a-tres-trabajadores-ediles-salientes/",
+   "fecha": "2026-12-31T12:35:15Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mollendo",
+     "ubigeo": "040701",
+     "precision": "distrito",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Islay",
+     "ubigeo": "040700",
+     "precision": "provincia",
+     "provincia": "Islay",
+     "departamento": "Arequipa",
+     "lon": -72.01631,
+     "lat": -17.02929,
+     "confianza": 0.9,
+     "principal": false
     }
    ]
   },
