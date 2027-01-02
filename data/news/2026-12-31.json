@@ -1255,6 +1255,31 @@
    ]
   },
   {
+   "id": "61028df9eeb2",
+   "titulo": "Nueve centros poblados de Mariscal Nieto estrenan autoridades para el periodo 2027-2030",
+   "resumen": "Nueve centros poblados de la provincia Mariscal Nieto cuentan con nuevas autoridades para el periodo 2027-2030, luego de la ceremonia de juramentación, imposición de medallas y entrega de bandas a los alcaldes y regidores electos, realizada el jueves 31 de diciembre de 2026. El acto fue presidido…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/nueve-centros-poblados-de-mariscal-nieto-estrenan-autoridades-para-el-periodo-2027-2030/",
+   "fecha": "2027-01-01T00:41:54Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Mariscal Nieto",
+     "ubigeo": "180100",
+     "precision": "provincia",
+     "provincia": "Mariscal Nieto",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "17d3f0f00987",
    "titulo": "Lima: prevén lluvias durante las próximas horas en distritos del norte y este de la capital",
    "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) informó que a poco de la llegada del año nuevo 2027 en Lima Metropolitana, se prevén lluvias en distritos al norte y este de la capital durante las próximas horas, en el contexto del Fenómeno El Niño extraordinario.",
@@ -3792,6 +3817,32 @@
      "lon": -70.93332,
      "lat": -17.19418,
      "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "533140d3f9ca",
+   "titulo": "Socavón amenaza con hundir la Costanera Norte y restringen tránsito pesado en Pacocha",
+   "resumen": "El deterioro de la carretera Costanera Norte, a la altura del sector Fundición de Southern Perú, en el distrito de Pacocha, mantiene en alerta a las autoridades debido a la presencia de un socavón, un forado y el hundimiento de parte de la plataforma vial. Frente al riesgo de un mayor colapso, el…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/socavon-amenaza-con-hundir-la-costanera-norte-y-restringen-transito-pesado-en-pacocha/",
+   "fecha": "2026-12-31T20:19:04Z",
+   "temas": [
+    "mineria",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pacocha",
+     "ubigeo": "180303",
+     "precision": "distrito",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.34041,
+     "lat": -17.61073,
+     "confianza": 0.9,
      "principal": true
     }
    ]

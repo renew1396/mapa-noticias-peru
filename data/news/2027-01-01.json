@@ -2,6 +2,3299 @@
  "fecha": "2027-01-01",
  "noticias": [
   {
+   "id": "ccec19ffddba",
+   "titulo": "Jeanette Alonzo juró como alcaldesa de Lima y Rafael López Aliaga como primer regidor",
+   "resumen": "La nueva autoridad municipal asumió el cargo tras la salida de Renzo Reggiardo y la decisión del JNE de impedir que Rafael López Aliaga asumiera al considerar que su candidatura representaba una reelección encubierta.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2027/01/01/jeanette-alonzo-juro-como-alcaldesa-de-lima-y-rafael-lopez-aliaga-como-primer-regidor-hnews-92554",
+   "fecha": "2027-01-02T01:18:09Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "884f44f6b7d9",
+   "titulo": "Jeanette Alonzo asume la alcaldía de Lima tras impedimento a López Aliaga",
+   "resumen": "Jeanette Alonzo Contreras juramentó el 1 de enero como alcaldesa de Lima Metropolitana para el periodo 2027-2030, luego de que la renuncia de Luis Rubio y el impedimento electoral de Rafael López Aliaga modificaran la línea de sucesión de Renovación Popular. Alonzo, contadora pública y exregidora…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2027/01/01/jeanette-alonzo-asume-la-alcaldia-de-lima-tras-impedimento-a-lopez-aliaga/",
+   "fecha": "2027-01-02T01:17:26Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "2620e1cd07c7",
+   "titulo": "Arequipa: Choque frontal entre dos vehículos deja heridos en La Joya (VIDEO)",
+   "resumen": "Un accidente de tránsito entre dos vehículos se registró la tarde de este viernes 1 de enero y dejó como saldo varias personas heridas y daños materiales en el sector El Cruce, en el distrito de La Joya, en la región Arequipa.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-choque-frontal-entre-dos-vehiculos-deja-heridos-en-la-joya-video-noticia/",
+   "fecha": "2027-01-02T01:09:19Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Joya",
+     "ubigeo": "040108",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.8182,
+     "lat": -16.42304,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a74100c857eb",
+   "titulo": "¿De qué murió Nancy Rojas? Lo que se sabe del fallecimiento de la alcaldesa electa de Sumbilca antes de juramentar",
+   "resumen": "Pese a la ausencia de la electa, la ceremonia se realizó con un minuto de silencio y Oliver Edwar Alonzo Félix, primer regidor, asumió la alcaldía en su reemplazo",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/02/de-que-murio-nancy-rojas-lo-que-se-sabe-del-fallecimiento-de-la-alcaldesa-electa-de-sumbilca-antes-de-juramentar/",
+   "fecha": "2027-01-02T01:06:08Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sumbilca",
+     "ubigeo": "150611",
+     "precision": "distrito",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -76.8196,
+     "lat": -11.40673,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ff788cbf0ffa",
+   "titulo": "La silla vacía y la banda municipal: así fue el homenaje a la alcaldesa de Sumbilca que falleció antes de asumir el cargo",
+   "resumen": "Entre aplausos y un minuto de silencio, pobladores y autoridades rindieron homenaje a Nancy Rojas durante la juramentación municipal, en un acto solemne que reunió a los vecinos para despedir a quien debía conducir el distrito durante los próximos cuatro años",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/02/la-silla-vacia-y-la-banda-municipal-asi-fue-el-homenaje-a-la-alcaldesa-de-sumbilca-que-fallecio-antes-de-asumir-el-cargo/",
+   "fecha": "2027-01-02T01:02:53Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sumbilca",
+     "ubigeo": "150611",
+     "precision": "distrito",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -76.8196,
+     "lat": -11.40673,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "d6347817d5f9",
+   "titulo": "San Martín: Reportan víctimas en naufragio de bote con 40 personas en río Huayabamba",
+   "resumen": "Un bote a motor que transportaba aproximadamente a 40 personas naufragó hoy en el río Huayabamba, distrito de Huicungo, provincia de Mariscal Cáceres de la Región San Martín, accidente que dejó un muerto en forma preliminar, según informó el Gobierno Regional de San Martín.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-san-martin-reportan-victimas-naufragio-bote-40-personas-rio-huayabamba-1105883.aspx",
+   "fecha": "2027-01-02T01:02:20Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huayabamba",
+     "ubigeo": "220601",
+     "ccpp": "2206010065",
+     "precision": "centro_poblado",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.73492,
+     "lat": -7.25679,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "San Martín",
+     "lon": -76.97427,
+     "lat": -6.03473,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Huicungo",
+     "ubigeo": "220603",
+     "precision": "distrito",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.77709,
+     "lat": -7.31703,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Mariscal Cáceres",
+     "ubigeo": "220600",
+     "precision": "provincia",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.724,
+     "lat": -7.17659,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b5c094cd5fb5",
+   "titulo": "Alcaldes y gobernadores inician sus funciones en medio de crisis por el FEN e inseguridad ciudadana",
+   "resumen": "En La Libertad, Mariños enfrenta un panorama complicado por la inseguridad ciudadana. La región norteña registra más de 240 homicidios en 2026. Piura, por su parte, se posiciona como el epicentro de la emergencia climática originada por el Fenómeno El Niño. Ambas regiones son de las más azotadas…",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2027/01/01/alcaldes-y-gobernadores-inician-sus-funciones-en-medio-de-crisis-por-el-fen-e-inseguridad-ciudadana-hnews-63559",
+   "fecha": "2027-01-02T00:57:12Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "bc115f87ac06",
+   "titulo": "Miguel Vilca asume la alcaldía de San Antón y presenta los ejes de su gestión",
+   "resumen": "El abogado Miguel Ángel Vilca Vilca juramentó este 1 de enero como alcalde de San Antón, provincia de Azángaro, para el periodo 2027-2030. En la ceremonia también asumieron funciones los cinco regidores del nuevo Concejo Municipal. Durante su primer discurso, Vilca señaló que su gestión se…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2027/01/01/miguel-vilca-asume-la-alcaldia-de-san-anton-y-presenta-los-ejes-de-su-gestion/",
+   "fecha": "2027-01-02T00:42:08Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Antón",
+     "ubigeo": "210211",
+     "precision": "distrito",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.31708,
+     "lat": -14.58391,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Vilca",
+     "ubigeo": "090116",
+     "precision": "distrito",
+     "provincia": "Huancavelica",
+     "departamento": "Huancavelica",
+     "lon": -75.18341,
+     "lat": -12.47712,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Azángaro",
+     "ubigeo": "210200",
+     "precision": "provincia",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.19543,
+     "lat": -14.90818,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "2e35d95cbd7f",
+   "titulo": "Willie Mejía juramentó como alcalde de San Juan de Miraflores para el periodo 2027-2030",
+   "resumen": "El nuevo burgomaestre asume funciones tras ser elegido en los comicios municipales del pasado octubre.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/willie-mejia-juramento-como-alcalde-de-san-juan-de-miraflores-para-el-periodo-2027-2030-noticia/",
+   "fecha": "2027-01-02T00:40:31Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Juan de Miraflores",
+     "ubigeo": "150133",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.96371,
+     "lat": -12.16349,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "304ab9b3729e",
+   "titulo": "Fallece alcaldesa electa a pocas horas de asumir el cargo: iba a dirigir el distrito de Sumbilca, en Huaral",
+   "resumen": "La exautoridad había ocupado la alcaldía en dos periodos anteriores y se preparaba para volver a conducir la municipalidad durante la gestión 2027-2030. Su fallecimiento se produjo luego de presentar complicaciones de salud el 31 de diciembre",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/01/fallece-alcaldesa-electa-a-pocas-horas-de-asumir-el-cargo-iba-a-dirigir-el-distrito-de-sumbilca-en-huaral/",
+   "fecha": "2027-01-02T00:26:07Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sumbilca",
+     "ubigeo": "150611",
+     "precision": "distrito",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -76.8196,
+     "lat": -11.40673,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huaral",
+     "ubigeo": "150600",
+     "precision": "provincia",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -77.20682,
+     "lat": -11.49537,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ],
+   "grupo": "50cbf998f8c3"
+  },
+  {
+   "id": "8ff2be5d2aa6",
+   "titulo": "Rafael López Aliaga jura como primer regidor de Lima tras quedar impedido de asumir la alcaldía: “Continuaré litigando ”",
+   "resumen": "Durante la ceremonia encabezada por Jeanette Alonzo, el exalcalde cuestionó la disposición del Jurado Nacional de Elecciones, al que calificó de “espurio”, y ratificó su oposición al impedimento electoral",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/02/rafael-lopez-aliaga-jura-como-primer-regidor-de-lima-tras-quedar-impedido-de-asumir-la-alcaldia-continuare-litigando/",
+   "fecha": "2027-01-02T00:19:03Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7c9b3b56bc96",
+   "titulo": "Alcaldes de Huánuco y Amarilis arrancan sus gestiones recogiendo la basura tras fiestas de Año Nuevo",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/alcaldes-de-huanuco-y-amarilis-arrancan-sus-gestiones-recogiendo-la-basura-tras-fiestas-de-ano-nuevo-noticia/",
+   "fecha": "2027-01-02T00:09:33Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Amarilis",
+     "ubigeo": "100102",
+     "precision": "distrito",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.2405,
+     "lat": -9.94006,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "cf12046df91b",
+   "titulo": "Rosalí Leandro juramenta como gobernador regional de Huánuco para el periodo 2027-2030",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/rosali-leandro-juramenta-como-gobernador-regional-de-huanuco-para-el-periodo-2027-2030-noticia/",
+   "fecha": "2027-01-02T00:05:58Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "0f4abd141946",
+   "titulo": "Municipalidad de Lima: Jeanette Alonzo jura como nueva alcaldesa metropolitana",
+   "resumen": "La representante de Renovación Popular juró ante Rafael López Aliaga y estará al frente de la Municipalidad Metropolitana junto con 38 regidores del Concejo Metropolitano.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/municipalidad-de-lima-jeanette-alonzo-jura-como-nueva-alcaldesa-metropolitana-noticia/",
+   "fecha": "2027-01-02T00:05:55Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "48fe03d72ad9",
+   "titulo": "Tragedia en San Martín: bote se hunde en río Huayabamba y deja 3 muertos, 15 heridos y más de 20 desaparecidos",
+   "resumen": "La embarcación sufrió el incidente cuando trasladaba pasajeros hacia Juanjuí, en el distrito de Huicungo. Por el momento, se confirmó el deceso de tres personas, aunque las labores de búsqueda y rescate continúan.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2027/01/01/tragedia-en-san-martin-bote-se-hunde-en-rio-huayabamba-y-deja-3-muertos-15-heridos-y-mas-de-20-desaparecidos-32608",
+   "fecha": "2027-01-02T00:04:57Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huayabamba",
+     "ubigeo": "220601",
+     "ccpp": "2206010065",
+     "precision": "centro_poblado",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.73492,
+     "lat": -7.25679,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "San Martín",
+     "lon": -76.97427,
+     "lat": -6.03473,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Juanjuí",
+     "ubigeo": "220601",
+     "precision": "distrito",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.724,
+     "lat": -7.17659,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Huicungo",
+     "ubigeo": "220603",
+     "precision": "distrito",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.77709,
+     "lat": -7.31703,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "c25beedb6e01",
+   "titulo": "Comando FEN: MTC traslada a 267 pasajeros en vuelos humanitarios entre Piura y Tumbes",
+   "resumen": "El Ministerio de Transportes y Comunicaciones (MTC), en coordinación con Latam Airlines, realizó este viernes dos vuelos humanitarios gratuitos en la ruta Piura-Tumbes-Piura, que permitieron movilizar a 267 pasajeros que necesitaban desplazarse entre ambas regiones debido a las emergencias…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-comando-fen-mtc-traslada-a-267-pasajeros-vuelos-humanitarios-entre-piura-y-tumbes-1105880.aspx",
+   "fecha": "2027-01-02T00:00:00Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.49,
+     "principal": true
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "177ebddee8de",
+   "titulo": "Arequipa: Comerciante acusa a policías de agredirlo y robarle dinero",
+   "resumen": "El comerciante Fredy L. M. (53), denunció haber sido agredido y despojado de mil 780 soles y su teléfono celular por efectivos policiales en el interior del puesto de auxilio rápido (PAR) de la plataforma comercial Andrés Avelino Cáceres.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-comerciante-acusa-a-policias-de-agredirlo-y-robarle-dinero-noticia/",
+   "fecha": "2027-01-01T23:59:21Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040101",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ac62064e40d0",
+   "titulo": "Fines de febrero e inicios de marzo traerán días más calurosos: Lima podría superar los 40 grados de sensación térmica",
+   "resumen": "La radiación ultravioleta alcanza niveles peligrosos incluso en días nublados, por lo que el organismo recomendó evitar la exposición solar entre las 10:00 y las 14:00 horas.",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/01/fines-de-febrero-e-inicios-de-marzo-traeran-dias-mas-calurosos-lima-podria-superar-los-40-grados-de-sensacion-termica/",
+   "fecha": "2027-01-01T23:57:47Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "31bc7dfb12e4",
+   "titulo": "Captan a una osa de anteojos junto a sus dos crías en las alturas de Huánuco",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/huanuco/captan-a-una-osa-de-anteojos-junto-a-sus-dos-crias-en-las-alturas-de-huanuco-noticia/",
+   "fecha": "2027-01-01T23:55:53Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100101",
+     "precision": "distrito",
+     "provincia": "Huánuco",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "df84621c6c49",
+   "titulo": "Senamhi emite alerta roja por lluvias extremas en 17 regiones, entre ellas Huánuco, el 2 y 3 de enero",
+   "resumen": "El Senamhi emitió la alerta roja N.° 549 por lluvias extremas en 17 regiones de la costa y sierra, incluida Huánuco, para el 2 y 3 de enero de 2027. Se prevén acumulados de hasta 160 mm/día en la costa norte, granizo sobre los 2.800 msnm y nevadas sobre los 3.800 msnm. Indeci advirtió sobre…",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/senamhi-alerta-roja-lluvias-extremas-17-regiones-huanuco",
+   "fecha": "2027-01-01T23:50:05Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huánuco",
+     "ubigeo": "100000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Huánuco",
+     "lon": -76.23985,
+     "lat": -9.93008,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8594e19a0ff4",
+   "titulo": "Miraflores: Muñoz inicia gestión con despliegue en seguridad y recuperación de vías",
+   "resumen": "El alcalde de Miraflores, Jorge Muñoz, anunció acciones inmediatas de seguridad ciudadana, así como un plan para intervenir las vías en muy mal estado y las obras inconclusas del distrito al empezar su gestión 2027-2030.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-miraflores-munoz-inicia-gestion-despliegue-seguridad-y-recuperacion-vias-1105881.aspx",
+   "fecha": "2027-01-01T23:45:34Z",
+   "temas": [
+    "infraestructura",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Miraflores",
+     "ubigeo": "150122",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02918,
+     "lat": -12.1218,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "4a54c05a1d0b",
+   "titulo": "La Libertad: Exarquero Miguel Pajares jura como alcalde de Casa Grande",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/exarquero-miguel-pajares-jura-como-alcalde-de-casa-grande-la-libertad-peru-noticia/",
+   "fecha": "2027-01-01T23:40:26Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Casa Grande",
+     "ubigeo": "130208",
+     "precision": "distrito",
+     "provincia": "Ascope",
+     "departamento": "La Libertad",
+     "lon": -79.18801,
+     "lat": -7.74522,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "5290a74498c8",
+   "titulo": "Jeanette Alonzo juró como alcaldesa de Lima para el periodo 2027-2030",
+   "resumen": "La autoridad juró en un evento realizado en el Teatro Municipal de Lima, en el cual también tomaron posesión del cargo los regidores, con Rafael López Aliaga a la cabeza.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/politica/actualidad/jeanette-alonzo-juro-como-alcaldesa-de-lima-para-el-periodo-2027-2030-noticia-1725333",
+   "fecha": "2027-01-01T23:38:13Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ],
+   "grupo": "d98c493d17a7"
+  },
+  {
+   "id": "a7d7aa816856",
+   "titulo": "Arequipa: Detienen a extranjero acusado de atacar con cuchillo a transeúntes en Majes",
+   "resumen": "Un ciudadano extranjero fue detenido por efectivos de la Policía, al ser acusado de presuntamente atacar con un arma blanca a dos transeúntes al ingreso del centro poblado Juan Velasco Alvarado, en el distrito de Majes, provincia de Caylloma, en Arequipa.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-detienen-a-extranjero-acusado-de-atacar-con-cuchillo-a-transeuntes-en-majes-noticia/",
+   "fecha": "2027-01-01T23:37:28Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juan Velasco Alvarado",
+     "ubigeo": "040520",
+     "ccpp": "0405200060",
+     "precision": "centro_poblado",
+     "provincia": "Caylloma",
+     "departamento": "Arequipa",
+     "lon": -72.23635,
+     "lat": -16.42252,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Majes",
+     "ubigeo": "040520",
+     "precision": "distrito",
+     "provincia": "Caylloma",
+     "departamento": "Arequipa",
+     "lon": -72.24712,
+     "lat": -16.35324,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Caylloma",
+     "ubigeo": "040500",
+     "precision": "provincia",
+     "provincia": "Caylloma",
+     "departamento": "Arequipa",
+     "lon": -71.60361,
+     "lat": -15.64024,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "f6974c691c17",
+   "titulo": "Explosivo sacude el centro de Trujillo: Atacan galería a dos cuadras de la Plaza de Armas",
+   "resumen": "La detonación ocurrió durante las primeras horas del 1 de enero del 2027 y dejó daños en el portón, la vereda y al menos cinco comercios cercanos. La PNP investiga a los responsables",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/01/explosivo-sacude-el-centro-de-trujillo-atacan-galeria-a-dos-cuadras-de-la-plaza-de-armas/",
+   "fecha": "2027-01-01T23:35:00Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130101",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "07f0d378961c",
+   "titulo": "Ica: nuevo gobernador advierte falta de pruebas y reactivos para detectar el dengue en hospitales",
+   "resumen": "Juan Mendoza anunció que priorizará el sector Salud durante los primeros meses de su administración, luego de identificar carencias de equipamiento, camas y personal médico en los establecimientos de la región.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/ica-nuevo-gobernador-advierte-falta-de-pruebas-y-reactivos-para-detectar-el-dengue-en-hospitales-noticia/",
+   "fecha": "2027-01-01T23:34:11Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "0bac5f40709c",
+   "titulo": "Naufragio de embarcación fluvial deja al menos tres fallecidos en San Martín",
+   "resumen": "Al menos tres personas perdieron la vida este viernes tras el naufragio de una embarcación fluvial que había partido de Juanjuí con destino a Dos de Mayo, en el distrito de Huicungo, provincia de Mariscal Cáceres, región San Martín. La información fue confirmada por Werlin Ríos, responsable de…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2027/01/01/naufragio-de-embarcacion-fluvial-deja-al-menos-tres-fallecidos-en-san-martin/",
+   "fecha": "2027-01-01T23:31:10Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Dos De Mayo",
+     "ubigeo": "220603",
+     "ccpp": "2206030002",
+     "precision": "centro_poblado",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -77.0612,
+     "lat": -7.18242,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "San Martín",
+     "lon": -76.97427,
+     "lat": -6.03473,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Juanjuí",
+     "ubigeo": "220601",
+     "precision": "distrito",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.724,
+     "lat": -7.17659,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Huicungo",
+     "ubigeo": "220603",
+     "precision": "distrito",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.77709,
+     "lat": -7.31703,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Mariscal Cáceres",
+     "ubigeo": "220600",
+     "precision": "provincia",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.724,
+     "lat": -7.17659,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ],
+   "grupo": "a8551791d61b"
+  },
+  {
+   "id": "94d8aa4ef766",
+   "titulo": "Jeanette Alonzo Contreras juró como nueva alcaldesa de Lima Metropolitana",
+   "resumen": "Jeanette Evangelina Alonzo Contreras (de 52 años), representante de Renovación Popular, juró esta tarde al cargo de alcaldesa de la Municipalidad Metropolitana de Lima para el periodo 2027-2030.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-jeanette-alonzo-contreras-juro-como-nueva-alcaldesa-lima-metropolitana-1105879.aspx",
+   "fecha": "2027-01-01T23:26:07Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ],
+   "grupo": "0f4abd141946"
+  },
+  {
+   "id": "f1440706989f",
+   "titulo": "Familias pasearon el primer día del 2027 en el Cercado de Lima (GALERÍA)",
+   "resumen": "Numerosas familias aprovecharon el primer día del 2027 para salir y compartir momentos de recreación en el Cercado de Lima. Niños y adultos recorrieron distintos espacios del centro de la capital, disfrutaron del feriado por Año Nuevo.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/familias-pasan-el-primer-dia-del-ano-nuevo-2027-en-cercado-de-lima-fotos-noticia/",
+   "fecha": "2027-01-01T23:21:39Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "19ca2872cea0",
+   "titulo": "Jeanette Alonzo juró este viernes como nueva alcaldesa de Lima",
+   "resumen": "Jeanette Alonzo juró como alcaldesa metropolitana de Lima para el periodo 2027-2030, sucediendo a Renzo Reggiardo",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/jeanette-alonzo-juro-este-viernes-como-nueva-alcaldesa-lima-n497188",
+   "fecha": "2027-01-01T23:18:47Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ],
+   "grupo": "0f4abd141946"
+  },
+  {
+   "id": "bdd27bc8d29c",
+   "titulo": "Corte de luz del lunes 4 al martes 5 de enero: Estos distritos estarán hasta 9 horas sin electricidad",
+   "resumen": "Pluz Energía prevé interrupciones del servicio en Lima y Callao los días 4 y 5 de enero de 2027 por trabajos de mantenimiento. Estos son los distritos y horarios anunciados.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2027/01/01/cortes-de-luz-en-lima-y-callao-el-4-y-5-de-enero-zonas-y-horarios-programados-25957",
+   "fecha": "2027-01-01T23:18:31Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "b3e243b4af4e",
+   "titulo": "Áncash: 66 familias reciben el Año Nuevo entre lodo y escombros tras huaico por intensas lluvias",
+   "resumen": "La activación de una quebrada arrastró piedras, ramas y barro hacia viviendas, cultivos y vías de Pariacoto. Los vecinos pasaron las celebraciones limpiando sus casas y recuperando sus pertenencias.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2027/01/01/ancash-66-familias-reciben-el-ano-nuevo-entre-lodo-y-escombros-tras-huaico-por-intensas-lluvias-66976",
+   "fecha": "2027-01-01T23:05:24Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pariacoto",
+     "ubigeo": "020110",
+     "precision": "distrito",
+     "provincia": "Huaraz",
+     "departamento": "Áncash",
+     "lon": -77.8905,
+     "lat": -9.55947,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Áncash",
+     "ubigeo": "020000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Áncash",
+     "lon": -77.52929,
+     "lat": -9.52968,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "446bd7504ff2",
+   "titulo": "Piura: vecinos piden ayuda para drenar el agua tras el incremento de la inundación en la urbanización Santa Rosa",
+   "resumen": "Rotafono de RPP | Los vecinos hicieron un llamado a las autoridades del Gobierno Regional de Piura y a la Municipalidad de Castilla para que acudan a la zona y lleven motobombas y equipos especializados que permitan drenar el agua acumulada.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/rotafono/eventos-naturales/piura-vecinos-piden-ayuda-para-drenar-el-agua-tras-el-incremento-de-la-inundacion-en-la-urbanizacion-santa-rosa-noticia-1725322",
+   "fecha": "2027-01-01T23:01:49Z",
+   "temas": [
+    "agua",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Castilla",
+     "ubigeo": "200104",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.62279,
+     "lat": -5.20147,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "bf55e3352571",
+   "titulo": "Piura: Marina evacuó a 78 personas que quedaron varadas tras caída del puente Pariñas",
+   "resumen": "La operación se realizó mediante un puente marítimo entre Lobitos y Talara. La Fuerza Aérea también participa en el traslado de pasajeros hacia Tumbes.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/piura/piura-marina-evacua-a-78-personas-que-quedaron-varadas-tras-caida-del-puente-parinas-noticia/",
+   "fecha": "2027-01-01T23:01:24Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Talara",
+     "ubigeo": "200701",
+     "ccpp": "2007010001",
+     "precision": "centro_poblado",
+     "provincia": "Talara",
+     "departamento": "Piura",
+     "lon": -81.26936,
+     "lat": -4.5795,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Pariñas",
+     "ubigeo": "200701",
+     "precision": "distrito",
+     "provincia": "Talara",
+     "departamento": "Piura",
+     "lon": -81.26936,
+     "lat": -4.5795,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Lobitos",
+     "ubigeo": "200704",
+     "precision": "distrito",
+     "provincia": "Talara",
+     "departamento": "Piura",
+     "lon": -81.28513,
+     "lat": -4.45699,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Tumbes",
+     "ubigeo": "240101",
+     "precision": "distrito",
+     "provincia": "Tumbes",
+     "departamento": "Tumbes",
+     "lon": -80.45913,
+     "lat": -3.571,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "4cd176890ab5",
+   "titulo": "Nuevo gobernador regional de Ica: \"No tenemos pruebas rápidas para el dengue, no hay reactivos en los hospitales\"",
+   "resumen": "Juan Mendoza señaló que priorizará el sector salud, durante sus primeros meses de gestión, con el objetivo de combatir el dengue.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/nuevo-gobernador-regional-de-ica-no-tenemos-pruebas-rapidas-para-el-dengue-no-hay-reactivos-en-los-hospitales-noticia-1725325",
+   "fecha": "2027-01-01T23:00:50Z",
+   "temas": [
+    "salud",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "b93f852e2fea",
+   "titulo": "Padre halla sin vida a su hija de 4 años tras ser arrastrada una mototaxi por una corriente en Motupe",
+   "resumen": "La menor viajaba con sus familiares cuando la mototaxi fue arrastrada por una fuerte corriente de agua en el badén Primera Loma, en medio de las intensas lluvias en Lambayeque",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/01/padre-halla-sin-vida-a-su-hija-de-4-anos-tras-ser-arrastrada-una-mototaxi-por-una-corriente-en-motupe/",
+   "fecha": "2027-01-01T22:58:39Z",
+   "temas": [
+    "transporte",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Motupe",
+     "ubigeo": "140307",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.7143,
+     "lat": -6.1509,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "9b0f0e1c0598",
+   "titulo": "Nuevo gobernador de Lambayeque juró en silla de ruedas y con oxígeno tras ser hospitalizado por dengue",
+   "resumen": "El flamante mandatario regional había sido hospitalizado la noche del 29 de diciembre tras contraer neumonía, además del dengue que complicó su estado de salud",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/01/nuevo-gobernador-de-lambayeque-juro-en-silla-de-ruedas-y-con-oxigeno-tras-ser-hospitalizado-por-dengue/",
+   "fecha": "2027-01-01T22:54:23Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a184840b0748",
+   "titulo": "Huaral: alcaldesa electa de Sumbilca muere horas antes de asumir el cargo",
+   "resumen": "La alcaldesa electa del municipio peruano de Sumbilca falleció horas antes de asumir este viernes el cargo para el período 2027-2030, por una aparente descompensación y complicaciones posteriores en su salud, según reportaron medios locales.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-huaral-alcaldesa-electa-sumbilca-muere-horas-antes-asumir-cargo-1105878.aspx",
+   "fecha": "2027-01-01T22:52:19Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sumbilca",
+     "ubigeo": "150611",
+     "precision": "distrito",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -76.8196,
+     "lat": -11.40673,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huaral",
+     "ubigeo": "150600",
+     "precision": "provincia",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -77.20682,
+     "lat": -11.49537,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "04ba1ed152d6",
+   "titulo": "Verónika Mendoza juró como gobernadora regional del Cusco",
+   "resumen": "La gobernadora Verónika Mendoza señaló que el inicio de su gestión estará enfocado en trabajar frente a los efectos del fenómeno de El Niño.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/actualidad/veronika-mendoza-juro-como-gobernadora-regional-del-cusco-noticia-1725320",
+   "fecha": "2027-01-01T22:51:49Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "d770bcc74b78",
+   "titulo": "San Martín vs. Atenea EN VIVO: ¿a qué hora juegan y dónde ver la fecha 1 de la fase 2 de la Liga Peruana de Vóley?",
+   "resumen": "Las ‘santas’ debutan en la segunda fase del campeonato peruano frente a Atlético Atenea. Conoce todos los detalles del partido, que se disputará en Villa El Salvador.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/voley/mas-voley/san-martin-vs-atenea-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-1-fase-2-de-la-liga-peruana-de-voley-2027-via-latina-partidos-de-hoy-noticia-1725317",
+   "fecha": "2027-01-01T22:48:46Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220303",
+     "precision": "distrito",
+     "provincia": "El Dorado",
+     "departamento": "San Martín",
+     "lon": -76.7405,
+     "lat": -6.51441,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Villa",
+     "ubigeo": "210105",
+     "ccpp": "2101050061",
+     "precision": "centro_poblado",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -69.8168,
+     "lat": -15.70619,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "8afda6ba78f6",
+   "titulo": "Martín Perales asumió como gobernador regional de Lambayeque",
+   "resumen": "El gobernador regional acudió a la ceremonia en silla de ruedas y con apoyo de oxígeno. Tras juramentar a los consejeros y firmar documentos, regresó al Hospital Regional para continuar su recuperación.",
+   "medio": "Canal N",
+   "medio_id": "canaln",
+   "url": "https://canaln.pe/actualidad/martin-perales-asumio-como-gobernador-regional-lambayeque-n497186",
+   "fecha": "2027-01-01T22:46:06Z",
+   "temas": [
+    "politica_local",
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "20372cedbb0f",
+   "titulo": "Arequipa: Buscan a conductor que atropelló a vigía de tránsito en Patahuasi (VIDEO)",
+   "resumen": "Un conductor es buscado por presuntamente atropellar a una vigía de tránsito que participaría en las labores de mantenimiento vial en el sector de Patahuasi, en la carretera Arequipa-Puno.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-buscan-a-conductor-que-atropello-a-vigia-de-transito-en-patahuasi-video-noticia/",
+   "fecha": "2027-01-01T22:41:25Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Patahuasi",
+     "ubigeo": "040128",
+     "ccpp": "0401280014",
+     "precision": "centro_poblado",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -71.40474,
+     "lat": -16.04726,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a8551791d61b",
+   "titulo": "San Martín: al menos tres fallecidos tras naufragio de embarcación en el río Huayabamba",
+   "resumen": "Entre las víctimas mortales está la obstetra serumista Daniela Roda Ceccarelli y dos menores aún en proceso de identificación. El accidente habría ocurrido por exceso de peso en la nave.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/san-martin/san-martin-al-menos-tres-fallecidos-tras-naufragio-de-embarcacion-en-el-rio-huayabamba-noticia-1725323",
+   "fecha": "2027-01-01T22:39:51Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huayabamba",
+     "ubigeo": "220601",
+     "ccpp": "2206010065",
+     "precision": "centro_poblado",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.73492,
+     "lat": -7.25679,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "San Martín",
+     "lon": -76.97427,
+     "lat": -6.03473,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "0fe5821cd51e",
+   "titulo": "Huaico deja incomunicada a población de Cahua y gobernador de Lima gestiona puente aéreo",
+   "resumen": "Andrés Tello dispuso el envío de ayuda humanitaria y equipos especializados para atender a las familias afectadas en el distrito de Manás, provincia de Cajatambo.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/huaico-deja-incomunicada-a-poblacion-de-cahua-y-gobernador-de-lima-gestiona-puente-aereo-noticia/",
+   "fecha": "2027-01-01T22:30:58Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cahua",
+     "ubigeo": "150305",
+     "ccpp": "1503050005",
+     "precision": "centro_poblado",
+     "provincia": "Cajatambo",
+     "departamento": "Lima",
+     "lon": -77.3363,
+     "lat": -10.59763,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Manás",
+     "ubigeo": "150305",
+     "precision": "distrito",
+     "provincia": "Cajatambo",
+     "departamento": "Lima",
+     "lon": -77.16733,
+     "lat": -10.59546,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Cajatambo",
+     "ubigeo": "150300",
+     "precision": "provincia",
+     "provincia": "Cajatambo",
+     "departamento": "Lima",
+     "lon": -76.99299,
+     "lat": -10.47309,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "7a4b0fbb97f2",
+   "titulo": "Takanakuy en Cusco: Despedir el año a golpes para que el próximo sea mejor",
+   "resumen": "Combate ritual reúne a peleadores amateur, quienes se enfrentan a los puños a fin de limar asperezas que tuvieron durante el año, y así comenzar uno nuevo sin rencillas",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/cusco/takanakuy-en-cusco-despedir-el-ano-a-golpes-para-que-el-proximo-sea-mejor-noticia/",
+   "fecha": "2027-01-01T22:29:18Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080101",
+     "precision": "distrito",
+     "provincia": "Cusco",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "baf6f123ec6d",
+   "titulo": "Ministro Arnillas coordina con nuevos alcaldes de Atico y Caravelí la atención por huaicos",
+   "resumen": "El ministro de Vivienda, Mauricio Arnillas, coordinó con los nuevos alcaldes de Atico y Caravelí la respuesta a los daños por lluvias y huaicos en Arequipa, y anunció el envío de un hidrojet de Sedapar a Atico.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/politica/arnillas-coordina-alcaldes-atico-caraveli-huaicos",
+   "fecha": "2027-01-01T22:20:09Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Caravelí",
+     "ubigeo": "040300",
+     "precision": "provincia",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.36575,
+     "lat": -15.77255,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a775bb25f1b1",
+   "titulo": "El pronóstico del clima para mañana en Trujillo",
+   "resumen": "Al estar cerca de la costa del pacífico, algunos fenómenos meteorológicos y atmosféricos pueden llegar a influir en su clima",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/01/el-pronostico-del-clima-para-manana-en-trujillo/",
+   "fecha": "2027-01-01T22:16:01Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Trujillo",
+     "ubigeo": "130101",
+     "precision": "distrito",
+     "provincia": "Trujillo",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7d7c23e44dee",
+   "titulo": "Comando FEN: Marina trasladó a 78 personas varadas por caída del puente Pariñas en Piura",
+   "resumen": "Un total de 78 personas que quedaron varadas por la caída de un tramo del puente Pariñas, en Talara, Piura, fueron evacuadas por la Marina de Guerra del Perú mediante un puente marítimo, lo que les permitió continuar su recorrido por vía terrestre, informó el Ministerio de Defensa.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-comando-fen-marina-traslado-a-78-personas-varadas-caida-del-puente-parinas-piura-1105875.aspx",
+   "fecha": "2027-01-01T22:13:33Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Talara",
+     "ubigeo": "200701",
+     "ccpp": "2007010001",
+     "precision": "centro_poblado",
+     "provincia": "Talara",
+     "departamento": "Piura",
+     "lon": -81.26936,
+     "lat": -4.5795,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Pariñas",
+     "ubigeo": "200701",
+     "precision": "distrito",
+     "provincia": "Talara",
+     "departamento": "Piura",
+     "lon": -81.26936,
+     "lat": -4.5795,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "1c7c94003846",
+   "titulo": "Colapso en hospitales de Lambayeque y posible circulación de nueva variante de COVID",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/colapso-en-hospitales-de-lambayeque-y-posible-circulacion-de-nueva-variante-de-covid-noticia/",
+   "fecha": "2027-01-01T22:11:05Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140301",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.89526,
+     "lat": -6.70698,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "814cab5f577f",
+   "titulo": "Verónika Mendoza asume el Gobierno Regional del Cusco y promete recuperar la confianza ciudadana",
+   "resumen": "Verónika Mendoza asumió este viernes 1 de enero el cargo de gobernadora regional del Cusco, tras ganar las elecciones regionales de 2026 en primera vuelta con el 33,269 % de los votos válidos, según el cómputo oficial de la ONPE. Durante su discurso de juramentación, Mendoza puso énfasis en la…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2027/01/01/veronika-mendoza-asume-el-gobierno-regional-del-cusco-y-promete-recuperar-la-confianza-ciudadana/",
+   "fecha": "2027-01-01T22:07:33Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Mendoza",
+     "ubigeo": "010601",
+     "ccpp": "0106010001",
+     "precision": "centro_poblado",
+     "provincia": "Rodríguez de Mendoza",
+     "departamento": "Amazonas",
+     "lon": -77.48221,
+     "lat": -6.39541,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "97c3db6e32c2",
+   "titulo": "Villa María del Triunfo: vecinos reportan acumulación de basura desde hace dos días en el jirón Unión",
+   "resumen": "Rotafono de RPP | Los vecinos pidieron al nuevo alcalde del distrito, Joel Ludeña, iniciar un plan de limpieza. Entre otras zonas afectadas, mencionó la calle Atalaya y la avenida Ramón Castilla, donde también se registra acumulación de basura.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/rotafono/municipal-y-regional/villa-maria-del-triunfo-vecinos-reportan-cumulos-de-basura-desde-hace-dos-dias-en-el-jiron-union-noticia-1725314",
+   "fecha": "2027-01-01T22:02:09Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Villa María del Triunfo",
+     "ubigeo": "150143",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -76.94361,
+     "lat": -12.16248,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "d542d3bc58db",
+   "titulo": "Gobernador regional Andrés Tello gestiona puente aéreo para damnificados por huaico",
+   "resumen": "El gobernador regional de Lima, Andrés Tello Velazco, informó hoy que está gestionando el establecimiento de un puente aéreo para el sector Cahua, que permita el auxilio oportuno a los damnificados por el impacto de un huaico en ese poblado del distrito de Manás, provincia de Cajatambo.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-gobernador-regional-andres-tello-gestiona-puente-aereo-para-damnificados-huaico-1105870.aspx",
+   "fecha": "2027-01-01T22:00:01Z",
+   "temas": [
+    "desastres",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cahua",
+     "ubigeo": "150305",
+     "ccpp": "1503050005",
+     "precision": "centro_poblado",
+     "provincia": "Cajatambo",
+     "departamento": "Lima",
+     "lon": -77.3363,
+     "lat": -10.59763,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Manás",
+     "ubigeo": "150305",
+     "precision": "distrito",
+     "provincia": "Cajatambo",
+     "departamento": "Lima",
+     "lon": -77.16733,
+     "lat": -10.59546,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Cajatambo",
+     "ubigeo": "150300",
+     "precision": "provincia",
+     "provincia": "Cajatambo",
+     "departamento": "Lima",
+     "lon": -76.99299,
+     "lat": -10.47309,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a91ac866908c",
+   "titulo": "Huaral: muere Nancy Rojas, alcaldesa electa de Sumbilca, cuando era trasladada a hospital de Puente Piedra",
+   "resumen": "La autoridad debía jurar en el cargo este viernes 1 de enero; sin embargo, desde la noche de ayer presentó complicaciones de salud. Hoy se realizó la ceremonia de juramentación y se le rindieron honores.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/actualidad/huaral-muere-nancy-rojas-alcaldesa-electa-de-sumbilca-cuando-era-trasladada-a-hospital-de-puente-piedra-noticia-1725319",
+   "fecha": "2027-01-01T21:52:23Z",
+   "temas": [
+    "salud",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sumbilca",
+     "ubigeo": "150611",
+     "precision": "distrito",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -76.8196,
+     "lat": -11.40673,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huaral",
+     "ubigeo": "150600",
+     "precision": "provincia",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -77.20682,
+     "lat": -11.49537,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Puente Piedra",
+     "ubigeo": "150125",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.07702,
+     "lat": -11.86669,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "82f5d08be951",
+   "titulo": "Ministro Arnillas coordina con nuevos alcaldes apoyo a afectados por huaicos en Arequipa",
+   "resumen": "En el primer día del año, el ministro de Vivienda, Construcción y Saneamiento, Mauricio Arnillas, continúa en la región Arequipa, donde participó en la juramentación de los nuevos alcaldes del distrito de Atico y de la provincia de Caravelí, y se reunió con ellos para coordinar la atención de la…",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-ministro-arnillas-coordina-nuevos-alcaldes-apoyo-a-afectados-huaicos-arequipa-1105873.aspx",
+   "fecha": "2027-01-01T21:50:32Z",
+   "temas": [
+    "desastres",
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Atico",
+     "ubigeo": "040303",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.62349,
+     "lat": -16.20841,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Caravelí",
+     "ubigeo": "040300",
+     "precision": "provincia",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.36575,
+     "lat": -15.77255,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "89c57835aba1",
+   "titulo": "Huaico en Marankiari bloquea la Carretera Central y deja varados a camiones y vehículos en Chanchamayo",
+   "resumen": "Un huaico bloqueó la Carretera Central a la altura del sector Marankiari, en Chanchamayo, Junín, dejando varados a camiones y vehículos particulares. Sutran clasificó la zona como tránsito restringido en ambos sentidos y la PNP pidió a Provías Nacional limpiar la vía.",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/policiales/huaico-bloquea-carretera-central-marankiari-chanchamayo",
+   "fecha": "2027-01-01T21:50:05Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chanchamayo",
+     "ubigeo": "120300",
+     "precision": "provincia",
+     "provincia": "Chanchamayo",
+     "departamento": "Junín",
+     "lon": -75.32752,
+     "lat": -11.05667,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Marankiari",
+     "ubigeo": "120606",
+     "ccpp": "1206060229",
+     "precision": "centro_poblado",
+     "provincia": "Satipo",
+     "departamento": "Junín",
+     "lon": -74.0314,
+     "lat": -11.8996,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Junín",
+     "ubigeo": "120000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "f1a85268a59f",
+   "titulo": "Callao: Asesinan a balazos a joven dentro de una barbería en Carmen de la Legua",
+   "resumen": "Dos sujetos ingresaron al establecimiento y dispararon contra la víctima, antes de huir en una motocicleta",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/callao-asesinan-a-balazos-a-joven-dentro-de-una-barberia-en-carmen-de-la-legua-noticia/",
+   "fecha": "2027-01-01T21:49:15Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.49,
+     "principal": true
+    },
+    {
+     "nombre": "Carmen",
+     "ubigeo": "150705",
+     "ccpp": "1507050005",
+     "precision": "centro_poblado",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.22388,
+     "lat": -11.66759,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "c3aaad6bae14",
+   "titulo": "La Perla: nueva gestión inicia con operativo de limpieza y anuncia refuerzo del serenazgo",
+   "resumen": "La alcaldesa Yuly Romero supervisó el retiro de cerca de 110 toneladas de residuos durante la madrugada del 1 de enero y adelantó que aumentarán los patrullajes integrados con la Policía.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/la-perla-nueva-gestion-inicia-con-operativo-de-limpieza-y-anuncia-refuerzo-del-serenazgo-noticia/",
+   "fecha": "2027-01-01T21:45:19Z",
+   "temas": [
+    "medio_ambiente",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Perla",
+     "ubigeo": "070104",
+     "precision": "distrito",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.108,
+     "lat": -12.06576,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "50cbf998f8c3",
+   "titulo": "Fallece alcaldesa electa del distrito de Sumbilca, en Huaral, a pocas horas de asumir el cargo",
+   "resumen": "Según reportes locales, Nancy Rojas de la Cruz presentó complicaciones de salud el 31 de diciembre, fue trasladada a Huaral y luego derivada a Lima, donde falleció. La ceremonia de inicio de gestión estaba prevista para este 1 de enero.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2027/01/01/fallece-alcaldesa-electa-del-distrito-de-sumbilca-en-huaral-a-pocas-horas-de-asumir-el-cargo-99875",
+   "fecha": "2027-01-01T21:40:16Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sumbilca",
+     "ubigeo": "150611",
+     "precision": "distrito",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -76.8196,
+     "lat": -11.40673,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huaral",
+     "ubigeo": "150600",
+     "precision": "provincia",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -77.20682,
+     "lat": -11.49537,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "61328e8ada1b",
+   "titulo": "Nuevo Consejo Regional de Lambayeque jura para el periodo 2027-2030",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/nuevo-consejo-regional-de-lambayeque-jura-para-el-periodo-2027-2030-noticia/",
+   "fecha": "2027-01-01T21:36:13Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "518e54fb02d5",
+   "titulo": "La Libertad: Policía incauta cerca de 75 kilos de marihuana camuflados en un automóvil",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/la-libertad/policia-incauta-cerca-de-75-kilos-de-marihuana-camuflados-en-un-automovil-la-libertad-peru-noticia/",
+   "fecha": "2027-01-01T21:36:02Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Libertad",
+     "ubigeo": "130000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "La Libertad",
+     "lon": -79.03054,
+     "lat": -8.10012,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "d768c9b23701",
+   "titulo": "Alcalde de San Juan de Siguas fue detenido por presuntamente conducir ebrio horas antes de juramentar",
+   "resumen": "Elard Valencia Obando, alcalde de San Juan de Siguas, fue intervenido durante la madrugada del 1 de enero por efectivos de la comisaría de El Pedregal, por presuntamente conducir un vehículo bajo los efectos del alcohol, pocas horas antes de asumir oficialmente el cargo. Según la información…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2027/01/01/alcalde-de-san-juan-de-siguas-fue-detenido-por-presuntamente-conducir-ebrio-horas-antes-de-juramentar/",
+   "fecha": "2027-01-01T21:34:29Z",
+   "temas": [
+    "politica_local",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Juan de Siguas",
+     "ubigeo": "040118",
+     "precision": "distrito",
+     "provincia": "Arequipa",
+     "departamento": "Arequipa",
+     "lon": -72.12723,
+     "lat": -16.34889,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "El Pedregal",
+     "ubigeo": "040520",
+     "ccpp": "0405200001",
+     "precision": "centro_poblado",
+     "provincia": "Caylloma",
+     "departamento": "Arequipa",
+     "lon": -72.24712,
+     "lat": -16.35324,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "8b32480e4a7b",
+   "titulo": "Fenómeno El Niño: Gobierno declara emergencia en más de 1.200 distritos por el riesgo de lluvias",
+   "resumen": "El decreto tendrá vigencia por 60 días e involucra a 22 departamentos y al Callao, donde se deberán ejecutar medidas de prevención, respuesta y rehabilitación",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/01/fenomeno-el-nino-gobierno-declara-emergencia-en-mas-de-1200-distritos-por-el-riesgo-de-lluvias/",
+   "fecha": "2027-01-01T21:28:11Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "389a1605ee0c",
+   "titulo": "Arequipa: Julio Montoya, reaparece en silla de ruedas y juramenta como alcalde de José María Químper (VIDEO)",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-julio-montoya-reaparece-en-silla-de-ruedas-y-juramenta-como-alcalde-de-jose-maria-quimper-video-noticia/",
+   "fecha": "2027-01-01T21:18:37Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "José María Quimper",
+     "ubigeo": "040202",
+     "precision": "distrito",
+     "provincia": "Camaná",
+     "departamento": "Arequipa",
+     "lon": -72.7271,
+     "lat": -16.60207,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "c9bd218e4a70",
+   "titulo": "Chiclayo: pronóstico del clima y las temperaturas del 1 de enero",
+   "resumen": "La ciudad experimenta un clima desértico con escasas precipitaciones, aunque la cercanía al mar le da cierta humedad",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/01/chiclayo-pronostico-del-clima-y-las-temperaturas-del-1-de-enero/",
+   "fecha": "2027-01-01T21:16:25Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1fc3c6561ac4",
+   "titulo": "San Martín: naufraga bote con pasajeros en el río Huayabamba y buscan a desaparecidos",
+   "resumen": "Un bote deslizador naufragó este lunes, 1 de enero, en el río Huayabamba, en el distrito de Huicungo, provincia de Mariscal Cáceres, región San Martín, lo que motivó un despliegue de búsqueda y auxilio en la zona. Según el reporte difundido desde el lugar, la embarcación realizaba labores de…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/san-martin-naufraga-bote-con-pasajeros-en-el-rio-huayabamba-y-buscan-a-desaparecidos/",
+   "fecha": "2027-01-01T21:10:47Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huayabamba",
+     "ubigeo": "220601",
+     "ccpp": "2206010065",
+     "precision": "centro_poblado",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.73492,
+     "lat": -7.25679,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "San Martín",
+     "lon": -76.97427,
+     "lat": -6.03473,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Huicungo",
+     "ubigeo": "220603",
+     "precision": "distrito",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.77709,
+     "lat": -7.31703,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Mariscal Cáceres",
+     "ubigeo": "220600",
+     "precision": "provincia",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.724,
+     "lat": -7.17659,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "9b0b70f885ee",
+   "titulo": "Gobernador de Moquegua exige a grandes mineras responsabilidad social y operaciones sin contaminación",
+   "resumen": "Un llamado directo a las grandes empresas mineras para que asuman un compromiso real con el desarrollo regional y la protección del medio ambiente formuló el nuevo gobernador de Moquegua, Juan Luis Herrera Chejo, durante su discurso de asunción al cargo. En su intervención, la autoridad recordó…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/291949/gobernador-de-moquegua-exige-a-grandes-mineras-responsabilidad-social-y-operaciones-sin-contaminacion/",
+   "fecha": "2027-01-01T21:08:08Z",
+   "temas": [
+    "mineria",
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8d9a4fa851d7",
+   "titulo": "Hospital San Martín de Porres de Macusani mantiene categoría II-2 tras evaluación de la Dirección Regional de Salud",
+   "resumen": "Hospital de Macusani renueva su categoría II-2 mediante resolución de la Diresa Puno y mantiene su nivel de atención para pacientes de Carabaya",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/hospital-san-martin-de-porres-de-macusani-mantiene-categoria-ii-2-tras-evaluacion-de-la-direccion-regional-de-salud/",
+   "fecha": "2027-01-01T21:07:35Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Macusani",
+     "ubigeo": "210301",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Carabaya",
+     "ubigeo": "210300",
+     "precision": "provincia",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "1d1884a1b45d",
+   "titulo": "Puno: Eduardo Quispe juró como Gobernador Regional de Puno para el periodo 2027-2030",
+   "resumen": "La nueva autoridad regional anunció que priorizará una gestión transparente y responsable, pese a las limitaciones presupuestales, y prometió impulsar el desarrollo del departamento.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/puno/puno-eduardo-quispe-juro-como-gobernador-regional-de-puno-para-el-periodo-2027-2030-noticia/",
+   "fecha": "2027-01-01T21:06:13Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "a19e5e11270c",
+   "titulo": "Carretera Central afectada por huaico en Chanchamayo: camiones y vehículos quedaron varados tras intensas lluvias en Junín",
+   "resumen": "Las precipitaciones provocaron la erosión de partes de la plataforma vial y dejaron a camiones de carga pesada y vehículos particulares imposibilitados de continuar su recorrido",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/01/carretera-central-afectada-por-huaico-en-chanchamayo-camiones-y-vehiculos-quedaron-varados-tras-intensas-lluvias-en-junin/",
+   "fecha": "2027-01-01T21:04:26Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chanchamayo",
+     "ubigeo": "120300",
+     "precision": "provincia",
+     "provincia": "Chanchamayo",
+     "departamento": "Junín",
+     "lon": -75.32752,
+     "lat": -11.05667,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Junín",
+     "ubigeo": "120000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Junín",
+     "lon": -75.20877,
+     "lat": -12.07088,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "224d193bd203",
+   "titulo": "Lluvias fuertes amenazan con inundaciones en San Román, Azángaro y Melgar durante los primeros días de enero",
+   "resumen": "Lluvias en Puno previstas para el 1 y 2 de enero podrían causar inundaciones en San Román, Azángaro y Melgar, advierte Senamhi",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/lluvias-fuertes-amenazan-con-inundaciones-en-san-roman-azangaro-y-melgar-durante-los-primeros-dias-de-enero/",
+   "fecha": "2027-01-01T21:03:41Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Román",
+     "ubigeo": "211100",
+     "precision": "provincia",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Azángaro",
+     "ubigeo": "210200",
+     "precision": "provincia",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.19543,
+     "lat": -14.90818,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Melgar",
+     "ubigeo": "210800",
+     "precision": "provincia",
+     "provincia": "Melgar",
+     "departamento": "Puno",
+     "lon": -70.58953,
+     "lat": -14.8817,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "61cef92e1cd1",
+   "titulo": "Puno: Pobladores de Coata sospechan de presunta complicidad policial tras asalto armado y anuncian medidas contra la delincuencia",
+   "resumen": "Asalto en Coata a trabajadores de Caja Los Andes habría dejado un robo de hasta S/100 mil y genera reclamos por la demora policial",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/puno-pobladores-de-coata-sospechan-de-presunta-complicidad-policial-tras-asalto-armado-y-anuncian-medidas-contra-la-delincuencia/",
+   "fecha": "2027-01-01T21:01:32Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Coata",
+     "ubigeo": "210107",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -69.95049,
+     "lat": -15.57131,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Caja",
+     "ubigeo": "090204",
+     "precision": "distrito",
+     "provincia": "Acobamba",
+     "departamento": "Huancavelica",
+     "lon": -74.46576,
+     "lat": -12.91735,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "c4255998b0b8",
+   "titulo": "Diputado César Tito anuncia que impulsará la interpelación al ministro de Transportes por tragedia en San Gabán",
+   "resumen": "Huaico en San Gabán motiva al diputado César Tito Rojas a impulsar la interpelación al ministro por la respuesta estatal y la prevención vial",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/diputado-cesar-tito-anuncia-que-impulsara-la-interpelacion-al-ministro-de-transportes-por-tragedia-en-san-gaban/",
+   "fecha": "2027-01-01T20:59:01Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "f4411c1e5f97",
+   "titulo": "Desde la UGEL San Román aclara que cuotas de APAFA no condicionan matrícula escolar 2027",
+   "resumen": "Matrícula escolar en Juliaca no exige pagos de APAFA para ratificar estudiantes, aclara UGEL San Román ante padres de familia",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/desde-la-ugel-san-roman-aclara-que-cuotas-de-apafa-no-condicionan-matricula-escolar-2027/",
+   "fecha": "2027-01-01T20:56:31Z",
+   "temas": [
+    "educacion"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "San Román",
+     "ubigeo": "211100",
+     "precision": "provincia",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "8e49becd5d40",
+   "titulo": "Gobernador electo de Lambayeque jura al cargo en silla de ruedas y con asistencia de oxígeno tras ser afectado por dengue",
+   "resumen": "César Martín Perales Saavedra juró como gobernador regional de Lambayeque para el periodo 2027-2030. Asistió a la ceremonia en silla de ruedas y con oxígeno, tras ser hospitalizado por dengue y neumonía.",
+   "medio": "La República",
+   "medio_id": "larepublica-sociedad",
+   "url": "https://larepublica.pe/sociedad/2027/01/01/gobernador-electo-de-lambayeque-jura-al-cargo-en-silla-de-ruedas-y-con-asistencia-de-oxigeno-tras-ser-afectado-por-dengue-60280",
+   "fecha": "2027-01-01T20:55:24Z",
+   "temas": [
+    "salud",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1edb075cf600",
+   "titulo": "Chincha: facinerosos armados toman por asalto local comercial de Pueblo Nuevo",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/chincha-facinerosos-armados-toman-por-asalto-local-comercial-de-pueblo-nuevo-noticia/",
+   "fecha": "2027-01-01T20:55:00Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Pueblo Nuevo",
+     "ubigeo": "110207",
+     "precision": "distrito",
+     "provincia": "Chincha",
+     "departamento": "Ica",
+     "lon": -76.12762,
+     "lat": -13.40422,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Chincha",
+     "ubigeo": "110200",
+     "precision": "provincia",
+     "provincia": "Chincha",
+     "departamento": "Ica",
+     "lon": -76.13251,
+     "lat": -13.4182,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "29016310cdd2",
+   "titulo": "Comerciantes de Juliaca ofrecen productos para recibir el año 2027 desde S/ 5 hasta S/ 200",
+   "resumen": "Año de la Cabra 2027 impulsa ventas en el jirón Moquegua de Juliaca con cábalas, amuletos y figuras desde S/5 hasta S/200",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/comerciantes-de-juliaca-ofrecen-productos-para-recibir-el-ano-2027-desde-s-5-hasta-s-200/",
+   "fecha": "2027-01-01T20:54:36Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e91da48f513a",
+   "titulo": "Lima registra sensación térmica superior a los 40 °C en el inicio del 2027",
+   "resumen": "Las estaciones meteorológicas de Carabayllo y Puente Piedra reportaron valores de 40.7 °C y 40.4 °C, respectivamente, durante el primer día del año, informó el Senamhi.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/lima-registra-sensacion-termica-superior-a-los-40-c-en-el-inicio-del-2027-noticia/",
+   "fecha": "2027-01-01T20:50:25Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Carabayllo",
+     "ubigeo": "150106",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02695,
+     "lat": -11.89017,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Puente Piedra",
+     "ubigeo": "150125",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.07702,
+     "lat": -11.86669,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "30300f67cf43",
+   "titulo": "Municipalidad de San Román inaugura obra inconclusa en Juliaca con 88.44% de avance",
+   "resumen": "Complejo La Capilla en Juliaca fue inaugurado con 88.44% de avance físico y más de S/1.15 millones pendientes de ejecución",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/municipalidad-de-san-roman-inaugura-obra-inconclusa-en-juliaca-con-88-44-de-avance/",
+   "fecha": "2027-01-01T20:49:40Z",
+   "temas": [
+    "infraestructura",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "San Román",
+     "ubigeo": "211100",
+     "precision": "provincia",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "6beef61bb578",
+   "titulo": "Alcaldesa electa de Sumbilca fallece el día en que debía asumir el cargo",
+   "resumen": "Judit Nanci Rojas de la Cruz, alcaldesa electa del distrito de Sumbilca, en la provincia de Huaral, región Lima, falleció este viernes 1 de enero, pocas horas antes de juramentar e iniciar su gestión municipal para el periodo 2027-2030. Según las primeras informaciones, Rojas habría sufrido una…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2027/01/01/alcaldesa-electa-de-sumbilca-fallece-el-dia-en-que-debia-asumir-el-cargo/",
+   "fecha": "2027-01-01T20:48:55Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sumbilca",
+     "ubigeo": "150611",
+     "precision": "distrito",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -76.8196,
+     "lat": -11.40673,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Huaral",
+     "ubigeo": "150600",
+     "precision": "provincia",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -77.20682,
+     "lat": -11.49537,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ff896893d9f7",
+   "titulo": "SJL: tras persecución y enfrentamiento a balazos, la PNP capturó a dos delincuentes que asaltaron un grifo",
+   "resumen": "Un delincuente resultó herido y fue trasladado a un centro médico, donde permanece bajo custodia policial.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/policiales/san-juan-de-lurigancho-tras-un-intercambio-de-disparos-la-policia-capturo-a-dos-delincuentes-tras-robar-un-grifo-jicamarca-noticia-1725308",
+   "fecha": "2027-01-01T20:45:48Z",
+   "temas": [
+    "seguridad",
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Juan de Lurigancho",
+     "ubigeo": "150132",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.01003,
+     "lat": -12.02963,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "1320cb68cd94",
+   "titulo": "Personal de Neonatología cobra guardias sin trabajar en hospital de Juliaca",
+   "resumen": "Hospital Carlos Monge Medrano pagó guardias no ejecutadas en Neonatología, según Contraloría, que detectó irregularidades en cinco trabajadores",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/personal-de-neonatologia-cobra-guardias-sin-trabajar-en-hospital-de-juliaca/",
+   "fecha": "2027-01-01T20:42:51Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "60c53338c0e8",
+   "titulo": "San Gabán y Sandia fueron declarados en emergencia por daños causados por intensas lluvias",
+   "resumen": "Estado de emergencia incluye a San Gabán y Sandia por lluvias que dañaron viviendas, carreteras y cultivos de las familias afectadas",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/san-gaban-y-sandia-fueron-declarados-en-emergencia-por-danos-causados-por-intensas-lluvias/",
+   "fecha": "2027-01-01T20:39:36Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Sandia",
+     "ubigeo": "211200",
+     "precision": "provincia",
+     "provincia": "Sandia",
+     "departamento": "Puno",
+     "lon": -69.4663,
+     "lat": -14.32221,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "a5604b7bbe49",
+   "titulo": "Tragedia en San Martín: Embarcación con pasajeros se hunde en el río Huayabamba",
+   "resumen": "Naufragio en río Huayabamba. Un bote deslizador se hundió en el sector Mal Paso, en Huicungo. Policías, bomberos y pobladores participan en la búsqueda",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/peru/naufragio-tragedia-en-san-martin-bote-embarcacion-con-40-pasajeros-se-hunde-en-el-rio-huayabamba-noticia/",
+   "fecha": "2027-01-01T20:36:05Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huayabamba",
+     "ubigeo": "220601",
+     "ccpp": "2206010065",
+     "precision": "centro_poblado",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.73492,
+     "lat": -7.25679,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "San Martín",
+     "lon": -76.97427,
+     "lat": -6.03473,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Huicungo",
+     "ubigeo": "220603",
+     "precision": "distrito",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.77709,
+     "lat": -7.31703,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "78937b67fabc",
+   "titulo": "Jubilados de municipalidad de Juliaca exigen pago de deuda social a nueva gestión",
+   "resumen": "Manuel Barahona exige al nuevo alcalde de San Román pagar la deuda social y beneficios pendientes a jubilados y trabajadores municipales",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/jubilados-de-municipalidad-de-juliaca-exigen-pago-de-deuda-social-a-nueva-gestion/",
+   "fecha": "2027-01-01T20:34:34Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Juliaca",
+     "ubigeo": "211101",
+     "precision": "distrito",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "San Román",
+     "ubigeo": "211100",
+     "precision": "provincia",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "db6d3ac5724c",
+   "titulo": "Reynaldo Hilbck toma juramento como gobernador de Piura: en su primera gestión se salió el río",
+   "resumen": "El candidato de Alianza para el Progreso asume como sucesor de Luis Neyra. Anunció que abrirá albergues para brindar seguridad y atención a las familias. Las fuertes lluvias en Piura han dejado a más de 900 personas damnificadas.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2027/01/01/reynaldo-hilbck-toma-juramento-como-gobernador-de-piura-en-su-primera-gestion-se-salio-el-rio-hnews-14223",
+   "fecha": "2027-01-01T20:29:25Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Progreso",
+     "ubigeo": "200304",
+     "ccpp": "2003040356",
+     "precision": "centro_poblado",
+     "provincia": "Huancabamba",
+     "departamento": "Piura",
+     "lon": -79.56239,
+     "lat": -5.59646,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Piura",
+     "ubigeo": "200000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Alianza",
+     "ubigeo": "220504",
+     "ccpp": "2205040003",
+     "precision": "centro_poblado",
+     "provincia": "Lamas",
+     "departamento": "San Martín",
+     "lon": -76.27508,
+     "lat": -6.11706,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "8fff4f4df895",
+   "titulo": "Puno: Animalistas piden evitar pirotécnicos en fiestas por inicio de año, Bajada de Reyes y fiestas patronales",
+   "resumen": "Animalistas de Puno, liderados por Amaru Moscoso, piden evitar pirotecnia por sus efectos en perros, gatos y aves durante las fiestas",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/puno-animalistas-piden-evitar-pirotecnicos-en-fiestas-por-inicio-de-ano-bajada-de-reyes-y-fiestas-patronales/",
+   "fecha": "2027-01-01T20:28:34Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "2f8583cfe3da",
+   "titulo": "Ica: hijos de obrero municipal fallecido en choque siguen esperando el pago de sueldos y beneficios",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/ica/ica-hijos-de-obrero-municipal-fallecido-en-choque-siguen-esperando-el-pago-de-sueldos-y-beneficios-noticia/",
+   "fecha": "2027-01-01T20:23:00Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ica",
+     "ubigeo": "110101",
+     "precision": "distrito",
+     "provincia": "Ica",
+     "departamento": "Ica",
+     "lon": -75.72929,
+     "lat": -14.06356,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "98315bf9916f",
+   "titulo": "Contraloría detecta perjuicio económico de más de s/ 190 mil en obras de la beneficencia San Román",
+   "resumen": "Beneficencia San Román registra perjuicio de S/190.795 en dos proyectos, según Contraloría, que identificó irregularidades en velatorios y cerco perimétrico",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/contraloria-detecta-perjuicio-economico-de-mas-de-s-190-mil-en-obras-de-la-beneficencia-san-roman/",
+   "fecha": "2027-01-01T20:22:07Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Román",
+     "ubigeo": "211100",
+     "precision": "provincia",
+     "provincia": "San Román",
+     "departamento": "Puno",
+     "lon": -70.13343,
+     "lat": -15.48398,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "29dd4cf06f86",
+   "titulo": "Verónika Mendoza jura como gobernadora regional de Cusco: “Estamos aquí para reconstruir la confianza”",
+   "resumen": "Verónika Mendoza reconoció la desconfianza de la ciudadanía hacia las autoridades y llamó a superar las diferencias políticas por el bienestar de Cusco. Además, anunció su compromiso de mejorar las condiciones laborales en el Gobierno Regional.",
+   "medio": "La República",
+   "medio_id": "larepublica-politica",
+   "url": "https://larepublica.pe/politica/2027/01/01/veronika-mendoza-jura-como-gobernadora-regional-de-cusco-estamos-aqui-para-reconstruir-la-confianza-hnews-39583",
+   "fecha": "2027-01-01T20:19:59Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Cusco",
+     "ubigeo": "080000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Cusco",
+     "lon": -71.97676,
+     "lat": -13.51928,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "517139df5b58",
+   "titulo": "Defensor del Pueblo: «Presupuesto participativo no debe ser para los amigotes»",
+   "resumen": "Tacna.- La Defensoría del Pueblo cuestionó la falta de transparencia y participación vecinal en los procesos de presupuesto participativo que desarrollan las municipalidades de Tacna, y exigió a las nuevas autoridades garantizar que estos espacios sean verdaderamente públicos y no estén reservados…",
+   "medio": "Radio Uno",
+   "medio_id": "radiouno",
+   "url": "https://radiouno.pe/noticias/291942/defensor-del-pueblo-presupuesto-participativo-no-debe-ser-para-los-amigotes/",
+   "fecha": "2027-01-01T20:19:17Z",
+   "temas": [
+    "conflicto_social"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "6b7a906d1dac",
+   "titulo": "Puno: Federación del Folklore confirma estadio de la UNA para lanzamiento de la festividad de la Candelaria 2027",
+   "resumen": "Candelaria 2027 será presentada el 15 de enero en el estadio de la UNA con conjuntos de danzas y entradas a S/10",
+   "medio": "Pachamama Radio",
+   "medio_id": "pachamama",
+   "url": "https://pachamamaradio.org/puno-federacion-del-folklore-confirma-estadio-de-la-una-para-lanzamiento-de-la-festividad-de-la-candelaria-2027/",
+   "fecha": "2027-01-01T20:17:52Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7184916cef0d",
+   "titulo": "Puno: Declaran en estado de emergencia a San Gabán y Sandia tras huaico que dejó más de 80 muertos",
+   "resumen": "La medida tendrá una vigencia de 60 días y permitirá acelerar las labores de búsqueda, atención a los damnificados y rehabilitación de las zonas afectadas por el huaico, que también dejó 16 desaparecidos y 60 heridos.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/puno/puno-declaran-en-estado-de-emergencia-a-san-gaban-y-sandia-tras-huaico-que-dejo-mas-de-80-muertos-noticia/",
+   "fecha": "2027-01-01T20:17:16Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Gabán",
+     "ubigeo": "210309",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.40275,
+     "lat": -13.43822,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Sandia",
+     "ubigeo": "211200",
+     "precision": "provincia",
+     "provincia": "Sandia",
+     "departamento": "Puno",
+     "lon": -69.4663,
+     "lat": -14.32221,
+     "confianza": 0.6,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ce43af4a599a",
+   "titulo": "Arequipa: 15 meses de prisión preventiva para dos investigados por robo de S/35 mil en Chala",
+   "resumen": "Carlos Valencia M. y Jhoan Vilca D. recibieron 15 meses de prisión preventiva por su presunta participación en el robo de S/35 mil 840 y dos teléfonos celulares a tres ciudadanos que se encontraban en un restaurante del distrito de Chala, provincia de Caravelí.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-15-meses-de-prision-preventiva-para-dos-investigados-por-robo-de-s35-mil-en-chala-noticia/",
+   "fecha": "2027-01-01T20:10:14Z",
+   "temas": [
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chala",
+     "ubigeo": "040307",
+     "precision": "distrito",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -74.24753,
+     "lat": -15.86564,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Arequipa",
+     "ubigeo": "040000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Arequipa",
+     "lon": -71.52898,
+     "lat": -16.39334,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Caravelí",
+     "ubigeo": "040300",
+     "precision": "provincia",
+     "provincia": "Caravelí",
+     "departamento": "Arequipa",
+     "lon": -73.36575,
+     "lat": -15.77255,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "d9ece7fe2891",
    "titulo": "Delegado de la Gran Banda Instrumental Mi Perú cuestiona imparcialidad del jurado en concurso de bandas de Azángaro",
    "resumen": "Severo Vidal cuestiona al jurado del concurso de bandas en Azángaro por incluir a dos integrantes de la agrupación ganadora",
@@ -23,6 +3316,53 @@
      "lat": -14.90818,
      "confianza": 0.7,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "49de44203690",
+   "titulo": "Lima inicia el 2027 con una sensación térmica superior a los 40 °C, reportó el Senamhi",
+   "resumen": "El Senamhi informó que sus estaciones en Carabayllo y Puente Piedra, al norte de Lima, reportaron este viernes una sensación térmica superior a los 40 °C.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/actualidad/senamhi-lima-inicia-el-2027-con-una-sensacion-termica-superior-a-los-40-0c-noticia-1725310",
+   "fecha": "2027-01-01T20:00:49Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Carabayllo",
+     "ubigeo": "150106",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02695,
+     "lat": -11.89017,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Puente Piedra",
+     "ubigeo": "150125",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.07702,
+     "lat": -11.86669,
+     "confianza": 0.85,
+     "principal": false
     }
    ]
   },
@@ -497,6 +3837,31 @@
    ]
   },
   {
+   "id": "d0c7853dc93a",
+   "titulo": "Herrera Chejo asume el GORE Moquegua con críticas a la corrupción y los “arreglos” políticos",
+   "resumen": "Con un discurso marcado por cuestionamientos a la corrupción, el favoritismo político en la administración pública y las confrontaciones entre autoridades, Juan Luis Herrera Chejo asumió este viernes 1 de enero el cargo de gobernador regional de Moquegua para el periodo 2027-2030. Durante su…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/herrera-chejo-asume-el-gore-moquegua-con-criticas-a-la-corrupcion-y-los-arreglos-politicos/",
+   "fecha": "2027-01-01T19:06:44Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Moquegua",
+     "ubigeo": "180000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Moquegua",
+     "lon": -70.93332,
+     "lat": -17.19418,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "55fef9c1ab5b",
    "titulo": "Eduardo Quispe anuncia auditoría a gestión de Richard Hancco",
    "resumen": "Con un minuto de silencio por la tragedia ocurrida en San Gabán, tras el huaico que acabó con la vida de decenas de personas, el gobernador regional de Puno, Eduardo Quispe Pandia, dio su primer discurso como autoridad regional y anunció una auditoría a la gestión del exgobernador Richard Hancco.…",
@@ -742,6 +4107,43 @@
    ]
   },
   {
+   "id": "23f8e24bd46c",
+   "titulo": "El Papa invita a seguir el ejemplo de la Virgen María y confiar en lo humanamente imposible",
+   "resumen": "En la Solemnidad de Santa María, Madre de Dios, el Pontífice destacó que Dios puede abrir caminos donde parece no haber posibilidades y recordó que la paz es un don divino que debe ser acogido y protegido por la humanidad En el marco de la Solemnidad de Santa María, Madre de Dios, celebrada cada 1…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/el-papa-invita-a-seguir-el-ejemplo-de-la-virgen-maria-y-confiar-en-lo-humanamente-imposible/",
+   "fecha": "2027-01-01T18:59:01Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Santa Maria",
+     "ubigeo": "170303",
+     "ccpp": "1703030010",
+     "precision": "centro_poblado",
+     "provincia": "Tahuamanu",
+     "departamento": "Madre de Dios",
+     "lon": -69.00714,
+     "lat": -11.89457,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Madre de Dios",
+     "ubigeo": "170000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Madre de Dios",
+     "lon": -69.1768,
+     "lat": -12.59367,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
    "id": "4769571b1546",
    "titulo": "Encuentran objetos prohibidos en requisa al penal de Chincha",
    "resumen": "",
@@ -804,6 +4206,32 @@
    ]
   },
   {
+   "id": "f8a8476e93ad",
+   "titulo": "Fredy Vilcapaza asume la alcaldía de Azángaro y anuncia prioridades en agua, servicios públicos y desarrollo agropecuario",
+   "resumen": "Nueva autoridad anunció que priorizará el acceso al agua potable, el desarrollo agropecuario y la seguridad ciudadana; además, advirtió que recibe la municipalidad con un déficit superior a los 30 millones de soles El alcalde provincial de Azángaro, Fredy Ronald Vilcapaza Mamani, declaró…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/fredy-vilcapaza-asume-la-alcaldia-de-azangaro-y-anuncia-prioridades-en-agua-servicios-publicos-y-desarrollo-agropecuario/",
+   "fecha": "2027-01-01T18:47:04Z",
+   "temas": [
+    "agua",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Azángaro",
+     "ubigeo": "210201",
+     "precision": "distrito",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.19543,
+     "lat": -14.90818,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "e746dc543670",
    "titulo": "Huaico destruye puente y carretera en Cajatambo: siete distritos quedan incomunicados tras desborde de río",
    "resumen": "El desastre también arrasó viviendas y terrenos agrícolas en la provincia limeña. En Huarochirí, el incremento del caudal de otro río ocasionó el colapso de 70 metros de la Carretera Central.",
@@ -826,6 +4254,43 @@
      "lat": -10.47309,
      "confianza": 0.7,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "2b96d16d98b6",
+   "titulo": "Vecinos del Jr. 28 de Julio de Puno llevan seis días sin agua potable y exigen respuesta de EMSA Puno",
+   "resumen": "Familias del jirón 28 de Julio, en el barrio Bellavista, llevan seis días sin agua potable y exigen a EMSAPUNO restablecer el servicio y explicar las causas de la interrupción Un vecino del jirón 28 de Julio, ubicado en el barrio Bellavista de la ciudad de Puno, denunció que, las familias de este…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/vecinos-del-jr-28-de-julio-de-puno-llevan-seis-dias-sin-agua-potable-y-exigen-respuesta-de-emsa-puno/",
+   "fecha": "2027-01-01T18:40:18Z",
+   "temas": [
+    "agua"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Bellavista",
+     "ubigeo": "210204",
+     "ccpp": "2102040103",
+     "precision": "centro_poblado",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.38137,
+     "lat": -14.69435,
+     "confianza": 0.6,
+     "principal": false
     }
    ]
   },
@@ -953,6 +4418,31 @@
    ]
   },
   {
+   "id": "cdae5f683bb9",
+   "titulo": "Poblador de Platería pide intervención de Agro Rural por presuntas diferencias en la entrega de alimentos para ganado",
+   "resumen": "Poblador denuncia una presunta diferencia de 20 kilogramos en la entrega de alimentos para ganado y solicita a Agro Rural verificar la distribución y aclarar la cantidad establecida por beneficiario Leonardo Flores, poblador del distrito de Platería, expresó su preocupación por la cantidad de…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/poblador-de-plateria-pide-intervencion-de-agro-rural-por-presuntas-diferencias-en-la-entrega-de-alimentos-para-ganado/",
+   "fecha": "2027-01-01T18:31:44Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Platería",
+     "ubigeo": "210112",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -69.83333,
+     "lat": -15.94838,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "fa00eeb4924a",
    "titulo": "Futbolista Yuriel Celi sufre violento accidente en la Costa Verde: camioneta se incendió y dejó 3 heridos",
    "resumen": "El exjugador de Universitario y Sport Boys viajaba con dos jóvenes cuando el vehículo se despistó y chocó contra un poste en San Miguel.",
@@ -973,6 +4463,31 @@
      "lon": -78.85009,
      "lat": -6.99997,
      "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "15c871d16c90",
+   "titulo": "Población de Puno espera que nuevas autoridades cumplan sus promesas y ejecuten obras durante los próximos cuatro años",
+   "resumen": "Ciudadanos de distintas provincias de Puno demandan a las nuevas autoridades regionales y municipales cumplir sus promesas electorales, trabajar con transparencia y priorizar obras de educación, salud e infraestructura En el primer día de gestión de las nuevas autoridades regionales y municipales…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/poblacion-de-puno-espera-que-nuevas-autoridades-cumplan-sus-promesas-y-ejecuten-obras-durante-los-proximos-cuatro-anos/",
+   "fecha": "2027-01-01T18:29:26Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210100",
+     "precision": "provincia",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.85,
      "principal": true
     }
    ]
@@ -1009,6 +4524,103 @@
      "lon": -77.03092,
      "lat": -12.04533,
      "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "55edb9e1e367",
+   "titulo": "Hospital de Macusani renueva su categoría II-2 tras evaluación de sus servicios",
+   "resumen": "La Red Integrada de Salud Carabaya destacó que esta renovación compromete al establecimiento a mantener y fortalecer la atención a los pacientes El Hospital San Martín de Porres de Macusani mantendrá su categoría II-2, luego de que la Dirección Regional de Salud de Puno oficializara la renovación…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/hospital-de-macusani-renueva-su-categoria-ii-2-tras-evaluacion-de-sus-servicios/",
+   "fecha": "2027-01-01T18:27:39Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Macusani",
+     "ubigeo": "210301",
+     "precision": "distrito",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Carabaya",
+     "ubigeo": "210300",
+     "precision": "provincia",
+     "provincia": "Carabaya",
+     "departamento": "Puno",
+     "lon": -70.43111,
+     "lat": -14.06854,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "cb36044938e7",
+   "titulo": "Vecinos de la Av. Alto Alianza de Puno denuncian tres días sin servicio de agua potable",
+   "resumen": "Vecinos denuncian que el servicio se interrumpió tras recibir agua en pequeñas cantidades y con una coloración similar al café, por lo que exigen a EMSAPUNO una pronta solución Los vecinos de la avenida Alto Alianza, ubicada en el barrio Bellavista de la ciudad de Puno, denunciaron la falta de…",
+   "medio": "Radio Onda Azul",
+   "medio_id": "ondaazul",
+   "url": "https://radioondaazul.com/vecinos-de-la-av-alto-alianza-de-puno-denuncian-tres-dias-sin-servicio-de-agua-potable/",
+   "fecha": "2027-01-01T18:27:39Z",
+   "temas": [
+    "agua",
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210101",
+     "precision": "distrito",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.6,
+     "principal": true
+    },
+    {
+     "nombre": "Alianza",
+     "ubigeo": "210102",
+     "ccpp": "2101020253",
+     "precision": "centro_poblado",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -69.70909,
+     "lat": -16.12389,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Bellavista",
+     "ubigeo": "210204",
+     "ccpp": "2102040103",
+     "precision": "centro_poblado",
+     "provincia": "Azángaro",
+     "departamento": "Puno",
+     "lon": -70.38137,
+     "lat": -14.69435,
+     "confianza": 0.6,
      "principal": false
     }
    ]
@@ -1123,6 +4735,31 @@
      "lon": -70.25199,
      "lat": -18.00181,
      "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "612e2f398503",
+   "titulo": "Alcalde de Ilo: “Todo aquel que se interponga en el plan maestro de nuestro gobierno será exterminado”",
+   "resumen": "Con un discurso de marcado contenido religioso, cuestionamientos a la gestión municipal saliente y advertencias dirigidas a quienes considera sus enemigos, Blademir Acero Oliva asumió este viernes 1 de enero la conducción de la Municipalidad Provincial de Ilo (MPI) para el periodo 2027-2030. En su…",
+   "medio": "Prensa Regional",
+   "medio_id": "prensaregional",
+   "url": "https://prensaregional.pe/alcalde-de-ilo-todo-aquel-que-se-interponga-en-el-plan-maestro-de-nuestro-gobierno-sera-exterminado/",
+   "fecha": "2027-01-01T18:22:50Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Ilo",
+     "ubigeo": "180300",
+     "precision": "provincia",
+     "provincia": "Ilo",
+     "departamento": "Moquegua",
+     "lon": -71.3433,
+     "lat": -17.62507,
+     "confianza": 0.7,
      "principal": true
     }
    ]
