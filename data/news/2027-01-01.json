@@ -2,6 +2,844 @@
  "fecha": "2027-01-01",
  "noticias": [
   {
+   "id": "a494e08a8c6a",
+   "titulo": "Lambayeque: Dos jóvenes fallecieron en Olmos por ahogamiento en quebradas San Juan de Garbanzal y Boca Chica",
+   "resumen": "Estas muertes se dan en un contexto de lluvias intensas y activación de quebradas en la región Lambayeque.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/peru/lambayeque/lambayeque-dos-jovenes-fallecieron-en-olmos-por-ahogamiento-en-quebradas-san-juan-de-garbanzal-y-boca-chica-noticia-1725345",
+   "fecha": "2027-01-02T04:29:44Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Garbanzal",
+     "ubigeo": "140308",
+     "ccpp": "1403080089",
+     "precision": "centro_poblado",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.73667,
+     "lat": -5.91587,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Olmos",
+     "ubigeo": "140308",
+     "precision": "distrito",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.74748,
+     "lat": -5.98787,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "San Juan",
+     "ubigeo": "140303",
+     "ccpp": "1403030010",
+     "precision": "centro_poblado",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.87562,
+     "lat": -6.46826,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Boca Chica",
+     "ubigeo": "140308",
+     "ccpp": "1403080014",
+     "precision": "centro_poblado",
+     "provincia": "Lambayeque",
+     "departamento": "Lambayeque",
+     "lon": -79.84404,
+     "lat": -5.73218,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "dce4f8f8d19e",
+   "titulo": "Dosaje etílico a Yuriel Celi arroja el doble de alcohol permitido tras accidente en la Costa Verde, según certificado policial",
+   "resumen": "La muestra tomada al futbolista registró 1,00 gramos de alcohol por litro de sangre tras el despiste en San Miguel, que dejó otras dos jóvenes heridas. Yuriel Celi permanece detenido y su estado de salud es delicado.",
+   "medio": "RPP",
+   "medio_id": "rpp",
+   "url": "https://rpp.pe/lima/policiales/dosaje-etilico-a-yuriel-celi-arroja-el-doble-de-alcohol-permitido-tras-accidente-en-la-costa-verde-segun-certificado-policial-noticia-1725343",
+   "fecha": "2027-01-02T04:10:52Z",
+   "temas": [
+    "seguridad",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "San Miguel",
+     "ubigeo": "061101",
+     "precision": "distrito",
+     "provincia": "San Miguel",
+     "departamento": "Cajamarca",
+     "lon": -78.85009,
+     "lat": -6.99997,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "6615ea73f43c",
+   "titulo": "ATU amplía antigüedad máxima de vehículos de servicio de taxi en Lima y Callao",
+   "resumen": "La Autoridad de Transporte Urbano para Lima y Callao (ATU) aprobó la ampliación temporal de la antigüedad máxima de permanencia de vehículos destinados al servicio público de transporte especial en la modalidad de taxi en Lima y Callao.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-atu-amplia-antig%C3%BCedad-maxima-vehiculos-servicio-taxi-lima-y-callao-1105892.aspx",
+   "fecha": "2027-01-02T04:09:11Z",
+   "temas": [
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Callao",
+     "ubigeo": "070100",
+     "precision": "provincia",
+     "provincia": "Callao",
+     "departamento": "Callao",
+     "lon": -77.14689,
+     "lat": -12.06318,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "cc855d9fb04e",
+   "titulo": "Jeanette Alonzo anuncia S/100 millones para reforzar la seguridad ciudadana en Lima",
+   "resumen": "La nueva alcaldesa también planteó fortalecer el patrullaje conjunto con la Policía Nacional e implementar iluminación LED en las vías metropolitanas. Durante su juramentación, adelantó otras medidas frente al fenómeno El Niño.",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lima/jeanette-alonzo-anuncia-s100-millones-para-reforzar-la-seguridad-ciudadana-en-lima-noticia/",
+   "fecha": "2027-01-02T03:58:41Z",
+   "temas": [
+    "seguridad",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "7a2b49c17f66",
+   "titulo": "Lambayeque: Martín Perales juró como gobernador con soporte de oxígeno tras padecer dengue",
+   "resumen": "Tras permanecer internado, el flamante gobernador asistió en silla de ruedas al acto protocolar, donde sus padres le colocaron la medalla, y volvió enseguida al Hospital Regional para continuar su recuperación.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/lambayeque/lambayeque-martin-perales-juro-como-gobernador-con-soporte-de-oxigeno-tras-padecer-dengue-ultimas-noticia/",
+   "fecha": "2027-01-02T03:38:02Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lambayeque",
+     "ubigeo": "140000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ],
+   "grupo": "d300aae04e5c"
+  },
+  {
+   "id": "3818422f5c4f",
+   "titulo": "Senamhi: pirotécnicos e incendios aumentaron contaminación del aire en Lima en año nuevo",
+   "resumen": "Durante la despedida de 2026 y las primeras horas del Año Nuevo 2027, Lima registró un incremento significativo de las concentraciones de material particulado con diámetro menor a 2.5 micras (PM2.5), principalmente en Lima norte y Lima este.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-senamhi-pirotecnicos-e-incendios-aumentaron-contaminacion-del-aire-lima-ano-nuevo-1105889.aspx",
+   "fecha": "2027-01-02T03:16:42Z",
+   "temas": [
+    "medio_ambiente"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "8d3811d00bc5",
+   "titulo": "Tacna: Alcalde Juan Seminario subraya que cuidarán cada sol de la municipalidad",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/tacna/tacna-alcalde-juan-seminario-subraya-que-cuidaran-cada-sol-de-la-municipalidad-noticia/",
+   "fecha": "2027-01-02T03:10:41Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Tacna",
+     "ubigeo": "230101",
+     "precision": "distrito",
+     "provincia": "Tacna",
+     "departamento": "Tacna",
+     "lon": -70.25199,
+     "lat": -18.00181,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "e9e0e78a9120",
+   "titulo": "Incremento del caudal del río daña Carretera Central en Huarochirí: tránsito es restringido",
+   "resumen": "El Ministerio de Transportes y Comunicaciones (MTC) informó que en el sector Tambo de Viso, en la provincia de Huarochirí, región Lima, el aumento del caudal del río socavó la base de la Carretera Central. Según se conoció, aproximadamente 70 metros de la capa asfáltica del lado derecho de la…",
+   "medio": "Diario Sin Fronteras",
+   "medio_id": "sinfronteras",
+   "url": "https://diariosinfronteras.com.pe/2027/01/01/incremento-del-caudal-del-rio-dana-carretera-central-en-huarochiri-transito-es-restringido/",
+   "fecha": "2027-01-02T03:02:36Z",
+   "temas": [
+    "infraestructura",
+    "transporte"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huarochirí",
+     "ubigeo": "150700",
+     "precision": "provincia",
+     "provincia": "Huarochirí",
+     "departamento": "Lima",
+     "lon": -76.38615,
+     "lat": -11.84493,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Tambo",
+     "ubigeo": "050508",
+     "precision": "distrito",
+     "provincia": "La Mar",
+     "departamento": "Ayacucho",
+     "lon": -74.02077,
+     "lat": -12.94811,
+     "confianza": 0.5,
+     "principal": false
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "e406d4103c37",
+   "titulo": "Machu Picchu bajo fuertes lluvias: río Aguas Calientes aumenta su caudal y el lodo invade los baños termales",
+   "resumen": "Las precipitaciones persistentes también provocaron la acumulación de piedras, ramas y escombros en las instalaciones turísticas, mientras guías reportaron el posible arrastre de un puente peatonal",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/02/machu-picchu-bajo-fuertes-lluvias-rio-aguas-calientes-aumenta-su-caudal-y-el-lodo-invade-los-banos-termales/",
+   "fecha": "2027-01-02T03:02:10Z",
+   "temas": [
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Machupicchu",
+     "ubigeo": "081304",
+     "precision": "distrito",
+     "provincia": "Urubamba",
+     "departamento": "Cusco",
+     "lon": -72.52567,
+     "lat": -13.15421,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "ad237f221cd6",
+   "titulo": "El día más caluroso de 2027 en Lima: sensación térmica superó los 40 °C en varios distritos",
+   "resumen": "Carabayllo y Puente Piedra registraron los valores más altos durante el 1 de enero, en una jornada vinculada a las condiciones del Fenómeno El Niño",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/02/el-dia-mas-caluroso-de-2027-en-lima-sensacion-termica-supero-los-40-c-en-varios-distritos/",
+   "fecha": "2027-01-02T02:59:12Z",
+   "temas": [
+    "infraestructura",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Carabayllo",
+     "ubigeo": "150106",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02695,
+     "lat": -11.89017,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "Puente Piedra",
+     "ubigeo": "150125",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.07702,
+     "lat": -11.86669,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "07e487a97a93",
+   "titulo": "Dengue en Lima: EsSalud habilitará dos hospitales con cerca de 150 camas para atender a pacientes",
+   "resumen": "El plan incluye espacios específicos en obstetricia, pediatría y emergencia del hospital Rebagliati, destinados a los casos con signos de alarma que requieran mayor complejidad",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/02/dengue-en-lima-essalud-habilitara-dos-hospitales-con-cerca-de-150-camas-para-atender-a-pacientes/",
+   "fecha": "2027-01-02T02:57:10Z",
+   "temas": [
+    "salud",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "b2fc1bc07ac9",
+   "titulo": "Chiclayo: exjuez condenado está hospitalizado por dengue y no es trasladado a Lima",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/chiclayo-exjuez-condenado-esta-hospitalizado-por-dengue-y-no-es-trasladado-a-lima-noticia/",
+   "fecha": "2027-01-02T02:47:49Z",
+   "temas": [
+    "salud"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "ffd4c79e0314",
+   "titulo": "Jeanette Alonzo jura como alcaldesa de Lima: “Yo tomaré las decisiones”",
+   "resumen": "Jeanette Alonzo juramenta como alcaldesa de Lima: “Yo tomaré las decisiones”",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/politica/jeanette-alonzo-juramenta-como-alcaldesa-de-lima-yo-tomare-las-decisiones-el-trabajo-de-rafael-lopez-aliaga-sera-de-fiscalizacion-representacion-y-presentacion-de-iniciativa-legislativa-renovacion-popular-ultimas-noticia/",
+   "fecha": "2027-01-02T02:42:11Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "caf738362dd7",
+   "titulo": "Intensas lluvias causan arrastre de lodo y piedras que afectan la vía Cusco-Quillabamba",
+   "resumen": "Las intensas lluvias registradas en las últimas horas provocaron una emergencia en el río Aputinya del distrito de Huayopata, provincia cusqueña de La Convención, informó la Policía de Carreteras (Polcar) Quillabamba.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-intensas-lluvias-causan-arrastre-lodo-y-piedras-afectan-via-cuscoquillabamba-1105888.aspx",
+   "fecha": "2027-01-02T02:39:28Z",
+   "temas": [
+    "infraestructura",
+    "seguridad"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huayopata",
+     "ubigeo": "080903",
+     "precision": "distrito",
+     "provincia": "La Convención",
+     "departamento": "Cusco",
+     "lon": -72.55452,
+     "lat": -13.00468,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Aputinya",
+     "ubigeo": "080909",
+     "ccpp": "0809090072",
+     "precision": "centro_poblado",
+     "provincia": "La Convención",
+     "departamento": "Cusco",
+     "lon": -72.82473,
+     "lat": -13.03761,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "La Convención",
+     "ubigeo": "080900",
+     "precision": "provincia",
+     "provincia": "La Convención",
+     "departamento": "Cusco",
+     "lon": -72.69333,
+     "lat": -12.86283,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Quillabamba",
+     "ubigeo": "080901",
+     "ccpp": "0809010001",
+     "precision": "centro_poblado",
+     "provincia": "La Convención",
+     "departamento": "Cusco",
+     "lon": -72.69333,
+     "lat": -12.86283,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "af9e69350587",
+   "titulo": "Chiclayo: La Victoria y José Leonardo Ortiz tienen decenas de motobombas inoperativas",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/chiclayo-la-victoria-y-jose-leonardo-ortiz-tienen-decenas-de-motobombas-inoperativas-noticia/",
+   "fecha": "2027-01-02T02:25:44Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "La Victoria",
+     "ubigeo": "140106",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.84446,
+     "lat": -6.79444,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140100",
+     "precision": "provincia",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.6,
+     "principal": false
+    },
+    {
+     "nombre": "José Leonardo Ortíz",
+     "ubigeo": "140105",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.83448,
+     "lat": -6.76296,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "69b10012d6ee",
+   "titulo": "Al menos cuatro fallecidos tras naufragio en el río Huayabamba, en San Martín: cerca de 20 personas siguen desaparecidas",
+   "resumen": "El alcalde de Huicungo, José Luis Marín, confirmó que entre las víctimas mortales figuran un menor de dos años, un abuelo y su nieto, además de una obstetra que trabajaba en la zona",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/02/al-menos-cuatro-fallecidos-tras-naufragio-en-el-rio-huayabamba-en-san-martin-cerca-de-20-personas-siguen-desaparecidas/",
+   "fecha": "2027-01-02T02:24:02Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huayabamba",
+     "ubigeo": "220601",
+     "ccpp": "2206010065",
+     "precision": "centro_poblado",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.73492,
+     "lat": -7.25679,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "San Martín",
+     "lon": -76.97427,
+     "lat": -6.03473,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Huicungo",
+     "ubigeo": "220603",
+     "precision": "distrito",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.77709,
+     "lat": -7.31703,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "5013cfb98703",
+   "titulo": "Puno: Quispe Pandia anuncia auditorías y advierte presupuesto inicial de S/740 millones",
+   "resumen": "El nuevo gobernador regional de Puno, Eduardo Quispe Pandia, anunció auditorías a la situación económica, administrativa, financiera y contractual del Gobierno Regional y sus entidades dependientes, y se comprometió a destrabar obras paralizadas. Advirtió que el presupuesto inicial de apertura se…",
+   "medio": "Diario Ahora",
+   "medio_id": "ahora",
+   "url": "https://ahora.com.pe/regional/puno-quispe-pandia-auditorias-presupuesto-740-millones",
+   "fecha": "2027-01-02T02:20:05Z",
+   "temas": [
+    "politica_local",
+    "infraestructura"
+   ],
+   "lugares": [
+    {
+     "nombre": "Puno",
+     "ubigeo": "210000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Puno",
+     "lon": -70.02806,
+     "lat": -15.84026,
+     "confianza": 0.85,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "173705ee1abb",
+   "titulo": "Costa Verde: Caos y desorden por la salida de miles de bañistas en Barranco y Chorrillos | FOTOS",
+   "resumen": "Este viernes 1 de enero, miles de peruanos acudieron a las playas para iniciar el 2027 disfrutando del verano, lo que ocasionó una fuerte congestión en los accesos peatonales y vehiculares a su salida.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/lima/sucesos/costa-verde-caos-y-desorden-por-la-salida-de-miles-de-banistas-en-barranco-y-chorrillos-ultimas-noticia/",
+   "fecha": "2027-01-02T02:19:11Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Barranco",
+     "ubigeo": "150104",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.02179,
+     "lat": -12.14916,
+     "confianza": 0.5,
+     "principal": true
+    },
+    {
+     "nombre": "Chorrillos",
+     "ubigeo": "150108",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.01647,
+     "lat": -12.1769,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "d03b9283c48e",
+   "titulo": "Chiclayo: adulto mayor muere aplastado por cargador frontal de la municipalidad",
+   "resumen": "",
+   "medio": "Correo",
+   "medio_id": "correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/chiclayo-adulto-mayor-muere-aplastado-por-cargador-frontal-de-la-municipalidad-noticia/",
+   "fecha": "2027-01-02T02:02:09Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chiclayo",
+     "ubigeo": "140101",
+     "precision": "distrito",
+     "provincia": "Chiclayo",
+     "departamento": "Lambayeque",
+     "lon": -79.85062,
+     "lat": -6.76685,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "18e6e90cbac7",
+   "titulo": "Puerto de Chancay debe impulsar las exportaciones manufactureras hacia Asia",
+   "resumen": "A dos años de la inauguración del puerto de Chancay, el Instituto de Desarrollo Industrial Sostenible (IDIS) advirtió que, pese al dinamismo comercial alcanzado, el terminal aún no se ha convertido en un motor de industrialización de las regiones del Perú.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-puerto-chancay-debe-impulsar-las-exportaciones-manufactureras-hacia-asia-1105864.aspx",
+   "fecha": "2027-01-02T02:00:01Z",
+   "temas": [
+    "economia"
+   ],
+   "lugares": [
+    {
+     "nombre": "Chancay",
+     "ubigeo": "150605",
+     "precision": "distrito",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -77.27052,
+     "lat": -11.56295,
+     "confianza": 0.5,
+     "principal": true
+    }
+   ],
+   "revisar": true
+  },
+  {
+   "id": "51ddff390c53",
+   "titulo": "Municipalidad de Lima destinará 100 millones de soles para lucha contra la delincuencia",
+   "resumen": "La nueva alcaldesa de Lima Metropolitana, Jeanette Alonzo, anunció que la gestión que inicia hoy destinará 100 millones de soles para combatir frontalmente a la delincuencia y devolverle la tranquilidad a la población limeña.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-municipalidad-lima-destinara-100-millones-soles-para-lucha-contra-delincuencia-1105885.aspx",
+   "fecha": "2027-01-02T01:53:08Z",
+   "temas": [
+    "seguridad",
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150100",
+     "precision": "provincia",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "673641e6f199",
+   "titulo": "Jeanette Alonzo jura como alcaldesa de Lima y anuncia S/100 millones para combatir el crimen",
+   "resumen": "Jeanette Alonzo Contreras juramentó como alcaldesa metropolitana de Lima para el periodo 2027-2030. La ceremonia se realizó en el Teatro Municipal, en donde también juramentaron los miembros del Consejo Municipal.",
+   "medio": "Gestión",
+   "medio_id": "gestion",
+   "url": "https://gestion.pe/peru/politica/jeanette-alonzo-jura-como-alcaldesa-de-lima-y-anuncia-s100-millones-para-combatir-el-crimen-noticia/",
+   "fecha": "2027-01-02T01:45:53Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Lima",
+     "ubigeo": "150101",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.6,
+     "principal": true
+    }
+   ]
+  },
+  {
+   "id": "118a806168ce",
+   "titulo": "Quién era Nancy Rojas de la Cruz, la alcaldesa electa de Sumbilca que falleció a pocas horas de juramentar",
+   "resumen": "Con 58 años y dos gestiones previas al frente de la comuna huaralina, la lideresa del PRIN murió la madrugada del 1 de enero tras sufrir complicaciones de salud que la llevaron a ser evacuada de emergencia hacia Lima",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/02/quien-era-nancy-rojas-de-la-cruz-la-alcaldesa-electa-de-sumbilca-que-fallecio-a-pocas-horas-de-juramentar/",
+   "fecha": "2027-01-02T01:25:53Z",
+   "temas": [
+    "politica_local",
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sumbilca",
+     "ubigeo": "150611",
+     "precision": "distrito",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -76.8196,
+     "lat": -11.40673,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "Lima",
+     "ubigeo": "150000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "Lima",
+     "lon": -77.03092,
+     "lat": -12.04533,
+     "confianza": 0.9,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "fcecd9d5e4bd",
+   "titulo": "¿Quién es Oliver Alonzo, el primer regidor que asumió la alcaldía de Sumbilca tras la muerte de Nancy Rojas?",
+   "resumen": "El nuevo burgomaestre ya había participado en los comicios distritales de 2018, cuando postuló por Fuerza Popular. Ocho años después integró la lista ganadora del PRIN y quedó habilitado para asumir el cargo tras el fallecimiento de la autoridad electa",
+   "medio": "Infobae Perú",
+   "medio_id": "infobae",
+   "url": "https://www.infobae.com/peru/2027/01/02/quien-es-oliver-alonzo-el-primer-regidor-que-asumio-la-alcaldia-de-sumbilca-tras-la-muerte-de-nancy-rojas/",
+   "fecha": "2027-01-02T01:24:23Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Sumbilca",
+     "ubigeo": "150611",
+     "precision": "distrito",
+     "provincia": "Huaral",
+     "departamento": "Lima",
+     "lon": -76.8196,
+     "lat": -11.40673,
+     "confianza": 0.9,
+     "principal": true
+    }
+   ]
+  },
+  {
    "id": "ccec19ffddba",
    "titulo": "Jeanette Alonzo juró como alcaldesa de Lima y Rafael López Aliaga como primer regidor",
    "resumen": "La nueva autoridad municipal asumió el cargo tras la salida de Renzo Reggiardo y la decisión del JNE de impedir que Rafael López Aliaga asumiera al considerar que su candidatura representaba una reelección encubierta.",
@@ -208,6 +1046,66 @@
    ]
   },
   {
+   "id": "5309c7a9b547",
+   "titulo": "San Martín: Reportan naufragio de bote con 40 personas en río Huayabamba",
+   "resumen": "Un bote a motor que transportaba aproximadamente a 40 personas naufragó hoy en el río Huayabamba, distrito de Huicungo, provincia de Mariscal Cáceres de la Región San Martín, accidente que dejó un muerto en forma preliminar, según informó el Gobierno Regional de San Martín.",
+   "medio": "Andina",
+   "medio_id": "andina",
+   "url": "https://andina.pe/agencia/noticia-san-martin-reportan-naufragio-bote-40-personas-rio-huayabamba-1105883.aspx",
+   "fecha": "2027-01-02T01:02:20Z",
+   "temas": [
+    "politica_local"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huayabamba",
+     "ubigeo": "220601",
+     "ccpp": "2206010065",
+     "precision": "centro_poblado",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.73492,
+     "lat": -7.25679,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "San Martín",
+     "lon": -76.97427,
+     "lat": -6.03473,
+     "confianza": 0.85,
+     "principal": false
+    },
+    {
+     "nombre": "Huicungo",
+     "ubigeo": "220603",
+     "precision": "distrito",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.77709,
+     "lat": -7.31703,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "Mariscal Cáceres",
+     "ubigeo": "220600",
+     "precision": "provincia",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.724,
+     "lat": -7.17659,
+     "confianza": 0.85,
+     "principal": false
+    }
+   ],
+   "grupo": "d6347817d5f9"
+  },
+  {
    "id": "b5c094cd5fb5",
    "titulo": "Alcaldes y gobernadores inician sus funciones en medio de crisis por el FEN e inseguridad ciudadana",
    "resumen": "En La Libertad, Mariños enfrenta un panorama complicado por la inseguridad ciudadana. La región norteña registra más de 240 homicidios en 2026. Piura, por su parte, se posiciona como el epicentro de la emergencia climática originada por el Fenómeno El Niño. Ambas regiones son de las más azotadas…",
@@ -301,6 +1199,102 @@
      "lat": -12.16349,
      "confianza": 0.85,
      "principal": true
+    }
+   ]
+  },
+  {
+   "id": "75e221ff405e",
+   "titulo": "Ministro Shinno identifica transformadores eléctricos con cierto recalentamiento en algunos distritos",
+   "resumen": "El ministro de Energía y Minas apuntó que hay zonas de San Juan de Lurigancho, San Martín de Porres y en Villa El Salvador con cierto recalentamiento de los transformadores eléctricos.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/economia/ministro-guillermo-shinno-identifica-transformadores-electricos-con-cierto-recalentamiento-en-algunos-distritos-noticia/",
+   "fecha": "2027-01-02T00:30:00Z",
+   "temas": [
+    "otros"
+   ],
+   "lugares": [
+    {
+     "nombre": "Villa",
+     "ubigeo": "210105",
+     "ccpp": "2101050061",
+     "precision": "centro_poblado",
+     "provincia": "Puno",
+     "departamento": "Puno",
+     "lon": -69.8168,
+     "lat": -15.70619,
+     "confianza": 0.9,
+     "principal": true
+    },
+    {
+     "nombre": "San Juan de Lurigancho",
+     "ubigeo": "150132",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.01003,
+     "lat": -12.02963,
+     "confianza": 0.9,
+     "principal": false
+    },
+    {
+     "nombre": "San Martín de Porres",
+     "ubigeo": "150135",
+     "precision": "distrito",
+     "provincia": "Lima",
+     "departamento": "Lima",
+     "lon": -77.05763,
+     "lat": -12.03005,
+     "confianza": 0.7,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "37d1bbc21273",
+   "titulo": "San Martín: bote deslizador naufraga en el río Huayabamba y deja tres muertos",
+   "resumen": "El accidente ocurrió el 1 de enero en el distrito de Huicungo y también dejó 23 personas desaparecidas y 14 heridas, según el reporte preliminar del Centro de Operaciones de Emergencia Nacional.",
+   "medio": "El Comercio",
+   "medio_id": "elcomercio",
+   "url": "https://elcomercio.pe/peru/san-martin/san-martin-bote-deslizador-naufraga-en-el-rio-huayabamba-y-deja-tres-muertos-ultimas-noticia/",
+   "fecha": "2027-01-02T00:29:15Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Huayabamba",
+     "ubigeo": "220601",
+     "ccpp": "2206010065",
+     "precision": "centro_poblado",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.73492,
+     "lat": -7.25679,
+     "confianza": 0.85,
+     "principal": true
+    },
+    {
+     "nombre": "San Martín",
+     "ubigeo": "220000",
+     "precision": "departamento",
+     "provincia": "",
+     "departamento": "San Martín",
+     "lon": -76.97427,
+     "lat": -6.03473,
+     "confianza": 0.7,
+     "principal": false
+    },
+    {
+     "nombre": "Huicungo",
+     "ubigeo": "220603",
+     "precision": "distrito",
+     "provincia": "Mariscal Cáceres",
+     "departamento": "San Martín",
+     "lon": -76.77709,
+     "lat": -7.31703,
+     "confianza": 0.9,
+     "principal": false
     }
    ]
   },
@@ -5680,6 +6674,31 @@
     }
    ],
    "grupo": "2fafc266d68d"
+  },
+  {
+   "id": "7f046f14cee0",
+   "titulo": "Bono FEN en Piura: conoce qué distritos recibirán los S/ 200 y quiénes accederán a los S/ 500",
+   "resumen": "Las familias y personas que viven en las zonas más vulnerables de Piura frente al fenómeno El Niño podrán acceder a dos bonos económicos aprobados por el Gobierno para reducir el impacto de las lluvias, inundaciones y movimientos en masa. Se trata del Bono Preventivo FEN de S/ 200 y del Bono…",
+   "medio": "El Tiempo",
+   "medio_id": "eltiempo",
+   "url": "https://eltiempo.pe/bonos-y-subsidios/bono-fen-en-piura-conoce-que-distritos-recibiran-los-s-200-y-quienes-accederan-a-los-s-500/",
+   "fecha": "2027-01-01T16:56:43Z",
+   "temas": [
+    "desastres"
+   ],
+   "lugares": [
+    {
+     "nombre": "Piura",
+     "ubigeo": "200101",
+     "precision": "distrito",
+     "provincia": "Piura",
+     "departamento": "Piura",
+     "lon": -80.65779,
+     "lat": -5.1524,
+     "confianza": 0.7,
+     "principal": true
+    }
+   ]
   },
   {
    "id": "c2a80dedc561",
